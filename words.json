@@ -1,0 +1,13677 @@
+[
+{
+"id": 1,
+"word": "abase",
+"def": "Degrade or humble; to lower in rank, status, or esteem",
+"near": [
+200,
+872,
+404,
+322,
+876,
+294,
+898,
+591
+]
+},
+{
+"id": 2,
+"word": "abate",
+"def": "Reduce, diminish",
+"near": [
+749,
+10,
+657
+]
+},
+{
+"id": 3,
+"word": "abdicate",
+"def": "Formally give up the throne (or some other power or responsibility)",
+"near": [
+792,
+7,
+332,
+15,
+761,
+714,
+458,
+507
+]
+},
+{
+"id": 4,
+"word": "aberrant",
+"def": "Abnormal, deviant",
+"near": []
+},
+{
+"id": 5,
+"word": "abeyance",
+"def": "Temporary suspension, inactivity",
+"near": [
+566,
+931,
+926,
+874
+]
+},
+{
+"id": 6,
+"word": "abhor",
+"def": "Detest, regard with disgust",
+"near": [
+978,
+160,
+829,
+958,
+583,
+980
+]
+},
+{
+"id": 7,
+"word": "abjure",
+"def": "Give up, renounce; repudiate, recant, or shun (especially formally or under oath)",
+"near": [
+778,
+320,
+3,
+799,
+792,
+507,
+60,
+157
+]
+},
+{
+"id": 8,
+"word": "abrasive",
+"def": "Rough, suitable for grinding or polishing (such as sandpaper); causing irritation or annoyance",
+"near": [
+254,
+59,
+943,
+351,
+920,
+25,
+648,
+820
+]
+},
+{
+"id": 9,
+"word": "abreast",
+"def": "Side-by-side. The more common \"abreast of\" means keeping up with, staying aware of, or remaining equal in progress with.",
+"near": [
+519,
+702,
+313,
+602,
+341,
+416,
+445,
+51
+]
+},
+{
+"id": 10,
+"word": "abridge",
+"def": "Reduce or lessen; shorten by omitting parts throughout while retaining the main idea",
+"near": [
+389,
+2,
+689,
+686,
+984,
+37,
+426,
+657
+]
+},
+{
+"id": 11,
+"word": "abscission",
+"def": "Cutting off; sudden termination; the separation of leaves, petals, or other parts from a plant or animal",
+"near": [
+657,
+863,
+397,
+645,
+450,
+776,
+104,
+247
+]
+},
+{
+"id": 12,
+"word": "abscond",
+"def": "Depart suddenly and secretively",
+"near": [
+720,
+850
+]
+},
+{
+"id": 13,
+"word": "abstain",
+"def": "Hold back, refrain (especially from something bad or unhealthy); decline to vote",
+"near": [
+445,
+320,
+480,
+802,
+641,
+376,
+197,
+901
+]
+},
+{
+"id": 14,
+"word": "abyss",
+"def": "A deep and vast space or cavity; anything profound or infinite",
+"near": [
+640,
+810,
+739,
+958,
+98,
+319,
+481
+]
+},
+{
+"id": 15,
+"word": "accede",
+"def": "Agree, give consent; assume power (usually as \"accede to\")",
+"near": [
+159,
+3,
+761,
+714,
+476,
+213,
+60,
+157
+]
+},
+{
+"id": 16,
+"word": "accretion",
+"def": "Gradual increase; an added part or addition",
+"near": [
+548,
+746,
+742,
+94,
+164,
+598,
+989,
+194
+]
+},
+{
+"id": 17,
+"word": "acerbic",
+"def": "Sour; harsh or severe",
+"near": [
+834,
+18,
+873,
+123,
+239,
+67,
+259,
+529
+]
+},
+{
+"id": 18,
+"word": "acidulous",
+"def": "Slightly acid or sour; sharp or caustic",
+"near": [
+934,
+974,
+17,
+763,
+520,
+913,
+134,
+845
+]
+},
+{
+"id": 19,
+"word": "acme",
+"def": "Summit, peak, highest point",
+"near": [
+195,
+919,
+605,
+194,
+995,
+916,
+398,
+175
+]
+},
+{
+"id": 20,
+"word": "activism",
+"def": "The practice of pursuing political or other goals through vigorous action, often including protests and demonstrations",
+"near": [
+976,
+188,
+934,
+974,
+142,
+966,
+291,
+289
+]
+},
+{
+"id": 21,
+"word": "acumen",
+"def": "Keen, quick, accurate insight or judgment",
+"near": [
+243,
+237,
+985,
+688,
+934,
+520,
+267,
+822
+]
+},
+{
+"id": 22,
+"word": "adhere",
+"def": "Stick (to), such as with glue, or to a plan or belief",
+"near": [
+573,
+512,
+393,
+388,
+431,
+271,
+848,
+726
+]
+},
+{
+"id": 23,
+"word": "admonish",
+"def": "Mildly scold; caution, advise, or remind to do something",
+"near": [
+953,
+982
+]
+},
+{
+"id": 24,
+"word": "adulterate",
+"def": "Make impure by adding inappropriate or inferior ingredients",
+"near": [
+466,
+317,
+950,
+667,
+543,
+789,
+84,
+52
+]
+},
+{
+"id": 25,
+"word": "adumbrate",
+"def": "Give a rough outline of; foreshadow; reveal only partially; obscure",
+"near": [
+64,
+368,
+212,
+781,
+8,
+820,
+310,
+321
+]
+},
+{
+"id": 26,
+"word": "adverse",
+"def": "Opposing, harmful",
+"near": [
+485,
+210,
+614,
+687,
+171,
+874,
+257
+]
+},
+{
+"id": 27,
+"word": "advocate",
+"def": "Speak or argue in favor of (verb); a person who pleads for a cause or on behalf of another person (noun)",
+"near": [
+756,
+335,
+483,
+284,
+903,
+69,
+231,
+57
+]
+},
+{
+"id": 28,
+"word": "aerie",
+"def": "Dwelling or fortress built on a high place; the nest of a bird of prey, such as an eagle or hawk, built on a mountain or cliff",
+"near": [
+774,
+680,
+104,
+511,
+292,
+995,
+684,
+732
+]
+},
+{
+"id": 29,
+"word": "aesthetic",
+"def": "Concerning the appreciation of beauty or good taste, pertaining to the science of what is beautiful (adj); a sense of beauty and taste of a particular time and place (noun)",
+"near": [
+762,
+204,
+492,
+462,
+832,
+950,
+311,
+163
+]
+},
+{
+"id": 30,
+"word": "affable",
+"def": "Warm and friendly, pleasant, approachable",
+"near": [
+302,
+815,
+116,
+353,
+434
+]
+},
+{
+"id": 31,
+"word": "affectation",
+"def": "Fake behavior (such as in speech or dress) adopted to give a certain impression",
+"near": [
+109,
+694,
+478,
+202,
+751,
+308,
+591,
+324
+]
+},
+{
+"id": 32,
+"word": "aggrandize",
+"def": "Make greater; exaggerate",
+"near": [
+463,
+84,
+52,
+440,
+37,
+483,
+341,
+42
+]
+},
+{
+"id": 33,
+"word": "aggregate",
+"def": "Gather together, amount to (verb); constituting a whole made up of constituent parts (adj)",
+"near": [
+146,
+383,
+703,
+776,
+900,
+820,
+881,
+273
+]
+},
+{
+"id": 34,
+"word": "alacrity",
+"def": "Cheerful or speedy willingness",
+"near": [
+251
+]
+},
+{
+"id": 35,
+"word": "albeit",
+"def": "Although, even though",
+"near": [
+613,
+280,
+854
+]
+},
+{
+"id": 36,
+"word": "alienate",
+"def": "Cause to become unfriendly, hostile, or distant",
+"near": [
+52,
+901,
+145,
+38,
+642,
+221,
+485,
+792
+]
+},
+{
+"id": 37,
+"word": "alleviate",
+"def": "Lessen, make easier to endure",
+"near": [
+341,
+633,
+67,
+590,
+199,
+594,
+165,
+10
+]
+},
+{
+"id": 38,
+"word": "aloof",
+"def": "Distant physically or emotionally; reserved; indifferent",
+"near": [
+221,
+883,
+473,
+36,
+449,
+807,
+912,
+297
+]
+},
+{
+"id": 39,
+"word": "amalgamate",
+"def": "Blend, merge, or unite",
+"near": [
+146,
+166,
+175,
+866,
+830,
+469,
+993
+]
+},
+{
+"id": 40,
+"word": "ambiguous",
+"def": "Not clear, hard to understand, open to having several meanings or interpretations",
+"near": [
+948,
+674,
+556,
+348,
+861,
+126,
+626,
+112
+]
+},
+{
+"id": 41,
+"word": "ambivalent",
+"def": "Uncertain; unable to decide, or wanting to do two contradictory things at once",
+"near": [
+803,
+964,
+225,
+171,
+307,
+63,
+850,
+502
+]
+},
+{
+"id": 42,
+"word": "ameliorate",
+"def": "Improve; make better or more bearable",
+"near": [
+301,
+691,
+285,
+645,
+84,
+52,
+440,
+32
+]
+},
+{
+"id": 43,
+"word": "amortize",
+"def": "Gradually pay off a debt, or gradually write off an asset",
+"near": [
+396,
+415,
+230,
+657,
+799,
+913,
+628,
+231
+]
+},
+{
+"id": 44,
+"word": "anachronism",
+"def": "Something that is not in its correct historical time; a mistake in chronology, such as by assigning a person or event to the wrong time period",
+"near": [
+323,
+234,
+846,
+236,
+881,
+131,
+498,
+138
+]
+},
+{
+"id": 45,
+"word": "analgesia",
+"def": "Pain relief; inability to feel pain",
+"near": [
+883,
+504,
+49,
+590,
+676,
+818,
+784,
+558
+]
+},
+{
+"id": 46,
+"word": "analogous",
+"def": "Comparable, corresponding in some particular way (making a good analogy)",
+"near": [
+574,
+328,
+571,
+100,
+3,
+29,
+599,
+685
+]
+},
+{
+"id": 47,
+"word": "anarchy",
+"def": "Absence of law or government; chaos, disorder",
+"near": [
+55,
+930,
+539,
+840,
+494,
+118,
+257,
+664
+]
+},
+{
+"id": 48,
+"word": "annul",
+"def": "Make void or null, cancel, abolish (usually of laws or other established rules)",
+"near": [
+801,
+608,
+706,
+271,
+494,
+896,
+909,
+640
+]
+},
+{
+"id": 49,
+"word": "anodyne",
+"def": "Medicine that relieves pain (noun); soothing, relieving pain (adj) Manhattan Prep 1000 GRE Words: Definitions Study online at quizlet.com/_8mddh",
+"near": [
+45,
+883,
+504,
+590,
+909,
+673,
+80,
+649
+]
+},
+{
+"id": 50,
+"word": "anoint",
+"def": "Rub or sprinkle oil on; make sacred, such as by a ceremony that includes applying oil to someone",
+"near": [
+821,
+808,
+84,
+52,
+440,
+32,
+37,
+483
+]
+},
+{
+"id": 51,
+"word": "anomaly",
+"def": "Deviation from what is common; inconsistency",
+"near": [
+241,
+702,
+602,
+766,
+186,
+598,
+9,
+147
+]
+},
+{
+"id": 52,
+"word": "antagonize",
+"def": "Make hostile or unfriendly",
+"near": [
+36,
+901,
+485,
+692,
+972,
+84,
+440,
+32
+]
+},
+{
+"id": 53,
+"word": "antedate",
+"def": "Be older than, precede in time; assign to an earlier date",
+"near": [
+625,
+70,
+74,
+65,
+846,
+789,
+44,
+138
+]
+},
+{
+"id": 54,
+"word": "antithetical",
+"def": "Directly opposed, opposite; involving antithesis (the rhetorical act of placing two phrases opposite one another for contrast, as in love me or hate me)",
+"near": [
+187,
+177,
+171,
+609,
+707,
+756,
+266,
+454
+]
+},
+{
+"id": 55,
+"word": "apathy",
+"def": "Not caring; absence of feeling; lack of interest or concern",
+"near": [
+473,
+926,
+47,
+858,
+108,
+954,
+552,
+492
+]
+},
+{
+"id": 56,
+"word": "apocryphal",
+"def": "Of questionable authenticity; false",
+"near": [
+275,
+787,
+381,
+125,
+137,
+255,
+201,
+865
+]
+},
+{
+"id": 57,
+"word": "apostate",
+"def": "Person who deserts a party, cause, religion, etc.",
+"near": [
+546,
+610,
+662,
+342,
+27,
+994,
+257,
+107
+]
+},
+{
+"id": 58,
+"word": "apostle",
+"def": "Pioneer of a reform movement (originally, an early follower of Jesus)",
+"near": [
+465,
+956,
+578,
+545
+]
+},
+{
+"id": 59,
+"word": "apposite",
+"def": "Highly appropriate, suitable, or relevant",
+"near": [
+387,
+913,
+351,
+920,
+648,
+974,
+751,
+333
+]
+},
+{
+"id": 60,
+"word": "apprise",
+"def": "Inform, give notice to",
+"near": [
+479,
+157,
+880,
+3,
+161,
+893,
+305,
+537
+]
+},
+{
+"id": 61,
+"word": "approbation",
+"def": "Praise or approval, especially formal approval",
+"near": [
+302,
+652,
+324,
+536,
+825,
+524,
+226,
+202
+]
+},
+{
+"id": 62,
+"word": "appropriate",
+"def": "Set aside or authorize (such as money) for a particular purpose; take for one's own use",
+"near": [
+270,
+387,
+889,
+717,
+59,
+444,
+571,
+625
+]
+},
+{
+"id": 63,
+"word": "arbiter",
+"def": "Judge, umpire, person empowered to decide matters at hand",
+"near": [
+205,
+177,
+803,
+616,
+409,
+757,
+41,
+541
+]
+},
+{
+"id": 64,
+"word": "arcane",
+"def": "Known or understood by only a few; obscure, secret",
+"near": [
+321,
+781,
+25,
+527,
+495,
+189,
+618,
+949
+]
+},
+{
+"id": 65,
+"word": "archaic",
+"def": "Characteristic of an earlier period, ancient, primitive",
+"near": [
+817,
+53,
+70,
+862,
+479,
+408,
+820,
+432
+]
+},
+{
+"id": 66,
+"word": "ardent",
+"def": "Very passionate, devoted, or enthusiastic",
+"near": [
+91,
+345,
+417,
+927,
+904,
+280,
+662
+]
+},
+{
+"id": 67,
+"word": "arduous",
+"def": "Very difficult, strenuous; severe, hard to endure",
+"near": [
+633,
+499,
+37,
+197,
+626,
+17,
+785,
+347
+]
+},
+{
+"id": 68,
+"word": "arrogate",
+"def": "Claim or take presumptuously or without the right to do so",
+"near": [
+308,
+201,
+717,
+784,
+980,
+507,
+444,
+897
+]
+},
+{
+"id": 69,
+"word": "articulate",
+"def": "Using language in a clear, fluent way (adj); speak distinctly or give clarity to an idea (verb)",
+"near": [
+391,
+978,
+202,
+710,
+527,
+570,
+27,
+537
+]
+},
+{
+"id": 70,
+"word": "artifact",
+"def": "Any object made by humans, especially those from an earlier time, such as those excavated by archaeologists",
+"near": [
+53,
+65,
+878,
+214,
+622,
+846,
+530,
+693
+]
+},
+{
+"id": 71,
+"word": "artless",
+"def": "Free of deceit or craftiness, natural, genuine; lacking skill or knowledge, crude, uncultured",
+"near": [
+405,
+385,
+244,
+75,
+735,
+747,
+319,
+236
+]
+},
+{
+"id": 72,
+"word": "ascertain",
+"def": "Find out with certainty",
+"near": [
+953,
+768,
+803
+]
+},
+{
+"id": 73,
+"word": "ascetic",
+"def": "abstinent or austere in lifestyle (adj); a person who leads an austere and simple life without material pleasures, esp. someone who does this for religious reasons",
+"near": [
+87,
+883,
+417,
+904,
+862,
+434,
+468,
+820
+]
+},
+{
+"id": 74,
+"word": "ascribe",
+"def": "Assign or credit to a certain cause or source",
+"near": [
+308,
+458,
+478,
+53,
+283,
+269,
+789,
+31
+]
+},
+{
+"id": 75,
+"word": "aseptic",
+"def": "Free from germs",
+"near": [
+236,
+332,
+564,
+71,
+182
+]
+},
+{
+"id": 76,
+"word": "asperity",
+"def": "Rigor, severity; harshness or sharpness of tone; roughness of surface",
+"near": [
+620
+]
+},
+{
+"id": 77,
+"word": "aspersions",
+"def": "Damaging remarks, defamation, slander",
+"near": [
+834
+]
+},
+{
+"id": 78,
+"word": "assail",
+"def": "Attack violently, assault",
+"near": [
+457,
+938,
+215,
+103,
+922,
+224,
+791,
+411
+]
+},
+{
+"id": 79,
+"word": "assiduous",
+"def": "Persevering, diligent, constant",
+"near": [
+841
+]
+},
+{
+"id": 80,
+"word": "assuage",
+"def": "Make milder, relieve; soothe, pacify, or calm",
+"near": [
+594,
+558,
+649,
+698,
+549,
+448,
+697,
+407
+]
+},
+{
+"id": 81,
+"word": "attenuate",
+"def": "Weaken or thin out",
+"near": [
+304,
+440,
+917,
+297,
+774,
+945,
+827
+]
+},
+{
+"id": 82,
+"word": "attuned",
+"def": "In harmony; in sympathetic relationship",
+"near": [
+497,
+906
+]
+},
+{
+"id": 83,
+"word": "audacious",
+"def": "Very bold or brave, often in a rude or reckless way; extremely original",
+"near": [
+412,
+704,
+619,
+218,
+901,
+727,
+733,
+406
+]
+},
+{
+"id": 84,
+"word": "augment",
+"def": "Make larger",
+"near": [
+645,
+342,
+52,
+440,
+32,
+37,
+483,
+341
+]
+},
+{
+"id": 85,
+"word": "augury",
+"def": "Telling the future, such as through supernatural means",
+"near": [
+267,
+966,
+729,
+754,
+836,
+725,
+124,
+757
+]
+},
+{
+"id": 86,
+"word": "august",
+"def": "Venerable, majestic; inspiring admiration",
+"near": [
+890
+]
+},
+{
+"id": 87,
+"word": "austere",
+"def": "Severe in manner or appearance; very self- disciplined, ascetic; without luxury or ease; sober or serious",
+"near": [
+73,
+862,
+649,
+904,
+923,
+701,
+962,
+206
+]
+},
+{
+"id": 88,
+"word": "autonomous",
+"def": "Self-governing, independent",
+"near": [
+923,
+92,
+909,
+87,
+153,
+915
+]
+},
+{
+"id": 89,
+"word": "avarice",
+"def": "Insatiable greed; a miserly desire to hoard wealth",
+"near": [
+196,
+915
+]
+},
+{
+"id": 90,
+"word": "aver",
+"def": "Declare or affirm with confidence",
+"near": [
+228,
+381,
+240,
+792
+]
+},
+{
+"id": 91,
+"word": "avid",
+"def": "Enthusiastic, dedicated, passionate; excessively desirous",
+"near": [
+66,
+345,
+927,
+857,
+280,
+742,
+743,
+362
+]
+},
+{
+"id": 92,
+"word": "axiom",
+"def": "Self-evident truth requiring no proof; universally or generally accepted principle",
+"near": [
+848,
+576,
+893,
+271,
+88,
+457,
+643,
+878
+]
+},
+{
+"id": 93,
+"word": "balk",
+"def": "Refuse to proceed or to do something",
+"near": [
+510
+]
+},
+{
+"id": 94,
+"word": "balloon",
+"def": "Swell or puff out; increase rapidly",
+"near": [
+742,
+261,
+746,
+16,
+119,
+107,
+194
+]
+},
+{
+"id": 95,
+"word": "banal",
+"def": "Lacking freshness and originality; clich\u00e9",
+"near": [
+936,
+228,
+191,
+552,
+492,
+451,
+875,
+650
+]
+},
+{
+"id": 96,
+"word": "bane",
+"def": "Something that ruins or spoils",
+"near": [
+572,
+107
+]
+},
+{
+"id": 97,
+"word": "base",
+"def": "Morally low, mean, dishonorable; of little or no value; crude and unrefined; counterfeit",
+"near": [
+435,
+694,
+836,
+316,
+385,
+546,
+306,
+944
+]
+},
+{
+"id": 98,
+"word": "baying",
+"def": "Howling in a deep way, like a dog or wolf",
+"near": [
+810,
+550,
+958,
+350,
+319,
+481,
+14,
+460
+]
+},
+{
+"id": 99,
+"word": "belie",
+"def": "Contradict or misrepresent",
+"near": []
+},
+{
+"id": 100,
+"word": "beneficent",
+"def": "Doing good",
+"near": [
+881,
+688,
+822,
+517,
+243,
+112,
+204,
+237
+]
+},
+{
+"id": 101,
+"word": "benign",
+"def": "Harmless; favorable; kindly, gentle, or beneficial; not cancerous",
+"near": [
+487,
+160,
+637,
+638,
+750,
+545
+]
+},
+{
+"id": 102,
+"word": "bent",
+"def": "Personal inclination or tendency",
+"near": [
+735,
+747,
+724,
+569,
+250,
+253,
+675,
+723
+]
+},
+{
+"id": 103,
+"word": "besiege",
+"def": "Attack, overwhelm, crowd in on or surround",
+"near": [
+503,
+401,
+142,
+457,
+215,
+78,
+922,
+224
+]
+},
+{
+"id": 104,
+"word": "bevy",
+"def": "Group of birds or other animals that stay close together; any large group",
+"near": [
+690,
+184,
+773,
+853,
+737,
+662,
+146,
+225
+]
+},
+{
+"id": 105,
+"word": "bifurcate",
+"def": "To fork into two branches or divide into two halves",
+"near": []
+},
+{
+"id": 106,
+"word": "bilk",
+"def": "Cheat or defraud",
+"near": []
+},
+{
+"id": 107,
+"word": "blight",
+"def": "Disease that kills plants rapidly, or any cause of decay or destruction (noun); ruin or cause to wither (verb)",
+"near": [
+119,
+96,
+665,
+572,
+742,
+27,
+94,
+666
+]
+},
+{
+"id": 108,
+"word": "blithe",
+"def": "Joyous, merry; excessively carefree (so as to ignore more important concerns)",
+"near": [
+854,
+55,
+407,
+869,
+129,
+731,
+565,
+742
+]
+},
+{
+"id": 109,
+"word": "bogus",
+"def": "Fake, fraudulent",
+"near": [
+150,
+694,
+31
+]
+},
+{
+"id": 110,
+"word": "bolster",
+"def": "Strengthen or support",
+"near": [
+371,
+121,
+181,
+887,
+893,
+269,
+825
+]
+},
+{
+"id": 111,
+"word": "bombastic",
+"def": "(Of speech or writing) far too showy or dramatic than is appropriate; pretentious",
+"near": [
+398,
+840,
+811,
+644,
+387,
+357,
+362,
+59
+]
+},
+{
+"id": 112,
+"word": "bonhomie",
+"def": "Friendliness, open and simple good heartedness",
+"near": [
+126,
+882,
+100,
+40,
+606,
+688,
+822,
+517
+]
+},
+{
+"id": 113,
+"word": "boor",
+"def": "Rude, ill-mannered, or insensitive person; a peasant or country bumpkin",
+"near": [
+571,
+618,
+901,
+83,
+820,
+418,
+630,
+825
+]
+},
+{
+"id": 114,
+"word": "brandish",
+"def": "Shake, wave, or flourish, as a weapon",
+"near": [
+119
+]
+},
+{
+"id": 115,
+"word": "brook",
+"def": "Suffer or tolerate",
+"near": [
+160,
+185
+]
+},
+{
+"id": 116,
+"word": "bucolic",
+"def": "Pertaining to shepherds; suggesting a peaceful and pleasant view of rural life",
+"near": [
+434,
+820,
+698,
+30,
+629,
+257,
+407,
+522
+]
+},
+{
+"id": 117,
+"word": "buffer",
+"def": "Something that shields, protects, absorbs shock, or cushions",
+"near": [
+690,
+416
+]
+},
+{
+"id": 118,
+"word": "bureaucracy",
+"def": "Government characterized by many bureaus and petty administrators or by excessive, seemingly meaningless requirements",
+"near": [
+156,
+123,
+865,
+459,
+988,
+768,
+169,
+703
+]
+},
+{
+"id": 119,
+"word": "burgeon",
+"def": "Grow or flourish rapidly; put forth buds or shoots (of a plant)",
+"near": [
+397,
+107,
+114,
+742,
+295,
+94,
+641,
+712
+]
+},
+{
+"id": 120,
+"word": "burnish",
+"def": "Polish, make smooth and lustrous",
+"near": [
+84,
+52,
+440,
+32,
+37,
+483,
+341,
+42
+]
+},
+{
+"id": 121,
+"word": "buttress",
+"def": "Support or encourage (verb); a support or prop, esp. projecting from and supporting the wall of a building (noun)",
+"near": [
+110,
+181,
+887,
+987,
+893,
+339,
+825,
+371
+]
+},
+{
+"id": 122,
+"word": "bygone",
+"def": "Past, former (adj); that which is in the past (usually plural noun)",
+"near": [
+318,
+808,
+339,
+872,
+903,
+376,
+798,
+676
+]
+},
+{
+"id": 123,
+"word": "cacophony",
+"def": "Harsh, discordant, or meaningless mixture of sounds",
+"near": [
+259,
+239,
+400,
+424,
+523,
+17,
+861,
+716
+]
+},
+{
+"id": 124,
+"word": "calumny",
+"def": "Malicious lie intended to hurt someone's reputation; the act of telling such lies",
+"near": [
+85,
+730,
+215,
+213,
+849,
+321,
+240,
+286
+]
+},
+{
+"id": 125,
+"word": "canard",
+"def": "Rumor, a false or baseless story",
+"near": [
+787,
+298,
+56,
+381,
+137,
+255,
+201,
+865
+]
+},
+{
+"id": 126,
+"word": "candid",
+"def": "Open, sincere, honest",
+"near": [
+480,
+112,
+882,
+40,
+545
+]
+},
+{
+"id": 127,
+"word": "canonical",
+"def": "Authorized, recognized; pertaining to the canon, or body of accepted rules, standards or artistic works",
+"near": [
+663,
+732,
+859,
+756,
+706,
+848,
+522,
+92
+]
+},
+{
+"id": 128,
+"word": "capricious",
+"def": "Acting on impulse, erratic",
+"near": [
+315,
+346,
+986,
+903,
+651,
+446,
+277
+]
+},
+{
+"id": 129,
+"word": "cardinal",
+"def": "Chief, most important",
+"near": [
+731,
+565,
+854,
+616,
+935,
+108,
+768,
+646
+]
+},
+{
+"id": 130,
+"word": "cartography",
+"def": "Mapmaking",
+"near": []
+},
+{
+"id": 131,
+"word": "castigate",
+"def": "Criticize severely; punish in order to correct",
+"near": [
+953,
+804,
+797,
+975,
+138,
+44,
+930,
+784
+]
+},
+{
+"id": 132,
+"word": "catalyst",
+"def": "Causer of change",
+"near": [
+968,
+581,
+641,
+775
+]
+},
+{
+"id": 133,
+"word": "catholic",
+"def": "Universal, broad-minded",
+"near": [
+564,
+493,
+716,
+866,
+545,
+268
+]
+},
+{
+"id": 134,
+"word": "caustic",
+"def": "Capable of corroding metal or burning the skin; very critical or sarcastic",
+"near": [
+927,
+665,
+18,
+834,
+934,
+606,
+521,
+650
+]
+},
+{
+"id": 135,
+"word": "censure",
+"def": "Strong disapproval or official reprimand (noun); to issue such disapproval or reprimand (verb)",
+"near": [
+636,
+916,
+745,
+409,
+632,
+793,
+529,
+403
+]
+},
+{
+"id": 136,
+"word": "chauvinism",
+"def": "Fanatical patriotism or blind enthusiasm for military glory; undue or biased devotion to any group, cause, etc.",
+"near": [
+916,
+994,
+345,
+433,
+515,
+354,
+662,
+885
+]
+},
+{
+"id": 137,
+"word": "chicanery",
+"def": "Trickery, deception by knowingly false arguments",
+"near": [
+541,
+787,
+708,
+190,
+56,
+381,
+768,
+169
+]
+},
+{
+"id": 138,
+"word": "chronological",
+"def": "Arranged in or relating to time order",
+"near": [
+804,
+666,
+846,
+131,
+930,
+220,
+44,
+905
+]
+},
+{
+"id": 139,
+"word": "circumscribe",
+"def": "Strictly limit a role, range of activity, or area; in math, to be constructed around so as to touch as many points as possible",
+"near": [
+488,
+782,
+919,
+233,
+351,
+586,
+605,
+849
+]
+},
+{
+"id": 140,
+"word": "circumspect",
+"def": "Cautious, prudent; careful to consider the circumstances and consequences",
+"near": [
+205,
+757,
+170,
+857,
+638
+]
+},
+{
+"id": 141,
+"word": "clamber",
+"def": "Climb awkwardly or with difficulty, scramble",
+"near": []
+},
+{
+"id": 142,
+"word": "clamor",
+"def": "Noisy uproar or protest, as from a crowd; a loud, continuous noise",
+"near": [
+234,
+938,
+976,
+103,
+401,
+373,
+866,
+400
+]
+},
+{
+"id": 143,
+"word": "clinch",
+"def": "Make final or settle conclusively; to fasten or hold together",
+"near": [
+146,
+195,
+445,
+892,
+376,
+147,
+13,
+273
+]
+},
+{
+"id": 144,
+"word": "cloying",
+"def": "Disgustingly or distastefully sweet",
+"near": [
+990,
+326
+]
+},
+{
+"id": 145,
+"word": "coagulate",
+"def": "Cause a liquid to become solid or semisolid",
+"near": [
+36,
+642,
+447,
+792,
+231,
+471,
+365,
+892
+]
+},
+{
+"id": 146,
+"word": "coalesce",
+"def": "Come together, unite; fuse together",
+"near": [
+273,
+178,
+773,
+722,
+456,
+143,
+104,
+39
+]
+},
+{
+"id": 147,
+"word": "coda",
+"def": "Final part of a musical composition; an ending, esp. one that sums up what has come before",
+"near": [
+722,
+195,
+146,
+456,
+143,
+194,
+523,
+799
+]
+},
+{
+"id": 148,
+"word": "coffer",
+"def": "Chest for storing valuables; financial resources, a treasury",
+"near": [
+207
+]
+},
+{
+"id": 149,
+"word": "cogent",
+"def": "Very convincing, logical",
+"near": [
+351
+]
+},
+{
+"id": 150,
+"word": "collude",
+"def": "Conspire; cooperate for illegal or fraudulent purposes",
+"near": [
+109,
+188,
+62,
+277,
+838,
+803,
+397
+]
+},
+{
+"id": 151,
+"word": "commensurate",
+"def": "The same in size, extent, etc., equivalent; proportional",
+"near": [
+846,
+907,
+548,
+942,
+426
+]
+},
+{
+"id": 152,
+"word": "compendium",
+"def": "Concise but complete summary; a list or collection",
+"near": [
+721,
+309,
+908,
+527,
+779,
+919,
+890,
+873
+]
+},
+{
+"id": 153,
+"word": "complacent",
+"def": "Self-satisfied, smug; overly content (and therefore lazy, neglectful, or some other bad quality)",
+"near": [
+349,
+452,
+475,
+542,
+88,
+200,
+647,
+534
+]
+},
+{
+"id": 154,
+"word": "complaisant",
+"def": "Eager to please; cheerfully complying",
+"near": [
+985,
+347,
+826,
+857,
+631,
+350
+]
+},
+{
+"id": 155,
+"word": "complementary",
+"def": "Completing; fitting together well; filling mutual needs",
+"near": [
+146,
+920,
+273,
+178,
+691,
+560,
+618,
+773
+]
+},
+{
+"id": 156,
+"word": "compliant",
+"def": "Obeying, submissive; following the requirements",
+"near": [
+894,
+624,
+118,
+350
+]
+},
+{
+"id": 157,
+"word": "concede",
+"def": "Give in, admit, yield; acknowledge reluctantly; grant or give up (such as giving up land after losing a war)",
+"near": [
+537,
+918,
+344,
+894,
+60,
+713,
+880,
+3
+]
+},
+{
+"id": 158,
+"word": "conciliatory",
+"def": "Reconciling, appeasing, attempting to make the peace",
+"near": [
+697,
+617,
+84,
+52,
+440,
+32,
+37,
+483
+]
+},
+{
+"id": 159,
+"word": "concur",
+"def": "Approve, agree",
+"near": [
+185,
+15
+]
+},
+{
+"id": 160,
+"word": "condone",
+"def": "Overlook, tolerate, regard as harmless",
+"near": [
+487,
+115,
+185,
+978,
+6,
+101,
+958,
+583
+]
+},
+{
+"id": 161,
+"word": "confer",
+"def": "Consult, compare views; bestow or give",
+"near": [
+257,
+916,
+908,
+376,
+116,
+60,
+157,
+629
+]
+},
+{
+"id": 162,
+"word": "confound",
+"def": "Confuse, frustrate; mix up or make worse",
+"near": [
+440,
+327,
+663,
+84,
+52,
+32,
+37,
+483
+]
+},
+{
+"id": 163,
+"word": "connoisseur",
+"def": "Expert, especially in the fine arts; person of educated, refined tastes",
+"near": [
+311,
+223,
+492,
+867,
+29,
+832,
+204,
+950
+]
+},
+{
+"id": 164,
+"word": "connote",
+"def": "Suggest or imply in addition to the precise, literal meaning",
+"near": [
+548,
+328,
+583,
+16,
+598,
+722,
+368,
+712
+]
+},
+{
+"id": 165,
+"word": "console",
+"def": "Lessen the suffering or grief of (verb); a control panel, or small table or cabinet (noun)",
+"near": [
+402,
+590,
+528,
+626,
+910,
+37,
+669,
+278
+]
+},
+{
+"id": 166,
+"word": "consolidate",
+"def": "Unite, combine, solidify, make coherent",
+"near": [
+469,
+246,
+39,
+146,
+175,
+830,
+84,
+52
+]
+},
+{
+"id": 167,
+"word": "constrict",
+"def": "Squeeze, compress; restrict the freedom of",
+"near": [
+545,
+498
+]
+},
+{
+"id": 168,
+"word": "construe",
+"def": "Interpret or translate",
+"near": [
+792
+]
+},
+{
+"id": 169,
+"word": "contentious",
+"def": "Controversial; prone to causing arguments, especially gratuitous or petty ones",
+"near": [
+708,
+768,
+254,
+137,
+193,
+118,
+850,
+402
+]
+},
+{
+"id": 170,
+"word": "contextualize",
+"def": "Place in context, such as by giving the background or circumstances",
+"near": [
+479,
+680,
+140,
+511,
+638,
+684,
+603,
+466
+]
+},
+{
+"id": 171,
+"word": "contraries",
+"def": "Things that are opposing; either of two opposite things",
+"near": [
+26,
+502,
+177,
+839,
+424,
+519,
+968,
+340
+]
+},
+{
+"id": 172,
+"word": "contrite",
+"def": "Remorseful; feeling sorry for one's offenses or sins",
+"near": [
+676,
+943,
+443,
+810,
+490,
+55,
+520,
+889
+]
+},
+{
+"id": 173,
+"word": "contumacious",
+"def": "Rebellious; stubbornly disobedient",
+"near": [
+785
+]
+},
+{
+"id": 174,
+"word": "conundrum",
+"def": "Riddle, the answer to which involves a play on words; any mystery",
+"near": [
+307,
+744,
+837,
+609,
+527,
+842,
+856,
+326
+]
+},
+{
+"id": 175,
+"word": "converge",
+"def": "Move towards one another or towards a point; unite",
+"near": [
+723,
+476,
+830,
+919,
+39,
+605,
+146,
+166
+]
+},
+{
+"id": 176,
+"word": "conversant",
+"def": "Knowledgeable about or experienced with",
+"near": [
+319,
+256,
+339,
+766,
+857,
+867,
+409,
+983
+]
+},
+{
+"id": 177,
+"word": "conversely",
+"def": "In an opposite way; on the other hand",
+"near": [
+409,
+171,
+54,
+63,
+541,
+187,
+266,
+274
+]
+},
+{
+"id": 178,
+"word": "convoke",
+"def": "Call together, as to a meeting",
+"near": [
+295,
+146,
+273,
+773,
+143,
+104,
+33,
+155
+]
+},
+{
+"id": 179,
+"word": "convoluted",
+"def": "Twisted; very complicated",
+"near": [
+513
+]
+},
+{
+"id": 180,
+"word": "copious",
+"def": "Plentiful, bountiful",
+"near": []
+},
+{
+"id": 181,
+"word": "corroborate",
+"def": "Support, add evidence to",
+"near": [
+269,
+893,
+110,
+121,
+298,
+887,
+193,
+825
+]
+},
+{
+"id": 182,
+"word": "cosmopolitan",
+"def": "Belonging to the entire world, at home globally; free from local or national prejudices or attachments",
+"near": [
+502,
+75,
+303,
+338,
+236,
+213,
+332,
+582
+]
+},
+{
+"id": 183,
+"word": "cosset",
+"def": "Treat as a pet, pamper",
+"near": [
+550,
+363,
+854
+]
+},
+{
+"id": 184,
+"word": "coterie",
+"def": "Close or exclusive group, clique",
+"near": [
+104,
+690,
+342,
+628,
+774,
+453,
+662,
+225
+]
+},
+{
+"id": 185,
+"word": "countenance",
+"def": "Facial expression or face (noun); approve or tolerate (verb)",
+"near": [
+159,
+115,
+160,
+501,
+528,
+652,
+620,
+302
+]
+},
+{
+"id": 186,
+"word": "counterintuitive",
+"def": "Against what one would intuitively expect",
+"near": [
+51,
+950,
+840,
+494,
+766,
+982,
+598,
+585
+]
+},
+{
+"id": 187,
+"word": "counterpoint",
+"def": "Contrasting item, opposite; a complement; the use of contrast or interplay in a work of art",
+"near": [
+54,
+497,
+177,
+808,
+171,
+625,
+233,
+663
+]
+},
+{
+"id": 188,
+"word": "counterproductive",
+"def": "Defeating the purpose; preventing the intended goal",
+"near": [
+20,
+321,
+286,
+150,
+62,
+227,
+277,
+124
+]
+},
+{
+"id": 189,
+"word": "covert",
+"def": "Secret, veiled, undercover",
+"near": [
+321,
+64,
+629
+]
+},
+{
+"id": 190,
+"word": "crafty",
+"def": "Cunning, skillful in deception or underhanded schemes",
+"near": [
+988,
+562,
+885,
+405,
+137,
+945,
+541,
+277
+]
+},
+{
+"id": 191,
+"word": "craven",
+"def": "Very cowardly, lacking courage",
+"near": [
+764,
+199,
+936,
+228,
+552,
+492,
+95,
+451
+]
+},
+{
+"id": 192,
+"word": "credibility",
+"def": "Believability, trustworthiness",
+"near": [
+240
+]
+},
+{
+"id": 193,
+"word": "credulous",
+"def": "Gullible; prone to believing or trusting too easily or without enough evidence",
+"near": [
+833,
+269,
+181,
+308,
+616,
+929,
+893,
+169
+]
+},
+{
+"id": 194,
+"word": "crescendo",
+"def": "Steady increase in force, intensity, or the loudness of a musical passage; a climactic moment or peak",
+"near": [
+19,
+447,
+746,
+742,
+94,
+147,
+16,
+874
+]
+},
+{
+"id": 195,
+"word": "culminate",
+"def": "Reach the highest point or final stage",
+"near": [
+19,
+396,
+465,
+919,
+143,
+605,
+147,
+995
+]
+},
+{
+"id": 196,
+"word": "cupidity",
+"def": "Greed, great or excessive desire",
+"near": [
+89,
+714,
+703,
+585,
+900,
+915,
+994,
+488
+]
+},
+{
+"id": 197,
+"word": "curmudgeon",
+"def": "Bad-tempered, difficult person; grouch",
+"near": [
+901,
+67,
+783,
+499,
+290,
+347,
+666,
+13
+]
+},
+{
+"id": 198,
+"word": "cynical",
+"def": "Thinking the worst of others' motivations; bitterly pessimistic",
+"near": [
+236,
+250,
+278,
+834,
+972,
+604
+]
+},
+{
+"id": 199,
+"word": "daunt",
+"def": "Discourage, dishearten, lessen the courage of",
+"near": [
+222,
+191,
+37,
+594,
+590,
+165,
+10
+]
+},
+{
+"id": 200,
+"word": "debase",
+"def": "Degrade; lower in quality, value, rank, etc.; lower in moral quality",
+"near": [
+1,
+323,
+286,
+484,
+479,
+408,
+432,
+435
+]
+},
+{
+"id": 201,
+"word": "debunk",
+"def": "Expose, ridicule, or disprove false or exaggerated claims",
+"near": [
+947,
+68,
+529,
+557,
+932,
+787,
+56,
+381
+]
+},
+{
+"id": 202,
+"word": "declaim",
+"def": "Speak in an impassioned, pompous, or oratorical manner; give a formal speech",
+"near": [
+398,
+939,
+69,
+31,
+324,
+652,
+571,
+639
+]
+},
+{
+"id": 203,
+"word": "declivity",
+"def": "Downward slope",
+"near": []
+},
+{
+"id": 204,
+"word": "decorous",
+"def": "Behaving with propriety and good taste; polite",
+"near": [
+751,
+29,
+100,
+492,
+832,
+950,
+311,
+163
+]
+},
+{
+"id": 205,
+"word": "deem",
+"def": "Judge; consider",
+"near": [
+63,
+140
+]
+},
+{
+"id": 206,
+"word": "deface",
+"def": "Vandalize, mar the appearance of",
+"near": [
+572,
+701,
+962,
+255,
+87
+]
+},
+{
+"id": 207,
+"word": "default",
+"def": "Failure to act, neglect (noun); fail to fulfill an obligation, especially a financial one (verb)",
+"near": [
+370,
+851,
+523,
+148,
+263,
+854,
+756,
+544
+]
+},
+{
+"id": 208,
+"word": "deference",
+"def": "Respectful submission; yielding to the authority or opinion of another",
+"near": [
+635,
+955,
+799,
+777,
+902,
+271,
+825,
+494
+]
+},
+{
+"id": 209,
+"word": "deflect",
+"def": "Cause to curve; turn aside, esp. from a straight course; avoid",
+"near": [
+660,
+265,
+705,
+315,
+320,
+819,
+314,
+62
+]
+},
+{
+"id": 210,
+"word": "deleterious",
+"def": "Harmful, unhealthful",
+"near": [
+26,
+485,
+614,
+687
+]
+},
+{
+"id": 211,
+"word": "delimit",
+"def": "Fix, mark, or define the boundaries of",
+"near": [
+879,
+212,
+408,
+924
+]
+},
+{
+"id": 212,
+"word": "delineate",
+"def": "Mark the outline of; sketch; describe in detail",
+"near": [
+879,
+25,
+386,
+583,
+211,
+347,
+298,
+408
+]
+},
+{
+"id": 213,
+"word": "demagogue",
+"def": "A leader who lies and gains power by arousing the passions and especially prejudices of the people",
+"near": [
+864,
+483,
+354,
+761,
+124,
+956,
+714,
+462
+]
+},
+{
+"id": 214,
+"word": "demur",
+"def": "Show reluctance or object, especially for moral reasons",
+"near": [
+732,
+70,
+599,
+622,
+530,
+403,
+570,
+930
+]
+},
+{
+"id": 215,
+"word": "denigrate",
+"def": "Belittle, attack the reputation of",
+"near": [
+248,
+240,
+457,
+872,
+78,
+879,
+124,
+103
+]
+},
+{
+"id": 216,
+"word": "denote",
+"def": "Be a name or symbol for",
+"near": [
+842,
+615,
+673,
+971,
+909,
+924
+]
+},
+{
+"id": 217,
+"word": "deride",
+"def": "Mock, scoff at, laugh at contemptuously",
+"near": [
+287
+]
+},
+{
+"id": 218,
+"word": "derivative",
+"def": "Derived from something else; not original",
+"near": [
+619,
+733,
+406,
+765,
+83,
+717,
+789,
+825
+]
+},
+{
+"id": 219,
+"word": "desiccate",
+"def": "Thoroughly dried up, dehydrated",
+"near": [
+830
+]
+},
+{
+"id": 220,
+"word": "desultory",
+"def": "Lacking consistency or order, disconnected, sporadic; going off topic",
+"near": [
+913,
+229,
+230,
+868,
+804,
+246,
+387,
+727
+]
+},
+{
+"id": 221,
+"word": "detached",
+"def": "Impartial, disinterested; unconcerned, distant, aloof",
+"near": [
+245,
+38,
+441,
+36,
+473,
+242,
+493
+]
+},
+{
+"id": 222,
+"word": "deterrent",
+"def": "Something that restrains or discourages",
+"near": [
+199
+]
+},
+{
+"id": 223,
+"word": "diaphanous",
+"def": "Very sheer, fine, translucent",
+"near": [
+674,
+163,
+634
+]
+},
+{
+"id": 224,
+"word": "diatribe",
+"def": "Bitter, abusive attack or criticism; rant",
+"near": [
+922,
+457,
+215,
+78,
+103,
+821,
+768,
+974
+]
+},
+{
+"id": 225,
+"word": "dichotomy",
+"def": "Division into two parts or into two contradictory groups",
+"near": [
+307,
+41,
+104,
+989,
+662,
+184,
+744,
+599
+]
+},
+{
+"id": 226,
+"word": "dictum",
+"def": "Formal or authoritative pronouncement; saying or proverb",
+"near": [
+576,
+652,
+61,
+302,
+202,
+802,
+803,
+257
+]
+},
+{
+"id": 227,
+"word": "didactic",
+"def": "Intended to instruct; teaching, or teaching a moral lesson",
+"near": [
+285,
+732,
+321,
+286,
+599,
+188,
+214,
+930
+]
+},
+{
+"id": 228,
+"word": "diffident",
+"def": "Lacking confidence, shy",
+"near": [
+90,
+240,
+850,
+936,
+191,
+552,
+492,
+95
+]
+},
+{
+"id": 229,
+"word": "diffuse",
+"def": "Spread widely, disseminate (verb); dispersed, widely spread out, or wordy and going off- topic (adj)",
+"near": [
+252,
+256,
+913,
+220,
+689,
+686,
+746,
+742
+]
+},
+{
+"id": 230,
+"word": "digress",
+"def": "Go off-topic when speaking or writing",
+"near": [
+913,
+811,
+220,
+387,
+728,
+229,
+411,
+639
+]
+},
+{
+"id": 231,
+"word": "dilate",
+"def": "To become wider or make wider, cause to expand; to speak or write at length, elaborate upon",
+"near": [
+36,
+261,
+145,
+27,
+642,
+792,
+248,
+783
+]
+},
+{
+"id": 232,
+"word": "dilatory",
+"def": "Slow, late; procrastinating or stalling for time",
+"near": [
+531,
+390,
+846,
+44,
+138,
+518,
+942,
+310
+]
+},
+{
+"id": 233,
+"word": "dilettante",
+"def": "Person who takes up an art or activity for amusement only or in a superficial way",
+"near": [
+587,
+782,
+717,
+310,
+68,
+321,
+187,
+139
+]
+},
+{
+"id": 234,
+"word": "din",
+"def": "Loud, confused noise, esp. for a long period of time",
+"near": [
+142,
+808,
+44,
+400,
+323,
+878,
+881,
+743
+]
+},
+{
+"id": 235,
+"word": "dirge",
+"def": "A funeral or mourning song or poem",
+"near": [
+293,
+528,
+324,
+523
+]
+},
+{
+"id": 236,
+"word": "disabuse",
+"def": "Free someone from a mistake in thinking",
+"near": [
+75,
+198,
+856,
+332,
+604,
+343,
+44,
+564
+]
+},
+{
+"id": 237,
+"word": "discerning",
+"def": "Having good judgment or insight; able to distinguish mentally",
+"near": [
+243,
+688,
+21,
+822,
+517,
+520,
+495,
+100
+]
+},
+{
+"id": 238,
+"word": "discomfiting",
+"def": "Disconcerting, confusing, frustrating",
+"near": []
+},
+{
+"id": 239,
+"word": "discordant",
+"def": "Harsh or inharmonious in sound; disagreeing, incongruous",
+"near": [
+123,
+259,
+400,
+466,
+523,
+17,
+861,
+663
+]
+},
+{
+"id": 240,
+"word": "discredit",
+"def": "Injure the reputation of, destroy credibility of or confidence in",
+"near": [
+192,
+228,
+90,
+215,
+248,
+872,
+945,
+879
+]
+},
+{
+"id": 241,
+"word": "discrepancy",
+"def": "Difference or inconsistency",
+"near": [
+51,
+620,
+831
+]
+},
+{
+"id": 242,
+"word": "discrete",
+"def": "Separate, distinct, detached, existing as individual parts",
+"near": [
+989,
+249,
+889,
+745,
+221,
+971,
+493,
+876
+]
+},
+{
+"id": 243,
+"word": "discriminating",
+"def": "Judicious, discerning, having good judgment or insight",
+"near": [
+237,
+517,
+688,
+21,
+822,
+100,
+267,
+606
+]
+},
+{
+"id": 244,
+"word": "disingenuous",
+"def": "Insincere, not genuine",
+"near": [
+694,
+480,
+71
+]
+},
+{
+"id": 245,
+"word": "disinterested",
+"def": "Unbiased, impartial; not interested",
+"near": [
+441,
+221,
+473,
+250,
+622
+]
+},
+{
+"id": 246,
+"word": "disjointed",
+"def": "Disconnected, not coherent, jerky; having the joints separated",
+"near": [
+166,
+220,
+571,
+732,
+701,
+962,
+443,
+473
+]
+},
+{
+"id": 247,
+"word": "dismiss",
+"def": "Allow to disperse or leave; fire from a job; put aside or reject, especially after only a brief consideration",
+"near": [
+270,
+252,
+799,
+511,
+919,
+333,
+894,
+847
+]
+},
+{
+"id": 248,
+"word": "disparage",
+"def": "Belittle, put down; bring shame upon, discredit",
+"near": [
+215,
+240,
+295,
+783,
+712,
+255,
+231,
+270
+]
+},
+{
+"id": 249,
+"word": "disparate",
+"def": "Distinct, different",
+"near": [
+420,
+745,
+242,
+842,
+424,
+277
+]
+},
+{
+"id": 250,
+"word": "dispassionate",
+"def": "Unbiased, not having a selfish or personal motivation; calm, lacking emotion",
+"near": [
+889,
+473,
+622,
+102,
+443,
+441,
+198,
+245
+]
+},
+{
+"id": 251,
+"word": "dispatch",
+"def": "Speed, promptness; send off or deal with in a speedy way",
+"near": [
+34,
+789,
+554,
+43,
+230,
+657,
+799,
+913
+]
+},
+{
+"id": 252,
+"word": "disperse",
+"def": "Scatter, spread widely, cause to vanish",
+"near": [
+229,
+256,
+689,
+686,
+746,
+742,
+247,
+107
+]
+},
+{
+"id": 253,
+"word": "disposition",
+"def": "A person's general or natural mood; tendency",
+"near": [
+735,
+747,
+102,
+908,
+579,
+576,
+543,
+724
+]
+},
+{
+"id": 254,
+"word": "disquieting",
+"def": "Disturbing, causing anxiety",
+"near": [
+402,
+169,
+860,
+8
+]
+},
+{
+"id": 255,
+"word": "dissemble",
+"def": "Mislead, conceal the truth, put on a false appearance of",
+"near": [
+730,
+701,
+962,
+787,
+206,
+457,
+712,
+56
+]
+},
+{
+"id": 256,
+"word": "disseminate",
+"def": "Scatter, spread about, broadcast",
+"near": [
+252,
+229,
+689,
+686,
+746,
+742,
+671,
+176
+]
+},
+{
+"id": 257,
+"word": "dissent",
+"def": "Disagree or take an opposing view, esp. in relation to a formal body such as a government, political party, or church; such a view",
+"near": [
+26,
+916,
+908,
+161,
+859,
+376,
+815,
+57
+]
+},
+{
+"id": 258,
+"word": "dissolution",
+"def": "Dissolving, the state of having been dissolved; breaking bonds or breaking up of a group of people; death, disintegration; sinking into extreme hedonism, vice, and degradation",
+"near": [
+782,
+376,
+773,
+474,
+713,
+500,
+899,
+906
+]
+},
+{
+"id": 259,
+"word": "dissonance",
+"def": "Harsh, inharmonious sound; cacophony; disagreement",
+"near": [
+123,
+239,
+523,
+17,
+861,
+529,
+400,
+834
+]
+},
+{
+"id": 260,
+"word": "distaff",
+"def": "Female, esp. relating to the maternal side of the family; women or women's work; a staff that holds wool or flax for spinning",
+"near": [
+519,
+9,
+445,
+376,
+663,
+666,
+143,
+13
+]
+},
+{
+"id": 261,
+"word": "distend",
+"def": "Swell, expand, stretch, bloat",
+"near": [
+94,
+231
+]
+},
+{
+"id": 262,
+"word": "distill",
+"def": "Purify; extract the essential elements of",
+"near": [
+502,
+484,
+420,
+827
+]
+},
+{
+"id": 263,
+"word": "dither",
+"def": "Act indecisively (verb); a state of fear or trembling excitement",
+"near": [
+992,
+796,
+394,
+876,
+731,
+207,
+668,
+733
+]
+},
+{
+"id": 264,
+"word": "diurnal",
+"def": "Occurring every day; happening in the daytime (rather than at night)",
+"near": [
+907,
+617,
+372,
+713,
+920,
+346,
+869,
+868
+]
+},
+{
+"id": 265,
+"word": "diverge",
+"def": "Differ, deviate; branch off or turn aside, as from a path",
+"near": [
+209,
+270,
+819,
+582,
+62,
+910,
+43,
+247
+]
+},
+{
+"id": 266,
+"word": "divest",
+"def": "Deprive or strip of a rank, title, etc., or of clothing or gear; to sell off holdings (opposite of invest)",
+"near": [
+507,
+177,
+480,
+671,
+171,
+912,
+54,
+791
+]
+},
+{
+"id": 267,
+"word": "divine",
+"def": "Discover through divination or supernatural means; perceive by insight",
+"near": [
+85,
+966,
+729,
+688,
+836,
+243,
+755,
+21
+]
+},
+{
+"id": 268,
+"word": "doctrinaire",
+"def": "Person who applies doctrine in an impractical or rigid and close-minded way (noun); merely theoretical, impractical, or fanatical about other people accepting one's ideas (adj)",
+"near": [
+770,
+690,
+345,
+924,
+376,
+545,
+453,
+617
+]
+},
+{
+"id": 269,
+"word": "document",
+"def": "Support with evidence, cite sources in a detailed way, create documentary evidence of",
+"near": [
+181,
+893,
+193,
+512,
+74,
+110,
+121,
+283
+]
+},
+{
+"id": 270,
+"word": "doff",
+"def": "Take off (such as clothes), put aside; remove one's hat as a gesture",
+"near": [
+62,
+336,
+247,
+265,
+697,
+717,
+712,
+255
+]
+},
+{
+"id": 271,
+"word": "dogma",
+"def": "A system of principles laid down by an authority; established belief",
+"near": [
+494,
+576,
+92,
+22,
+48,
+431,
+799,
+777
+]
+},
+{
+"id": 272,
+"word": "dormant",
+"def": "Asleep, inactive, on a break",
+"near": [
+476,
+815,
+558,
+413,
+498
+]
+},
+{
+"id": 273,
+"word": "dovetail",
+"def": "Join or fit together",
+"near": [
+146,
+909,
+178,
+773,
+143,
+104,
+33,
+155
+]
+},
+{
+"id": 274,
+"word": "droll",
+"def": "Funny in an odd way",
+"near": [
+281,
+986,
+177,
+548,
+392,
+428,
+779,
+722
+]
+},
+{
+"id": 275,
+"word": "dubious",
+"def": "Doubtful, questionable, suspect",
+"near": [
+56
+]
+},
+{
+"id": 276,
+"word": "dupe",
+"def": "Person who is easily fooled or used (noun); to fool or exploit (verb)",
+"near": [
+929,
+987,
+287,
+783,
+978,
+509,
+27,
+386
+]
+},
+{
+"id": 277,
+"word": "duplicity",
+"def": "Deceit, double-dealing, acting in two different ways for the purpose of deception",
+"near": [
+249,
+420,
+405,
+128,
+781,
+715,
+842,
+424
+]
+},
+{
+"id": 278,
+"word": "dyspeptic",
+"def": "Grumpy, pessimistic, irritable; suffering from dyspepsia (indigestion)",
+"near": [
+509,
+374,
+198,
+402,
+165
+]
+},
+{
+"id": 279,
+"word": "e.g.",
+"def": "For example, such as",
+"near": [
+656
+]
+},
+{
+"id": 280,
+"word": "ebullient",
+"def": "Very enthusiastic, lively, excited; bubbling as though being boiled",
+"near": [
+35,
+66,
+969,
+345,
+91,
+375,
+693,
+850
+]
+},
+{
+"id": 281,
+"word": "eccentric",
+"def": "Peculiar, odd, deviating from the norm esp. in a whimsical way",
+"near": [
+986,
+274,
+432,
+346,
+617,
+177,
+548,
+392
+]
+},
+{
+"id": 282,
+"word": "echelon",
+"def": "A level, rank or grade; the people at that level",
+"near": [
+892,
+773,
+422,
+702,
+299,
+872,
+1,
+200
+]
+},
+{
+"id": 283,
+"word": "eclectic",
+"def": "Selecting the best of everything or from many diverse sources",
+"near": [
+637,
+601,
+74,
+957,
+269,
+886,
+710,
+118
+]
+},
+{
+"id": 284,
+"word": "eclipse",
+"def": "The obscuring of one thing by another, such as the sun by the moon or a person by a more famous or talented person (noun); to obscure, darken, make less important (verb)",
+"near": [
+646,
+27,
+565,
+903,
+171,
+968,
+854,
+649
+]
+},
+{
+"id": 285,
+"word": "edify",
+"def": "Uplift, enlighten, instruct or improve in a spiritual or moral way",
+"near": [
+227,
+42,
+691,
+732,
+599,
+214,
+930,
+294
+]
+},
+{
+"id": 286,
+"word": "efficacy",
+"def": "The quality of being able to produce the intended effect",
+"near": [
+430,
+305,
+802,
+200,
+321,
+495,
+838,
+783
+]
+},
+{
+"id": 287,
+"word": "effigy",
+"def": "Representation or image of a person, esp. a crude facsimile used to mock a hated person",
+"near": [
+217,
+276,
+783,
+386,
+356,
+385,
+97,
+71
+]
+},
+{
+"id": 288,
+"word": "effrontery",
+"def": "Shameless boldness",
+"near": [
+798
+]
+},
+{
+"id": 289,
+"word": "egalitarian",
+"def": "Related to belief in the equality of all people, esp. in political, economic, or social spheres",
+"near": [
+773,
+658,
+385,
+702,
+22,
+431,
+20,
+257
+]
+},
+{
+"id": 290,
+"word": "egregious",
+"def": "Extraordinarily or conspicuously bad; glaring",
+"near": [
+737,
+197,
+901,
+666,
+783,
+13,
+153
+]
+},
+{
+"id": 291,
+"word": "egress",
+"def": "An exit or the action of exiting",
+"near": [
+463,
+369,
+636,
+331,
+783,
+20,
+825
+]
+},
+{
+"id": 292,
+"word": "elated",
+"def": "Very happy, in high spirits",
+"near": [
+407,
+969,
+995,
+732,
+531,
+543,
+299,
+564
+]
+},
+{
+"id": 293,
+"word": "elegy",
+"def": "Song or poem of sorrow, esp. for a deceased person",
+"near": [
+528,
+235,
+482,
+27,
+417,
+287,
+710,
+780
+]
+},
+{
+"id": 294,
+"word": "elevate",
+"def": "Raise, lift up; lift the spirits of; move up to a higher rank or status or raise up to a higher spiritual or intellectual plane",
+"near": [
+306,
+872,
+1,
+476,
+876,
+292,
+285,
+175
+]
+},
+{
+"id": 295,
+"word": "elicit",
+"def": "Call forth, bring out, evoke",
+"near": [
+178,
+641,
+248,
+119,
+611
+]
+},
+{
+"id": 296,
+"word": "eloquent",
+"def": "Marked by forceful, fluid, apt speech; expressive, emotionally moving",
+"near": [
+450,
+875,
+827,
+38,
+449,
+934,
+324,
+916
+]
+},
+{
+"id": 297,
+"word": "emaciate",
+"def": "Make abnormally thin, cause to physically waste away",
+"near": [
+81,
+650,
+519,
+945,
+38,
+917,
+386,
+608
+]
+},
+{
+"id": 298,
+"word": "embellish",
+"def": "Decorate, add ornamentation; enhance (a story) with fictional or fanciful details",
+"near": [
+181,
+306,
+125,
+212,
+986,
+583,
+346,
+347
+]
+},
+{
+"id": 299,
+"word": "eminent",
+"def": "Prominent, distinguished, of high rank",
+"near": [
+292,
+995,
+732,
+773,
+872,
+1,
+282,
+564
+]
+},
+{
+"id": 300,
+"word": "empirical",
+"def": "Coming from, based on, or able to be verified by experience or experimentation; not purely based on theory",
+"near": [
+726,
+894,
+889,
+346,
+607,
+606,
+338,
+495
+]
+},
+{
+"id": 301,
+"word": "emulate",
+"def": "Copy in an attempt to equal or be better than",
+"near": [
+42,
+313,
+399,
+645,
+749,
+874,
+9
+]
+},
+{
+"id": 302,
+"word": "encomium",
+"def": "Warm, glowing praise, esp. a formal expression of praise",
+"near": [
+652,
+61,
+324,
+536,
+524,
+30,
+620,
+185
+]
+},
+{
+"id": 303,
+"word": "endemic",
+"def": "Native, local; natural, specific to, or confined to a particular place",
+"near": [
+735,
+747,
+680,
+253,
+511,
+708,
+571,
+182
+]
+},
+{
+"id": 304,
+"word": "enervate",
+"def": "Weaken, tire",
+"near": [
+827,
+81,
+440,
+945
+]
+},
+{
+"id": 305,
+"word": "engender",
+"def": "Produce, give rise to, cause to exist; procreate",
+"near": [
+286,
+838,
+677,
+792,
+60,
+157,
+107,
+994
+]
+},
+{
+"id": 306,
+"word": "enhance",
+"def": "Raise to a higher value, desirability, etc.",
+"near": [
+294,
+298,
+323,
+654,
+200,
+97,
+617,
+924
+]
+},
+{
+"id": 307,
+"word": "enigma",
+"def": "Puzzle, mystery, riddle; mysterious or contradictory person",
+"near": [
+174,
+965,
+225,
+41,
+629,
+482,
+27,
+417
+]
+},
+{
+"id": 308,
+"word": "entitlement",
+"def": "Having the right to certain privileges; believing, sometimes without cause, that one deserves or has a right to certain privileges",
+"near": [
+68,
+74,
+478,
+784,
+507,
+193,
+980,
+31
+]
+},
+{
+"id": 309,
+"word": "enumerate",
+"def": "Count or list; specify one-by-one",
+"near": [
+882,
+152
+]
+},
+{
+"id": 310,
+"word": "ephemeral",
+"def": "Lasting only a short time, fleeting",
+"near": [
+931,
+361,
+681,
+977,
+846,
+604,
+321,
+630
+]
+},
+{
+"id": 311,
+"word": "epicure",
+"def": "Person with cultivated, refined tastes, esp. in food and wine",
+"near": [
+163,
+492,
+970,
+29,
+832,
+204,
+950,
+763
+]
+},
+{
+"id": 312,
+"word": "equanimity",
+"def": "Composure, evenness of mind; mental or emotional stability, esp. under stress",
+"near": [
+693,
+955,
+831,
+641,
+819,
+543,
+491,
+889
+]
+},
+{
+"id": 313,
+"word": "equitable",
+"def": "Fair, equal, just",
+"near": [
+441,
+301,
+465,
+464,
+598,
+874,
+9,
+360
+]
+},
+{
+"id": 314,
+"word": "equivocate",
+"def": "Use unclear language to deceive or avoid committing to a position",
+"near": [
+427,
+710,
+320,
+885,
+634,
+625,
+847,
+442
+]
+},
+{
+"id": 315,
+"word": "erratic",
+"def": "Inconsistent, wandering, having no fixed course",
+"near": [
+128,
+875,
+209,
+472,
+986,
+571,
+732,
+701
+]
+},
+{
+"id": 316,
+"word": "erroneous",
+"def": "Mistaken, in error; improper, morally incorrect",
+"near": [
+478,
+950,
+546,
+944,
+370,
+97,
+987
+]
+},
+{
+"id": 317,
+"word": "ersatz",
+"def": "Artificial, synthetic; being an inferior substitute",
+"near": [
+571,
+903,
+667,
+756,
+24,
+566,
+789,
+731
+]
+},
+{
+"id": 318,
+"word": "erstwhile",
+"def": "Former, previous (adj); in the past, formerly (adv)",
+"near": [
+122,
+808,
+970,
+339,
+872,
+903,
+376,
+537
+]
+},
+{
+"id": 319,
+"word": "erudite",
+"def": "Scholarly, knowledgeable; possessing deep, often systematic, knowledge",
+"near": [
+176,
+71,
+925,
+810,
+958,
+98,
+481,
+14
+]
+},
+{
+"id": 320,
+"word": "eschew",
+"def": "Shun, avoid, abstain from",
+"near": [
+13,
+7,
+209,
+314,
+660,
+416
+]
+},
+{
+"id": 321,
+"word": "esoteric",
+"def": "Understood by or intended for only a few; secret",
+"near": [
+64,
+527,
+495,
+189,
+781,
+286,
+188,
+911
+]
+},
+{
+"id": 322,
+"word": "estimable",
+"def": "Worthy of esteem, admirable; able to be estimated",
+"near": [
+536,
+1,
+495,
+448,
+471,
+569,
+286,
+699
+]
+},
+{
+"id": 323,
+"word": "ethos",
+"def": "The character, personality, or moral values specific to a person, group, time period, etc.",
+"near": [
+881,
+599,
+44,
+200,
+513,
+234,
+940,
+732
+]
+},
+{
+"id": 324,
+"word": "eulogy",
+"def": "Speech of praise or written work of praise, esp. a speech given at a funeral",
+"near": [
+302,
+536,
+652,
+524,
+61,
+978,
+804,
+589
+]
+},
+{
+"id": 325,
+"word": "euphemism",
+"def": "Substitution of a mild, inoffensive, or indirect expression for one that is considered offensive or too direct",
+"near": [
+487,
+773,
+614,
+623,
+508,
+355,
+652,
+334
+]
+},
+{
+"id": 326,
+"word": "euphony",
+"def": "Pleasing or sweet sound, especially as formed by a harmonious use of words",
+"near": [
+466,
+856,
+699,
+144,
+990,
+523,
+609,
+625
+]
+},
+{
+"id": 327,
+"word": "exacerbate",
+"def": "Make worse (more violent, severe, etc.), inflame; irritate or embitter (a person)",
+"near": [
+440,
+612,
+162,
+521,
+649,
+590,
+17,
+563
+]
+},
+{
+"id": 328,
+"word": "exacting",
+"def": "Very severe in making demands; requiring precise attention",
+"near": [
+331,
+347,
+882,
+164,
+583,
+415,
+17,
+459
+]
+},
+{
+"id": 329,
+"word": "exculpate",
+"def": "Clear from guilt or blame",
+"near": [
+332,
+797,
+495,
+458,
+409,
+549,
+674,
+556
+]
+},
+{
+"id": 330,
+"word": "exhaustive",
+"def": "Comprehensive, thorough, exhausting a topic or subject, accounting for all possibilities; draining, tending to exhaust",
+"near": [
+689,
+741,
+387,
+773,
+739,
+230,
+977,
+913
+]
+},
+{
+"id": 331,
+"word": "exigent",
+"def": "Requiring immediate attention, action, or aid; excessively demanding",
+"near": [
+347,
+328,
+415,
+291,
+459,
+728,
+847,
+463
+]
+},
+{
+"id": 332,
+"word": "exonerate",
+"def": "Clear from blame or accusation; free from a responsibility",
+"near": [
+329,
+458,
+75,
+505,
+3,
+236,
+797,
+495
+]
+},
+{
+"id": 333,
+"word": "expedient",
+"def": "Suitable, proper; effective, often at the expense of ethics or other considerations",
+"near": [
+934,
+488,
+727,
+59,
+351,
+920,
+247,
+648
+]
+},
+{
+"id": 334,
+"word": "explicit",
+"def": "Direct, clear, fully revealed; clearly depicting sex or nudity",
+"near": [
+745,
+832,
+325,
+495,
+329,
+829,
+549,
+332
+]
+},
+{
+"id": 335,
+"word": "exponent",
+"def": "Person who expounds or explains; champion, advocate, or representative",
+"near": [
+27,
+482,
+417,
+287,
+710,
+780,
+904,
+714
+]
+},
+{
+"id": 336,
+"word": "expurgate",
+"def": "Censor; remove objectionable or offensive parts",
+"near": [
+614,
+508,
+270,
+355,
+989,
+325,
+225,
+744
+]
+},
+{
+"id": 337,
+"word": "extemporaneous",
+"def": "Done without preparation (esp. of a speech), or with some preparation but no notes; improvised, done on the spur of the moment",
+"near": [
+630,
+683,
+566,
+379,
+980,
+869,
+324,
+393
+]
+},
+{
+"id": 338,
+"word": "extraneous",
+"def": "Irrelevant; foreign, coming from without, not belonging",
+"near": [
+502,
+894,
+992,
+607,
+515,
+182,
+300,
+444
+]
+},
+{
+"id": 339,
+"word": "extrapolate",
+"def": "Conjecture about an unknown by projecting information about something known; predict by projecting past experience",
+"near": [
+823,
+122,
+176,
+121,
+256,
+766,
+808,
+902
+]
+},
+{
+"id": 340,
+"word": "facetious",
+"def": "Joking, humorous, esp. inappropriately; not serious, concerned with frivolous things",
+"near": [
+516,
+935,
+171,
+582,
+649,
+857,
+869,
+402
+]
+},
+{
+"id": 341,
+"word": "facilitate",
+"def": "Make easier, help the progress of",
+"near": [
+37,
+445,
+951,
+9,
+545,
+993,
+84,
+52
+]
+},
+{
+"id": 342,
+"word": "faction",
+"def": "Group or clique within a larger organization; party strife and dissension",
+"near": [
+184,
+84,
+662,
+488,
+57,
+462,
+645,
+104
+]
+},
+{
+"id": 343,
+"word": "fallacious",
+"def": "Containing a fallacy, or mistake in logic; logically unsound; deceptive",
+"near": [
+236,
+856,
+580,
+933,
+44,
+357,
+728,
+358
+]
+},
+{
+"id": 344,
+"word": "fallow",
+"def": "Left unplanted (of land); not in use",
+"near": [
+918,
+625,
+157,
+856,
+326,
+314,
+62,
+566
+]
+},
+{
+"id": 345,
+"word": "fanatical",
+"def": "Excessively devoted, enthusiastic, or zealous in an uncritical way",
+"near": [
+66,
+91,
+417,
+904,
+280,
+268,
+574,
+136
+]
+},
+{
+"id": 346,
+"word": "fanciful",
+"def": "Whimsical, capricious; imaginary; freely imaginative rather than based on reason or reality",
+"near": [
+986,
+128,
+740,
+300,
+715,
+281,
+622,
+298
+]
+},
+{
+"id": 347,
+"word": "fastidious",
+"def": "Excessively particular, difficult to please; painstaking, meticulous, requiring excessive attention to detail",
+"near": [
+331,
+583,
+328,
+154,
+197,
+67,
+670,
+415
+]
+},
+{
+"id": 348,
+"word": "fathom",
+"def": "Measure the depth of (usually of water) as with a sounding line; penetrate and discover the meaning of, understand",
+"near": [
+861,
+40,
+686,
+267,
+503,
+674,
+556,
+842
+]
+},
+{
+"id": 349,
+"word": "fatuous",
+"def": "Foolish, silly, esp. in a smug or complacent manner",
+"near": [
+574,
+153,
+571,
+716,
+599,
+751,
+667,
+923
+]
+},
+{
+"id": 350,
+"word": "fawn",
+"def": "Show affection or try to please in the manner of a dog; try to win favor through flattery and submissive behavior",
+"near": [
+751,
+156,
+483,
+98,
+154,
+905,
+506,
+214
+]
+},
+{
+"id": 351,
+"word": "feasible",
+"def": "Possible; logical or likely; suitable",
+"near": [
+149,
+750,
+59,
+920,
+648,
+948,
+333,
+638
+]
+},
+{
+"id": 352,
+"word": "fecund",
+"def": "Fruitful, fertile; capable of abundantly producing offspring, vegetation, or creative or intellectual work",
+"near": [
+665,
+736,
+961,
+380,
+663,
+967,
+134,
+412
+]
+},
+{
+"id": 353,
+"word": "felicitous",
+"def": "Admirably appropriate, very well-suited for the occasion; pleasant, fortunate, marked by happiness",
+"near": [
+387,
+30,
+59,
+755,
+920,
+916,
+751,
+116
+]
+},
+{
+"id": 354,
+"word": "fervid",
+"def": "Very hot; heated in passion or enthusiasm",
+"near": [
+994,
+428,
+927,
+969,
+213,
+359,
+136
+]
+},
+{
+"id": 355,
+"word": "fetid",
+"def": "Stinking; having an offensive smell",
+"near": [
+763,
+614,
+832,
+508,
+336,
+325,
+571,
+732
+]
+},
+{
+"id": 356,
+"word": "fidelity",
+"def": "Faithfulness, loyalty; strict observance of duty; accuracy in reproducing a sound or image",
+"near": [
+959,
+538,
+523,
+287,
+573,
+861,
+123,
+239
+]
+},
+{
+"id": 357,
+"word": "figurative",
+"def": "Metaphorical, based on figures of speech; containing many figures of speech (as fancy- sounding writing); related to portraying human or animal figures",
+"near": [
+840,
+111,
+324,
+978,
+362,
+300,
+879,
+816
+]
+},
+{
+"id": 358,
+"word": "finesse",
+"def": "Extreme delicacy, subtlety, or diplomacy in handling a sensitive situation or in a performance or skill (noun); use tact or diplomacy; employ a deceptive strategy (verb)",
+"near": [
+563,
+474,
+376,
+678,
+790,
+625,
+71,
+580
+]
+},
+{
+"id": 359,
+"word": "flag",
+"def": "Get tired, lose enthusiasm; hang limply or droop",
+"near": [
+370,
+354,
+969,
+568,
+776,
+905,
+994,
+136
+]
+},
+{
+"id": 360,
+"word": "fledgling",
+"def": "A young bird that has just recently gotten its feathers, an inexperienced person (noun); new or inexperienced (adj)",
+"near": [
+961,
+609,
+619,
+313,
+104,
+465,
+595,
+464
+]
+},
+{
+"id": 361,
+"word": "fleeting",
+"def": "Passing quickly, transitory",
+"near": [
+931,
+310,
+579,
+977
+]
+},
+{
+"id": 362,
+"word": "florid",
+"def": "Reddish or rosy; flowery, showy, or excessively fancy",
+"near": [
+826,
+111,
+591,
+742,
+357,
+743,
+345,
+91
+]
+},
+{
+"id": 363,
+"word": "flout",
+"def": "Treat with disdain, contempt, or scorn (usually of rules)",
+"near": [
+550,
+183,
+706,
+547,
+930,
+950,
+854,
+573
+]
+},
+{
+"id": 364,
+"word": "fluke",
+"def": "Stroke of luck, something accidentally successful",
+"near": [
+407
+]
+},
+{
+"id": 365,
+"word": "foment",
+"def": "Incite, instigate, stir up, promote the growth of; apply medicated liquid to a body part",
+"near": [
+859,
+145,
+447,
+521,
+397,
+989,
+496,
+225
+]
+},
+{
+"id": 366,
+"word": "forage",
+"def": "Wander in search of; rummage, hunt, make a raid",
+"near": [
+84,
+52,
+440,
+32,
+37,
+483,
+341,
+42
+]
+},
+{
+"id": 367,
+"word": "ford",
+"def": "Place where a river or similar body of water is shallow enough to walk or ride a vehicle across (noun); to cross at such a place (verb)",
+"near": [
+833,
+680,
+511,
+496,
+684,
+993,
+859,
+466
+]
+},
+{
+"id": 368,
+"word": "foreshadow",
+"def": "Indicate or suggest beforehand, presage",
+"near": [
+724,
+25,
+369,
+722,
+712,
+391,
+164,
+491
+]
+},
+{
+"id": 369,
+"word": "forestall",
+"def": "Delay, hinder, prevent by taking action beforehand",
+"near": [
+368,
+724,
+888,
+627,
+741,
+583,
+396,
+291
+]
+},
+{
+"id": 370,
+"word": "forfeit",
+"def": "Surrender or lose as a result of an error, crime, or failure to fulfill an obligation",
+"near": [
+207,
+478,
+792,
+359,
+316,
+776,
+380,
+523
+]
+},
+{
+"id": 371,
+"word": "fortify",
+"def": "Strengthen, invigorate, encourage",
+"near": [
+110,
+463,
+121,
+393
+]
+},
+{
+"id": 372,
+"word": "fortuitous",
+"def": "Happening by chance; lucky",
+"near": [
+907,
+755,
+713,
+920,
+868,
+814,
+264,
+617
+]
+},
+{
+"id": 373,
+"word": "fracas",
+"def": "Noisy disturbance or fight; brawl",
+"near": [
+938,
+760,
+142
+]
+},
+{
+"id": 374,
+"word": "fractious",
+"def": "Unruly, troublemaking; irritable",
+"near": [
+509,
+278
+]
+},
+{
+"id": 375,
+"word": "frenetic",
+"def": "Wildly excited, frantic, distracted",
+"near": [
+693,
+280,
+647
+]
+},
+{
+"id": 376,
+"word": "fringe",
+"def": "On the margin, periphery (adj); the people in a group who hold the most extreme views (noun)",
+"near": [
+677,
+773,
+662,
+474,
+258,
+445,
+629,
+906
+]
+},
+{
+"id": 377,
+"word": "frugal",
+"def": "Economical, thrifty, not wasteful with money; inexpensive",
+"near": [
+736,
+738,
+444,
+881,
+880,
+862,
+691,
+62
+]
+},
+{
+"id": 378,
+"word": "fulminate",
+"def": "Explode, detonate; attack verbally in a vehement, thunderous way",
+"near": [
+975,
+457,
+215,
+78,
+103,
+922,
+945,
+224
+]
+},
+{
+"id": 379,
+"word": "furtive",
+"def": "Done secretly; stealthy, sly, shifty",
+"near": [
+337,
+683,
+869,
+630,
+980
+]
+},
+{
+"id": 380,
+"word": "futile",
+"def": "Producing no useful result, ineffective; trivial or unimportant",
+"near": [
+935,
+615,
+665,
+608,
+467,
+989,
+768,
+352
+]
+},
+{
+"id": 381,
+"word": "gainsay",
+"def": "Declare false, deny; oppose",
+"near": [
+90,
+799,
+608,
+787,
+792,
+56,
+125,
+137
+]
+},
+{
+"id": 382,
+"word": "gambol",
+"def": "Frolic; skip or leap playfully",
+"near": []
+},
+{
+"id": 383,
+"word": "garner",
+"def": "Gather and store; amass, collect",
+"near": [
+776,
+33,
+544
+]
+},
+{
+"id": 384,
+"word": "garrulous",
+"def": "Talkative, wordy, rambling",
+"near": [
+555,
+960,
+743,
+229
+]
+},
+{
+"id": 385,
+"word": "gauche",
+"def": "Tactless, lacking social grace, awkward, crude",
+"near": [
+658,
+71,
+386,
+289,
+97,
+287,
+936,
+228
+]
+},
+{
+"id": 386,
+"word": "gawky",
+"def": "Physically awkward (esp. of a tall, skinny person, often used to describe teenagers)",
+"near": [
+212,
+385,
+38,
+287,
+276,
+297,
+783,
+519
+]
+},
+{
+"id": 387,
+"word": "germane",
+"def": "Relevant and appropriate, on-topic",
+"near": [
+59,
+913,
+230,
+751,
+781,
+62,
+111,
+220
+]
+},
+{
+"id": 388,
+"word": "gestation",
+"def": "Pregnancy; the period from conception until birth of an animal or (metaphorically) of an idea or plan",
+"near": [
+22,
+512,
+939,
+104,
+389,
+11,
+65,
+816
+]
+},
+{
+"id": 389,
+"word": "gist",
+"def": "Main idea, essence",
+"near": [
+10,
+696,
+454,
+479,
+481,
+971,
+712,
+708
+]
+},
+{
+"id": 390,
+"word": "glacial",
+"def": "Pertaining to glaciers; cold, icy, slow, unsympathetic",
+"near": [
+232,
+531,
+412,
+522,
+394,
+401,
+839,
+116
+]
+},
+{
+"id": 391,
+"word": "glib",
+"def": "Fluent and easy in a way that suggests superficiality or insincerity",
+"near": [
+978,
+722,
+674,
+69,
+556,
+491,
+368,
+712
+]
+},
+{
+"id": 392,
+"word": "glower",
+"def": "Stare in an angry, sullen way",
+"near": [
+600,
+553,
+594,
+697,
+749,
+177,
+274,
+548
+]
+},
+{
+"id": 393,
+"word": "goad",
+"def": "Urge on (as cattle) with a pointed or electrically charged stick; spur on, stimulate, encourage",
+"near": [
+22,
+985,
+371,
+463,
+337,
+121
+]
+},
+{
+"id": 394,
+"word": "goosebumps",
+"def": "The \"bumps\" created by hairs standing up on the skin in response to cold, fear, etc.",
+"near": [
+788,
+992,
+263,
+390,
+872,
+823,
+412,
+650
+]
+},
+{
+"id": 395,
+"word": "gouge",
+"def": "Scooping or digging tool, like a chisel, or a hole made with such a tool (noun); cut or scoop out; force out a person's eye with one's thumb; swindle, extort money from (verb)",
+"near": [
+413,
+421,
+570,
+820,
+444,
+523,
+33,
+550
+]
+},
+{
+"id": 396,
+"word": "gradation",
+"def": "A progression, a process taking place gradually, in stages; one of these stages",
+"near": [
+465,
+195,
+43,
+369,
+583,
+680,
+511,
+684
+]
+},
+{
+"id": 397,
+"word": "graft",
+"def": "Insert part of a plant into another plant, where it continues to grow; join living tissue (such as skin) to part of the body where it will continue to live and grow; attach as if by grafting (verb); the part so grafted (as in a graft of skin); the act of acquiring money or other benefits through illegal means, esp. by abusing one's power (noun)",
+"near": [
+119,
+11,
+677,
+827,
+367,
+966,
+650,
+596
+]
+},
+{
+"id": 398,
+"word": "grandiloquent",
+"def": "Relating to lofty speech, esp. to the point of being pompous, overblown, bombastic",
+"near": [
+939,
+639,
+111,
+202,
+652,
+919,
+324,
+605
+]
+},
+{
+"id": 399,
+"word": "grandstand",
+"def": "Perform showily in an attempt to impress onlookers",
+"near": [
+301,
+749
+]
+},
+{
+"id": 400,
+"word": "grating",
+"def": "Irritating; harsh or discordant (of a noise); scraping",
+"near": [
+123,
+239,
+234,
+142,
+17,
+259,
+529,
+834
+]
+},
+{
+"id": 401,
+"word": "gregarious",
+"def": "Sociable, pertaining to a flock or crowd",
+"near": [
+103,
+142,
+522,
+839,
+390,
+116,
+493,
+419
+]
+},
+{
+"id": 402,
+"word": "grievous",
+"def": "Causing grief or suffering; very serious, grave; flagrant, outrageous",
+"near": [
+165,
+528,
+254,
+796,
+278,
+649,
+340,
+590
+]
+},
+{
+"id": 403,
+"word": "grouse",
+"def": "Complain or grumble (verb); a reason for complaint (noun)",
+"near": [
+883,
+214,
+468,
+923,
+618,
+346,
+632,
+793
+]
+},
+{
+"id": 404,
+"word": "grovel",
+"def": "Creep or crawl with one's face to the ground, prostrate oneself as a token of subservience, degrade or abase oneself",
+"near": [
+1,
+726,
+501,
+185,
+200,
+924
+]
+},
+{
+"id": 405,
+"word": "guile",
+"def": "Clever deceit, cunning, craftiness",
+"near": [
+71,
+190,
+988,
+277
+]
+},
+{
+"id": 406,
+"word": "hackneyed",
+"def": "So commonplace as to be stale; not fresh or original",
+"near": [
+619,
+672,
+492,
+963,
+218,
+733,
+83
+]
+},
+{
+"id": 407,
+"word": "halcyon",
+"def": "Calm and peaceful, carefree; prosperous, successful, happy",
+"near": [
+698,
+292,
+364,
+108,
+116,
+549,
+448,
+594
+]
+},
+{
+"id": 408,
+"word": "hallmark",
+"def": "A mark indicating quality, purity, genuineness, etc.; any distinguishing characteristic",
+"near": [
+479,
+879,
+432,
+65,
+200,
+211,
+212,
+286
+]
+},
+{
+"id": 409,
+"word": "hand-",
+"def": "wringing Grasping, squeezing, etc. of the hands as an expression of nervousness, guilt, etc.; extend debate over what to do about an issue",
+"near": [
+177,
+329,
+63,
+766,
+541,
+652,
+135,
+850
+]
+},
+{
+"id": 410,
+"word": "hapless",
+"def": "Unlucky, unfortunate",
+"near": []
+},
+{
+"id": 411,
+"word": "harangue",
+"def": "Long, intense verbal attack, esp. when delivered publicly",
+"near": [
+922,
+425,
+230,
+428,
+505,
+457,
+743,
+215
+]
+},
+{
+"id": 412,
+"word": "hardy",
+"def": "Bold, brave, capable of withstanding hardship, fatigue, cold, etc.",
+"near": [
+83,
+704,
+504,
+665,
+727,
+390,
+501,
+394
+]
+},
+{
+"id": 413,
+"word": "harrow",
+"def": "Farming tool that breaks up soil (noun); painfully disturb or distress (verb)",
+"near": [
+395,
+965,
+272,
+815,
+421,
+632,
+793,
+529
+]
+},
+{
+"id": 414,
+"word": "haven",
+"def": "Harbor or port; refuge, safe place",
+"near": [
+680,
+511,
+684,
+466,
+367,
+170,
+496,
+897
+]
+},
+{
+"id": 415,
+"word": "hearken",
+"def": "Listen, pay attention to",
+"near": [
+43,
+459,
+328,
+331,
+347,
+670
+]
+},
+{
+"id": 416,
+"word": "hedge",
+"def": "Avoid commitment by leaving provisions for withdrawal or changing one's mind; protect a bet by also betting on the other side",
+"near": [
+519,
+117,
+320,
+9,
+875,
+468,
+579,
+209
+]
+},
+{
+"id": 417,
+"word": "hedonist",
+"def": "Person devoted to pleasure",
+"near": [
+904,
+883,
+66,
+345,
+832,
+73,
+662,
+915
+]
+},
+{
+"id": 418,
+"word": "hegemony",
+"def": "Domination, authority; influence by one country over others socially, culturally, economically, etc.",
+"near": [
+429,
+497,
+437,
+825,
+113,
+799,
+777,
+820
+]
+},
+{
+"id": 419,
+"word": "hermetic",
+"def": "Airtight, sealed, isolated; reclusive; pertaining to alchemy, occult",
+"near": [
+629,
+522,
+401,
+839,
+390,
+116,
+493,
+127
+]
+},
+{
+"id": 420,
+"word": "heterogeneous",
+"def": "Different in type, incongruous; composed of different types of elements",
+"near": [
+249,
+842,
+424,
+466,
+277,
+262,
+239,
+710
+]
+},
+{
+"id": 421,
+"word": "hew",
+"def": "Strike, chop, or hack (as with an axe, sword. etc.); make or shape something (such as a statue) with a cutting tool",
+"near": [
+395,
+776,
+413,
+11,
+657,
+956,
+84,
+52
+]
+},
+{
+"id": 422,
+"word": "hierarchy",
+"def": "A ranked series; a classification of people according to rank, ability, etc.; a ruling body",
+"near": [
+773,
+859,
+282,
+702,
+299,
+496,
+872,
+1
+]
+},
+{
+"id": 423,
+"word": "hoary",
+"def": "Very old, gray or white as from old age",
+"near": [
+970
+]
+},
+{
+"id": 424,
+"word": "hodgepodge",
+"def": "Mixture of different kinds of things, jumble",
+"near": [
+123,
+249,
+426,
+420,
+171,
+842,
+750,
+983
+]
+},
+{
+"id": 425,
+"word": "homage",
+"def": "Honor or respect demonstrated publicly",
+"near": [
+524,
+810,
+411,
+958
+]
+},
+{
+"id": 426,
+"word": "homogeneous",
+"def": "Of the same kind; uniform throughout",
+"near": [
+846,
+689,
+686,
+424,
+907,
+548,
+942,
+750
+]
+},
+{
+"id": 427,
+"word": "hoodwink",
+"def": "Trick, deceive",
+"near": [
+988,
+314,
+885
+]
+},
+{
+"id": 428,
+"word": "hotly",
+"def": "In an intense, fiery, or heated way",
+"near": [
+354,
+411,
+520,
+739,
+177,
+274,
+548,
+392
+]
+},
+{
+"id": 429,
+"word": "husband",
+"def": "Manage prudently, sparingly, or economically; conserve",
+"near": [
+785,
+418,
+777,
+499
+]
+},
+{
+"id": 430,
+"word": "hyberbole",
+"def": "Deliberate exaggeration for effect",
+"near": [
+286,
+783,
+585
+]
+},
+{
+"id": 431,
+"word": "iconoclast",
+"def": "Attacker of cherished beliefs or institutions",
+"near": [
+22,
+271,
+848,
+726,
+289,
+545
+]
+},
+{
+"id": 432,
+"word": "idiosyncrasy",
+"def": "Characteristic or habit peculiar to an individual; peculiar quality, quirk",
+"near": [
+281,
+479,
+408,
+65,
+242,
+200,
+889,
+286
+]
+},
+{
+"id": 433,
+"word": "idolatry",
+"def": "Idol worship; excessive or unthinking devotion or adoration",
+"near": [
+136,
+703,
+900,
+196,
+488,
+515,
+347,
+954
+]
+},
+{
+"id": 434,
+"word": "idyllic",
+"def": "Presenting a positive, peaceful view of rural life (as poetry or prose); pleasant in a natural, simple way",
+"near": [
+116,
+820,
+698,
+73,
+735,
+747,
+30,
+253
+]
+},
+{
+"id": 435,
+"word": "ignoble",
+"def": "Not noble; having mean, base, low motives; low quality",
+"near": [
+97,
+564,
+200,
+836,
+85,
+981,
+286,
+484
+]
+},
+{
+"id": 436,
+"word": "illiberality",
+"def": "Narrow-mindedness, bigotry; strictness or lack of generosity",
+"near": [
+493,
+459,
+533,
+55,
+543,
+597
+]
+},
+{
+"id": 437,
+"word": "imbue",
+"def": "Permeate or saturate, as dye in a fabric; influence throughout",
+"near": [
+686,
+830,
+689,
+497,
+426,
+418,
+10
+]
+},
+{
+"id": 438,
+"word": "imminent",
+"def": "Ready to occur, impending",
+"near": []
+},
+{
+"id": 439,
+"word": "immutable",
+"def": "Unchangeable",
+"near": []
+},
+{
+"id": 440,
+"word": "impair",
+"def": "Make worse, weaken",
+"near": [
+162,
+81,
+327,
+304,
+945,
+827,
+84,
+52
+]
+},
+{
+"id": 441,
+"word": "impartial",
+"def": "Unbiased, fair",
+"near": [
+245,
+473,
+313,
+221,
+250,
+622
+]
+},
+{
+"id": 442,
+"word": "impasse",
+"def": "Position or road from which there is no escape; deadlock",
+"near": [
+847,
+314,
+896,
+498,
+728
+]
+},
+{
+"id": 443,
+"word": "impassive",
+"def": "Not having or not showing physical feeling or emotion",
+"near": [
+884,
+622,
+574,
+762,
+889,
+250,
+822,
+810
+]
+},
+{
+"id": 444,
+"word": "impecunious",
+"def": "Poor, without money",
+"near": [
+880,
+377,
+691,
+62,
+68,
+338,
+533,
+468
+]
+},
+{
+"id": 445,
+"word": "impede",
+"def": "Hold back, obstruct the progress of",
+"near": [
+13,
+341,
+480,
+641,
+376,
+143,
+912,
+9
+]
+},
+{
+"id": 446,
+"word": "imperious",
+"def": "Commanding, domineering; acting like a high-ranking person; urgent",
+"near": [
+903,
+128,
+550,
+292,
+995,
+732,
+651,
+277
+]
+},
+{
+"id": 447,
+"word": "impermeable",
+"def": "Impassable, not allowing passage through (such as by a liquid)",
+"near": [
+634,
+145,
+966,
+194,
+365,
+85,
+897,
+681
+]
+},
+{
+"id": 448,
+"word": "imperturbable",
+"def": "Calm, not able to be upset or agitated",
+"near": [
+495,
+938,
+698,
+647,
+549,
+594,
+471,
+569
+]
+},
+{
+"id": 449,
+"word": "impervious",
+"def": "Impenetrable, not able to be harmed or emotionally disturbed",
+"near": [
+38,
+495,
+296,
+448,
+471,
+569,
+286,
+699
+]
+},
+{
+"id": 450,
+"word": "impetuous",
+"def": "Passionately impulsive, marked by sudden, hasty emotion; forceful, violent",
+"near": [
+296,
+863,
+770,
+934,
+443,
+563,
+327,
+916
+]
+},
+{
+"id": 451,
+"word": "impious",
+"def": "Not religious, lacking reverence, ungodly",
+"near": [
+839,
+890,
+578,
+936,
+228,
+73,
+191,
+552
+]
+},
+{
+"id": 452,
+"word": "implacable",
+"def": "Not able to be appeased, calmed, or satisfied",
+"near": [
+495,
+153,
+448,
+471,
+569,
+286,
+699,
+237
+]
+},
+{
+"id": 453,
+"word": "implication",
+"def": "Act of implying or that which is implied; close connection, esp. in an incriminating way",
+"near": [
+690,
+454,
+184,
+911,
+533,
+617,
+628,
+104
+]
+},
+{
+"id": 454,
+"word": "implicit",
+"def": "Implied, not stated directly; involved in the very essence of something, unquestionable",
+"near": [
+911,
+389,
+598,
+453,
+696,
+479,
+481,
+54
+]
+},
+{
+"id": 455,
+"word": "implode",
+"def": "Burst inward",
+"near": []
+},
+{
+"id": 456,
+"word": "imprecation",
+"def": "Curse; prayer for harm to come to someone",
+"near": [
+567,
+722,
+146,
+147
+]
+},
+{
+"id": 457,
+"word": "impugn",
+"def": "Attack the truth or integrity of",
+"near": [
+734,
+701,
+962,
+215,
+78,
+730,
+103,
+255
+]
+},
+{
+"id": 458,
+"word": "impute",
+"def": "Credit, attribute; lay blame or responsibility for (sometimes falsely)",
+"near": [
+332,
+74,
+558,
+329,
+3,
+910,
+797,
+557
+]
+},
+{
+"id": 459,
+"word": "inadvertent",
+"def": "Unintentional; characterized by a lack of attention, careless",
+"near": [
+538,
+988,
+415,
+55,
+328,
+118,
+436,
+331
+]
+},
+{
+"id": 460,
+"word": "inasmuch",
+"def": "In like manner, considering that (contraction of \"in as much,\" generally followed by \"as\")",
+"near": [
+984,
+807,
+878,
+683,
+550,
+571,
+912,
+848
+]
+},
+{
+"id": 461,
+"word": "incarnadine",
+"def": "Blood red or flesh-colored",
+"near": [
+826
+]
+},
+{
+"id": 462,
+"word": "incendiary",
+"def": "Setting on fire, pertaining to arson; arousing strife, rebellion, etc.; \"inflaming\" the senses",
+"near": [
+29,
+213,
+840,
+342,
+494,
+843,
+584,
+247
+]
+},
+{
+"id": 463,
+"word": "incentive",
+"def": "Something that encourages greater action or effort, such as a reward",
+"near": [
+32,
+783,
+371,
+506,
+483,
+841,
+291,
+776
+]
+},
+{
+"id": 464,
+"word": "inchoate",
+"def": "Just begun, undeveloped, unorganized",
+"near": [
+817,
+313,
+465,
+598,
+360
+]
+},
+{
+"id": 465,
+"word": "incipient",
+"def": "Just beginning; in a very early stage",
+"near": [
+396,
+313,
+195,
+58,
+464,
+598,
+360
+]
+},
+{
+"id": 466,
+"word": "incongruous",
+"def": "Out of place, inappropriate, not harmonious",
+"near": [
+326,
+239,
+680,
+950,
+511,
+24,
+684,
+543
+]
+},
+{
+"id": 467,
+"word": "inconsequential",
+"def": "Insignificant, unimportant; illogical",
+"near": [
+935,
+615,
+380
+]
+},
+{
+"id": 468,
+"word": "inconstancy",
+"def": "Fickleness, unreliability; the state of changing without good reason",
+"near": [
+618,
+875,
+579,
+73,
+100,
+980,
+876,
+731
+]
+},
+{
+"id": 469,
+"word": "incorporate",
+"def": "Combine, unite; form a legal corporation; embody, give physical form to",
+"near": [
+166,
+762,
+443,
+39,
+622,
+825,
+146,
+175
+]
+},
+{
+"id": 470,
+"word": "inculcate",
+"def": "Teach persistently, implant (an idea) in a person",
+"near": [
+389,
+755,
+712,
+708,
+268,
+986,
+491,
+69
+]
+},
+{
+"id": 471,
+"word": "indefatigable",
+"def": "Untiring, not able to become fatigued",
+"near": [
+642,
+495,
+36,
+145,
+448,
+569,
+286,
+699
+]
+},
+{
+"id": 472,
+"word": "indeterminate",
+"def": "Not fixed or determined, indefinite; vague",
+"near": [
+875,
+315,
+802
+]
+},
+{
+"id": 473,
+"word": "indifferent",
+"def": "Not caring, having no interest; unbiased, impartial",
+"near": [
+441,
+245,
+55,
+883,
+250,
+38,
+954,
+221
+]
+},
+{
+"id": 474,
+"word": "indigence",
+"def": "Extreme poverty",
+"near": [
+678,
+376,
+583,
+500,
+258,
+358
+]
+},
+{
+"id": 475,
+"word": "indolent",
+"def": "Lazy, slothful",
+"near": [
+542,
+534,
+153,
+851
+]
+},
+{
+"id": 476,
+"word": "inert",
+"def": "Inactive; having little or no power to move",
+"near": [
+272,
+761,
+175,
+917,
+714,
+3,
+592,
+884
+]
+},
+{
+"id": 477,
+"word": "inexorable",
+"def": "Relentless, unyielding; not moved by pleading",
+"near": [
+884
+]
+},
+{
+"id": 478,
+"word": "infallible",
+"def": "Incapable of error; certain",
+"near": [
+490,
+308,
+316,
+74,
+370,
+987,
+31,
+643
+]
+},
+{
+"id": 479,
+"word": "inform",
+"def": "Inspire, animate; give substance, essence, or context to; be the characteristic quality of",
+"near": [
+60,
+408,
+432,
+170,
+389,
+830,
+65,
+200
+]
+},
+{
+"id": 480,
+"word": "ingenuous",
+"def": "Genuine, sincere, not holding back; naive",
+"near": [
+912,
+126,
+244,
+694,
+445,
+641,
+13,
+71
+]
+},
+{
+"id": 481,
+"word": "ingrained",
+"def": "Deep-rooted, forming part of the very essence; worked into the fiber",
+"near": [
+389,
+810,
+958,
+696,
+98,
+454,
+319,
+479
+]
+},
+{
+"id": 482,
+"word": "ingrate",
+"def": "Ungrateful person",
+"near": [
+27,
+417,
+287,
+710,
+780,
+904,
+714,
+565
+]
+},
+{
+"id": 483,
+"word": "ingratiate",
+"def": "Make an effort to gain favor with",
+"near": [
+213,
+27,
+841,
+463,
+776,
+691,
+783,
+350
+]
+},
+{
+"id": 484,
+"word": "inherent",
+"def": "Existing as a permanent, essential quality; intrinsic",
+"near": [
+502,
+262,
+200,
+971,
+876,
+942,
+535,
+286
+]
+},
+{
+"id": 485,
+"word": "inimical",
+"def": "Hostile, adverse, harmful",
+"near": [
+26,
+210,
+52,
+614,
+687,
+692,
+36,
+901
+]
+},
+{
+"id": 486,
+"word": "iniquity",
+"def": "Injustice, wickedness, sin",
+"near": [
+669,
+930
+]
+},
+{
+"id": 487,
+"word": "innocuous",
+"def": "Harmless, inoffensive",
+"near": [
+160,
+325,
+101
+]
+},
+{
+"id": 488,
+"word": "inordinate",
+"def": "Excessive, not within proper limits, unrestrained",
+"near": [
+727,
+342,
+333,
+547,
+703,
+546,
+139,
+561
+]
+},
+{
+"id": 489,
+"word": "inquest",
+"def": "Legal or judicial inquiry, especially before a jury and especially made by a coroner into the cause of someone's death; the results of such an inquiry",
+"near": [
+523,
+713,
+722,
+469,
+776,
+380,
+949,
+693
+]
+},
+{
+"id": 490,
+"word": "insensible",
+"def": "Incapable of feeling; unconscious, unaware",
+"near": [
+478,
+443,
+810,
+55,
+172,
+676,
+520,
+889
+]
+},
+{
+"id": 491,
+"word": "insinuate",
+"def": "Hint, suggest slyly; introduce (an idea) into someone's mind in a subtle, artful way",
+"near": [
+712,
+722,
+620,
+391,
+368,
+543,
+955,
+164
+]
+},
+{
+"id": 492,
+"word": "insipid",
+"def": "Dull, stale, lacking taste or interest",
+"near": [
+552,
+406,
+526,
+752,
+954,
+672,
+473,
+55
+]
+},
+{
+"id": 493,
+"word": "insular",
+"def": "Pertaining to an island; detached, standing alone; narrow-minded, provincial",
+"near": [
+221,
+242,
+436,
+133,
+872,
+823,
+522,
+394
+]
+},
+{
+"id": 494,
+"word": "insurrection",
+"def": "Rebellion or revolt against a government or similarly established authority",
+"near": [
+840,
+271,
+548,
+498,
+462,
+48,
+825,
+799
+]
+},
+{
+"id": 495,
+"word": "intelligible",
+"def": "Able to be understood, clear",
+"near": [
+321,
+64,
+781,
+329,
+911,
+448,
+549,
+471
+]
+},
+{
+"id": 496,
+"word": "inter",
+"def": "Bury (a dead body) or place in a tomb",
+"near": [
+859,
+680,
+796,
+367,
+511,
+684,
+466,
+838
+]
+},
+{
+"id": 497,
+"word": "interplay",
+"def": "Interaction, reciprocal relationship or influence",
+"near": [
+82,
+187,
+437,
+906,
+418
+]
+},
+{
+"id": 498,
+"word": "interregnum",
+"def": "A time in between two reigns or regimes during which there is no ruler; a period during which government does not function; any period of freedom from authority or break or interruption in a series",
+"near": [
+840,
+234,
+714,
+44,
+323,
+494,
+881,
+272
+]
+},
+{
+"id": 499,
+"word": "intractable",
+"def": "Difficult to control, manage, or manipulate; hard to cure; stubborn",
+"near": [
+626,
+785,
+67,
+777,
+621,
+197,
+429,
+805
+]
+},
+{
+"id": 500,
+"word": "intransigent",
+"def": "Refusing to compromise, inflexible, having extreme attitudes",
+"near": [
+642,
+474,
+678,
+376,
+583,
+258,
+571,
+732
+]
+},
+{
+"id": 501,
+"word": "intrepid",
+"def": "Fearless, brave, enduring in the face of adversity",
+"near": [
+704,
+185,
+681,
+83,
+412,
+883,
+404
+]
+},
+{
+"id": 502,
+"word": "intrinsic",
+"def": "Belonging to the essential nature of a thing",
+"near": [
+484,
+171,
+338,
+262,
+182,
+582,
+839,
+424
+]
+},
+{
+"id": 503,
+"word": "inundate",
+"def": "Flood, cover with water, overwhelm",
+"near": [
+103,
+863,
+348,
+861,
+367,
+993
+]
+},
+{
+"id": 504,
+"word": "inure",
+"def": "Toughen up; accustom or habituate to pain, hardship, etc.",
+"near": [
+45,
+883,
+412,
+49,
+590
+]
+},
+{
+"id": 505,
+"word": "invective",
+"def": "Violent denunciation; accusations, insults, or verbal abuse",
+"near": [
+332,
+975,
+922,
+411,
+563,
+327,
+450
+]
+},
+{
+"id": 506,
+"word": "inveigle",
+"def": "Entice, lure; get something by flattery, cleverness, or offering incentives",
+"near": [
+463,
+350,
+568,
+776,
+905,
+359,
+881,
+825
+]
+},
+{
+"id": 507,
+"word": "investiture",
+"def": "Investing; formally giving someone a right or title",
+"near": [
+308,
+784,
+3,
+68,
+266,
+792,
+603,
+7
+]
+},
+{
+"id": 508,
+"word": "invidious",
+"def": "Hateful, offensive, injurious",
+"near": [
+834,
+972,
+614,
+355,
+336,
+325
+]
+},
+{
+"id": 509,
+"word": "irascible",
+"def": "Irritable, easily angered",
+"near": [
+374,
+929,
+278,
+978,
+699,
+781,
+884,
+693
+]
+},
+{
+"id": 510,
+"word": "irresolute",
+"def": "Wavering, not sure how to proceed, not firm in one's decision-making",
+"near": [
+93,
+909,
+328,
+518,
+46,
+685,
+871
+]
+},
+{
+"id": 511,
+"word": "itinerant",
+"def": "Traveling from place to place, esp. as part of a job",
+"near": [
+684,
+680,
+466,
+847,
+367,
+170,
+496,
+897
+]
+},
+{
+"id": 512,
+"word": "itinerary",
+"def": "Travel schedule; detailed plan for a journey",
+"near": [
+22,
+680,
+269,
+388,
+671,
+554
+]
+},
+{
+"id": 513,
+"word": "jargon",
+"def": "Vocabulary specific to a group or occupation; convoluted or unintelligible language",
+"near": [
+179,
+323,
+710,
+708,
+303,
+314,
+104,
+69
+]
+},
+{
+"id": 514,
+"word": "jettison",
+"def": "Discard, cast off; throw items overboard in order to lighten a ship in an emergency",
+"near": [
+799,
+804,
+595,
+220,
+138,
+187,
+646,
+131
+]
+},
+{
+"id": 515,
+"word": "jingoism",
+"def": "Excessive, loud patriotism and aggressive, warlike foreign policy",
+"near": [
+992,
+338,
+234,
+878,
+136,
+703,
+142,
+900
+]
+},
+{
+"id": 516,
+"word": "jocular",
+"def": "Joking or given to joking all the time; jolly, playful",
+"near": [
+869,
+340,
+804,
+773,
+767,
+740,
+846,
+324
+]
+},
+{
+"id": 517,
+"word": "judicious",
+"def": "Using good judgment; wise, sensible",
+"near": [
+243,
+822,
+237,
+527,
+757,
+812,
+100,
+69
+]
+},
+{
+"id": 518,
+"word": "juncture",
+"def": "Critical point in time, such as a crisis or a time when a decision is necessary; a place where two things are joined together",
+"near": [
+968,
+846,
+171,
+230,
+146,
+907,
+44,
+367
+]
+},
+{
+"id": 519,
+"word": "juxtapose",
+"def": "Place side by side (either physically or in a metaphorical way, such as to make a comparison)",
+"near": [
+9,
+171,
+297,
+416,
+38,
+680,
+260,
+511
+]
+},
+{
+"id": 520,
+"word": "keen",
+"def": "Sharp, piercing; very perceptive or mentally sharp; intense (of a feeling)",
+"near": [
+934,
+763,
+18,
+237,
+845,
+428,
+985,
+21
+]
+},
+{
+"id": 521,
+"word": "kindle",
+"def": "Ignite, cause to begin burning; incite, arouse, inflame",
+"near": [
+927,
+327,
+134,
+365,
+107,
+994,
+36,
+57
+]
+},
+{
+"id": 522,
+"word": "kinetic",
+"def": "Pertaining to motion",
+"near": [
+401,
+839,
+390,
+116,
+493,
+419,
+127,
+462
+]
+},
+{
+"id": 523,
+"word": "knell",
+"def": "The sound made by a bell for a funeral, or any sad sound or signal of a failure, death, ending, etc. (noun); to make such a sound (verb)",
+"near": [
+861,
+123,
+239,
+259,
+207,
+326,
+489,
+235
+]
+},
+{
+"id": 524,
+"word": "kudos",
+"def": "Praise, honor, congratulations",
+"near": [
+302,
+425,
+324,
+536,
+652,
+61
+]
+},
+{
+"id": 525,
+"word": "lachrymose",
+"def": "Tearful, mournful",
+"near": [
+557
+]
+},
+{
+"id": 526,
+"word": "lackluster",
+"def": "Not shiny; dull, mediocre; lacking brilliance or vitality",
+"near": [
+492,
+875,
+650,
+752,
+672,
+969,
+711,
+936
+]
+},
+{
+"id": 527,
+"word": "laconic",
+"def": "Using few words, concise",
+"near": [
+321,
+721,
+64,
+517,
+779,
+812,
+609,
+919
+]
+},
+{
+"id": 528,
+"word": "lament",
+"def": "Mourn; express grief, sorrow, or regret (verb); an expression of grief, esp. as a song or poem (noun)",
+"near": [
+293,
+235,
+818,
+165,
+797,
+635,
+590,
+402
+]
+},
+{
+"id": 529,
+"word": "lampoon",
+"def": "A harsh satire (noun); ridicule or satirize (verb)",
+"near": [
+201,
+17,
+123,
+239,
+259,
+400,
+834,
+632
+]
+},
+{
+"id": 530,
+"word": "landmark",
+"def": "Object (such as a building) that stands out and can be used to navigate by; a very important place, event, etc.",
+"near": [
+717,
+981,
+214,
+680,
+511,
+44,
+129,
+70
+]
+},
+{
+"id": 531,
+"word": "languid",
+"def": "Drooping from exhaustion, sluggish, slow; lacking in spirit",
+"near": [
+542,
+292,
+232,
+693,
+390,
+969,
+543,
+936
+]
+},
+{
+"id": 532,
+"word": "larceny",
+"def": "Theft",
+"near": []
+},
+{
+"id": 533,
+"word": "largess",
+"def": "Generosity, the giving of money or gifts (esp. with the implication that the giver is a bit superior to the recipient)",
+"near": [
+835,
+592,
+691,
+667,
+453,
+436,
+444,
+951
+],
+"alt": "largesse"
+},
+{
+"id": 534,
+"word": "lassitude",
+"def": "Tiredness, weariness; lazy indifference",
+"near": [
+475,
+542,
+829,
+153,
+851
+]
+},
+{
+"id": 535,
+"word": "latent",
+"def": "Potential; existing but not visible or active",
+"near": [
+754,
+971,
+852,
+892,
+876,
+942,
+484,
+242
+]
+},
+{
+"id": 536,
+"word": "laudable",
+"def": "Worthy of praise",
+"near": [
+302,
+324,
+322,
+652,
+524,
+61
+]
+},
+{
+"id": 537,
+"word": "lavish",
+"def": "Abundant or giving in abundance; marked by excess (adj); give very generously (verb)",
+"near": [
+740,
+736,
+703,
+795,
+900,
+814,
+157,
+69
+]
+},
+{
+"id": 538,
+"word": "lax",
+"def": "Not strict; careless, loose, slack",
+"near": [
+851,
+459,
+573,
+356,
+596
+]
+},
+{
+"id": 539,
+"word": "layperson",
+"def": "A person who is not a member of the clergy or not a member of a particular profession (such as medicine, law, etc.)",
+"near": [
+930,
+47,
+571,
+599,
+49,
+303,
+62,
+46
+]
+},
+{
+"id": 540,
+"word": "leery",
+"def": "Suspicious or wary",
+"near": [
+982
+]
+},
+{
+"id": 541,
+"word": "legerdemain",
+"def": "Slight-of-hand (magic as performed by a magician); trickery or deception",
+"near": [
+137,
+177,
+409,
+190,
+629,
+63,
+854,
+277
+]
+},
+{
+"id": 542,
+"word": "lethargic",
+"def": "Lazy, drowsy, or sluggish",
+"near": [
+475,
+693,
+860,
+531,
+534,
+153,
+851
+]
+},
+{
+"id": 543,
+"word": "levity",
+"def": "Lightness (of mind, spirit, or mood) or lack of seriousness, sometimes in an inappropriate way",
+"near": [
+466,
+253,
+557,
+292,
+579,
+950,
+559,
+969
+]
+},
+{
+"id": 544,
+"word": "levy",
+"def": "Collect tax from, wage war on, or enlist for military service; (verb); act of colleting tax or amount owed, or the drafting of troops into military service (noun)",
+"near": [
+885,
+136,
+383,
+703,
+881,
+207,
+900,
+33
+]
+},
+{
+"id": 545,
+"word": "liberal",
+"def": "Favorable to progress or reform; believing in maximum possible individual freedom; tolerant, open-minded; generous (adj); a person with such beliefs or practices (noun)",
+"near": [
+564,
+638,
+341,
+603,
+445,
+167,
+637,
+126
+]
+},
+{
+"id": 546,
+"word": "libertine",
+"def": "Morally or sexually unrestrained person; freethinker (regarding religion)",
+"near": [
+547,
+57,
+980,
+610,
+316,
+488,
+915,
+944
+]
+},
+{
+"id": 547,
+"word": "licentious",
+"def": "Sexually unrestrained; immoral; ignoring the rules",
+"near": [
+546,
+980,
+738,
+706,
+488,
+561,
+930,
+950
+]
+},
+{
+"id": 548,
+"word": "likewise",
+"def": "Also, in addition to; similarly, in the same way",
+"near": [
+846,
+494,
+907,
+942,
+16,
+426,
+164,
+598
+]
+},
+{
+"id": 549,
+"word": "limpid",
+"def": "Clear, transparent; completely calm",
+"near": [
+674,
+738,
+698,
+495,
+448,
+329,
+594,
+80
+]
+},
+{
+"id": 550,
+"word": "lionize",
+"def": "Treat like a celebrity",
+"near": [
+183,
+363,
+98,
+854,
+460,
+446,
+844,
+586
+]
+},
+{
+"id": 551,
+"word": "lissome",
+"def": "Flexible, supple, agile",
+"near": []
+},
+{
+"id": 552,
+"word": "listless",
+"def": "Spiritless, lacking interest or energy",
+"near": [
+492,
+954,
+473,
+55,
+827,
+936,
+228,
+191
+]
+},
+{
+"id": 553,
+"word": "livid",
+"def": "Furiously angry, enraged",
+"near": [
+392,
+594,
+697,
+749
+]
+},
+{
+"id": 554,
+"word": "log",
+"def": "Keep a record of, write down; travel for or at a certain distance or speed (verb); a written record (noun)",
+"near": [
+589,
+680,
+251,
+478,
+324,
+308,
+512,
+74
+]
+},
+{
+"id": 555,
+"word": "loquacious",
+"def": "Talkative, wordy",
+"near": [
+384,
+960,
+743,
+229
+]
+},
+{
+"id": 556,
+"word": "lucid",
+"def": "Clear, easy to understand; rational, sane",
+"near": [
+674,
+40,
+391,
+495,
+329,
+348,
+549,
+332
+]
+},
+{
+"id": 557,
+"word": "lugubrious",
+"def": "Mournful, gloomy (sometimes in an exaggerated way)",
+"near": [
+600,
+525,
+932,
+201,
+559,
+543,
+919,
+458
+]
+},
+{
+"id": 558,
+"word": "lull",
+"def": "Soothe or cause to fall asleep (as in a lullaby); quiet down; make to feel secure, sometimes falsely (verb); a period of calm or quiet (noun)",
+"near": [
+769,
+80,
+594,
+458,
+272,
+705,
+818,
+596
+]
+},
+{
+"id": 559,
+"word": "lumber",
+"def": "Walk in a heavy or clumsy way, sometimes due to being weighed down",
+"near": [
+557,
+711,
+850,
+543,
+936,
+919,
+367,
+458
+]
+},
+{
+"id": 560,
+"word": "luminous",
+"def": "Shining, radiant, well-lit; brilliant or enlightening",
+"near": [
+786,
+920,
+691,
+618,
+155,
+353
+]
+},
+{
+"id": 561,
+"word": "lurid",
+"def": "Gruesome or excessively vivid; sensational, shocking, unrestrained",
+"near": [
+980,
+488,
+547,
+546,
+742,
+743,
+345,
+91
+]
+},
+{
+"id": 562,
+"word": "machination",
+"def": "Crafty schemes or plots",
+"near": [
+190,
+885,
+988
+],
+"alt": "machinations"
+},
+{
+"id": 563,
+"word": "maelstrom",
+"def": "Violent whirlpool; any chaotic, turbulent situation",
+"near": [
+938,
+327,
+505,
+450,
+358
+]
+},
+{
+"id": 564,
+"word": "magnanimous",
+"def": "High-minded, noble, lofty; generous in forgiving others, free of resentment",
+"near": [
+75,
+603,
+545,
+652,
+236,
+750,
+774,
+435
+]
+},
+{
+"id": 565,
+"word": "magnate",
+"def": "Very important or influential person, esp. in business",
+"near": [
+129,
+867,
+731,
+854,
+284,
+616,
+935,
+108
+]
+},
+{
+"id": 566,
+"word": "makeshift",
+"def": "A temporary, often improvised, substitute (noun); improvised for temporary use (adj)",
+"near": [
+5,
+931,
+903,
+337,
+317,
+756,
+625,
+344
+]
+},
+{
+"id": 567,
+"word": "malediction",
+"def": "A curse",
+"near": [
+456
+]
+},
+{
+"id": 568,
+"word": "malinger",
+"def": "Pretend to be sick, esp. to get out of work, duties, etc.",
+"near": [
+851,
+881,
+663,
+776,
+905,
+359,
+506,
+847
+]
+},
+{
+"id": 569,
+"word": "malleable",
+"def": "Able to be bent, shaped, or adapted",
+"near": [
+699,
+102,
+495,
+929,
+448,
+471,
+286,
+452
+]
+},
+{
+"id": 570,
+"word": "manifest",
+"def": "Obvious, apparent, perceptible to the eye (adj); to show, make clear, or prove (verb)",
+"near": [
+787,
+664,
+69,
+823,
+214,
+495,
+395,
+329
+]
+},
+{
+"id": 571,
+"word": "mannered",
+"def": "Having a particular manner, esp. an artificial one",
+"near": [
+599,
+317,
+667,
+113,
+349,
+751,
+303,
+62
+]
+},
+{
+"id": 572,
+"word": "mar",
+"def": "Damage, spoil, ruin",
+"near": [
+96,
+206,
+590,
+107
+]
+},
+{
+"id": 573,
+"word": "martinet",
+"def": "Person who adheres to rules extremely closely; strict disciplinarian",
+"near": [
+22,
+538,
+837,
+706,
+738,
+83,
+870,
+972
+]
+},
+{
+"id": 574,
+"word": "maudlin",
+"def": "Excessively sentimental, showing sadness or some other emotion in a foolish or silly way",
+"near": [
+349,
+443,
+884,
+979,
+716,
+46,
+345,
+822
+]
+},
+{
+"id": 575,
+"word": "maverick",
+"def": "Rebel, individualist, dissenter",
+"near": []
+},
+{
+"id": 576,
+"word": "maxim",
+"def": "A general truth or fundamental principle, esp. expressed as a proverb or saying",
+"near": [
+226,
+92,
+253,
+908,
+271,
+457,
+701,
+962
+]
+},
+{
+"id": 577,
+"word": "mendacious",
+"def": "Lying, habitually dishonest",
+"near": [
+796
+]
+},
+{
+"id": 578,
+"word": "mendicant",
+"def": "Beggar, or religious follower who lives by begging",
+"near": [
+780,
+451,
+839,
+58,
+73,
+596,
+397
+]
+},
+{
+"id": 579,
+"word": "mercurial",
+"def": "Quickly and unpredictably changing moods; fickle, flighty",
+"near": [
+361,
+253,
+875,
+468,
+543,
+850,
+416
+]
+},
+{
+"id": 580,
+"word": "meretricious",
+"def": "Attractive in a vulgar or flashy way, tawdry; deceptive",
+"near": [
+812,
+865,
+914,
+933,
+343,
+728,
+358,
+177
+]
+},
+{
+"id": 581,
+"word": "metamorphosis",
+"def": "A complete change or transformation (in biology, a change such as a caterpillar becoming a pupa and then a butterfly)",
+"near": [
+968,
+132,
+641,
+775,
+152,
+890,
+873
+]
+},
+{
+"id": 582,
+"word": "metaphysical",
+"def": "Concerned with abstract thought, related to metaphysics (branch of philosophy concerned with explaining the nature of being and of the world); very subtle or abstruse",
+"near": [
+340,
+721,
+857,
+502,
+620,
+265,
+889,
+182
+]
+},
+{
+"id": 583,
+"word": "meticulous",
+"def": "Taking extreme care in regards to details; precise, fussy",
+"near": [
+347,
+474,
+328,
+978,
+164,
+369,
+6,
+678
+]
+},
+{
+"id": 584,
+"word": "milieu",
+"def": "Environment, atmosphere; the environmental setting in which something happens or develops",
+"near": [
+720,
+462,
+784
+]
+},
+{
+"id": 585,
+"word": "militate",
+"def": "Have a great effect, weigh heavily (often as militate against)",
+"near": [
+783,
+714,
+196,
+430,
+286,
+659,
+950,
+186
+]
+},
+{
+"id": 586,
+"word": "mired",
+"def": "Stuck, entangled (in something, like a swamp or muddy area), soiled",
+"near": [
+550,
+677,
+139,
+98,
+460,
+446,
+844,
+642
+]
+},
+{
+"id": 587,
+"word": "mirth",
+"def": "Jollity, merriment; amusement or laughter",
+"near": [
+233
+]
+},
+{
+"id": 588,
+"word": "misanthrope",
+"def": "or misanthropist Hater of humankind",
+"near": [
+691
+]
+},
+{
+"id": 589,
+"word": "missive",
+"def": "Letter, written message",
+"near": [
+324,
+664,
+554
+]
+},
+{
+"id": 590,
+"word": "mitigate",
+"def": "Make less severe; lessen or moderate (damage, grief, pain, etc.)",
+"near": [
+649,
+572,
+45,
+165,
+37,
+528,
+883,
+852
+]
+},
+{
+"id": 591,
+"word": "modest",
+"def": "Humble; simple rather than showy; decent (esp. \"covering up\" in terms of dress); small, limited",
+"near": [
+592,
+31,
+1,
+765,
+669,
+362,
+604,
+111
+]
+},
+{
+"id": 592,
+"word": "modicum",
+"def": "A little bit or limited quantity",
+"near": [
+853,
+881,
+835,
+765,
+533,
+476,
+591,
+884
+]
+},
+{
+"id": 593,
+"word": "modish",
+"def": "Stylish, contemporary",
+"near": []
+},
+{
+"id": 594,
+"word": "mollify",
+"def": "Calm or soothe (an angry person); lessen or soften",
+"near": [
+697,
+80,
+558,
+553,
+392,
+37,
+749,
+199
+]
+},
+{
+"id": 595,
+"word": "molt",
+"def": "Shed or cast off, esp. to regularly shed skin, feathers, etc. (as a snake)",
+"near": [
+799,
+514,
+650,
+360,
+646,
+794,
+134,
+394
+]
+},
+{
+"id": 596,
+"word": "monastic",
+"def": "Relating to or resembling a monastery (where monks or nuns live), esp. by being quiet, secluded, contemplative, strict, and/or lacking luxuries",
+"near": [
+769,
+648,
+780,
+558,
+538,
+398,
+578,
+397
+]
+},
+{
+"id": 597,
+"word": "monotony",
+"def": "Sameness or repetitiousness to the point of being boring; lack of variation, uniformity, esp. repetition in sound",
+"near": [
+968,
+398,
+523,
+919,
+459,
+55,
+605,
+861
+]
+},
+{
+"id": 598,
+"word": "moreover",
+"def": "Besides; in addition to what was just stated",
+"near": [
+548,
+313,
+16,
+454,
+465,
+911,
+464,
+164
+]
+},
+{
+"id": 599,
+"word": "mores",
+"def": "Customs, manners, or morals of a particular group",
+"near": [
+571,
+323,
+662,
+732,
+104,
+214,
+930,
+349
+]
+},
+{
+"id": 600,
+"word": "morose",
+"def": "Gloomy, sullen",
+"near": [
+392,
+557
+]
+},
+{
+"id": 601,
+"word": "multifarious",
+"def": "Diverse, having a lot of variety",
+"near": [
+957,
+283,
+571,
+732,
+701,
+962,
+443,
+473
+]
+},
+{
+"id": 602,
+"word": "mundane",
+"def": "Common, ordinary, everyday",
+"near": [
+771,
+702,
+752,
+672,
+51,
+9
+]
+},
+{
+"id": 603,
+"word": "munificent",
+"def": "Generous, giving liberally",
+"near": [
+880,
+564,
+951,
+170,
+740,
+507,
+736,
+908
+]
+},
+{
+"id": 604,
+"word": "myopic",
+"def": "Near-sighted; lacking long-term thinking, short-sighted",
+"near": [
+236,
+310,
+931,
+198,
+591,
+743,
+234,
+917
+]
+},
+{
+"id": 605,
+"word": "nadir",
+"def": "Lowest point",
+"near": [
+919,
+995,
+916,
+19,
+195,
+398,
+175,
+597
+]
+},
+{
+"id": 606,
+"word": "na\u00efve",
+"def": "Simple and unsophisticated, unsuspecting, lacking worldly experience and critical judgment",
+"near": [
+918,
+839,
+834,
+820,
+134,
+822,
+112,
+517
+]
+},
+{
+"id": 607,
+"word": "nascent",
+"def": "Coming into existence, still developing",
+"near": [
+769,
+894,
+893,
+967,
+338,
+300
+]
+},
+{
+"id": 608,
+"word": "negate",
+"def": "Deny or refute; make void or cause to be ineffective",
+"near": [
+787,
+801,
+896,
+381,
+380,
+799,
+48,
+297
+]
+},
+{
+"id": 609,
+"word": "neologism",
+"def": "New word or phrase (or a new meaning applied to an existing word or phrase)",
+"near": [
+619,
+842,
+527,
+54,
+360,
+856,
+174,
+326
+]
+},
+{
+"id": 610,
+"word": "neophyte",
+"def": "Beginner, novice; person newly converted to a religion",
+"near": [
+941,
+57,
+546,
+482,
+27,
+417,
+287,
+710
+]
+},
+{
+"id": 611,
+"word": "net",
+"def": "Remaining after expenses or other factors have been deducted; ultimate (adj); to bring in as profit, or to catch as in a net (verb)",
+"near": [
+295,
+333,
+899,
+894,
+659,
+248,
+713,
+783
+]
+},
+{
+"id": 612,
+"word": "nettle",
+"def": "Irritate, sting, or annoy",
+"near": [
+965,
+327
+]
+},
+{
+"id": 613,
+"word": "nevertheless",
+"def": "or nonetheless However, even so, despite that",
+"near": [
+35,
+831,
+866
+]
+},
+{
+"id": 614,
+"word": "noisome",
+"def": "Offensive, disgusting; harmful",
+"near": [
+26,
+210,
+870,
+485,
+508,
+355,
+687,
+336
+]
+},
+{
+"id": 615,
+"word": "nominal",
+"def": "Trivial, so small as to be unimportant; in name only, so-called",
+"near": [
+935,
+380,
+216,
+971,
+467,
+669,
+668,
+768
+]
+},
+{
+"id": 616,
+"word": "nontrivial",
+"def": "Important or big enough to matter",
+"near": [
+833,
+757,
+63,
+129,
+193,
+731,
+565,
+854
+]
+},
+{
+"id": 617,
+"word": "normative",
+"def": "Implying or attempting to establish a norm; expressing value judgments or telling people what to do (rather than merely describing that which is happening)",
+"near": [
+264,
+158,
+85,
+810,
+281,
+453,
+268,
+907
+]
+},
+{
+"id": 618,
+"word": "notoriety",
+"def": "Ill fame; the state of being well-known for a disgraceful reason",
+"near": [
+731,
+668,
+468,
+691,
+113,
+64,
+920,
+876
+]
+},
+{
+"id": 619,
+"word": "novel",
+"def": "New, fresh, original",
+"near": [
+406,
+609,
+963,
+218,
+733,
+83,
+360
+]
+},
+{
+"id": 620,
+"word": "nuance",
+"def": "A subtle difference in tone, meaning, expression, etc.",
+"near": [
+241,
+652,
+76,
+491,
+842,
+185,
+302,
+582
+]
+},
+{
+"id": 621,
+"word": "obdurate",
+"def": "Stubborn, hardhearted, hardened in wrongdoing",
+"near": [
+626,
+499,
+784
+]
+},
+{
+"id": 622,
+"word": "objective",
+"def": "Factual, related to reality or physical objects; not influenced by emotions, unbiased",
+"near": [
+443,
+250,
+441,
+762,
+699,
+245,
+715,
+473
+]
+},
+{
+"id": 623,
+"word": "oblique",
+"def": "Slanting or sloping; indirect, misleading, or evasive",
+"near": [
+325
+]
+},
+{
+"id": 624,
+"word": "obsequious",
+"def": "Servile, very compliant, fawning",
+"near": [
+156,
+923,
+905
+]
+},
+{
+"id": 625,
+"word": "obsolete",
+"def": "Out of date, no longer in use",
+"near": [
+53,
+896,
+344,
+856,
+326,
+314,
+62,
+566
+]
+},
+{
+"id": 626,
+"word": "obstinate",
+"def": "Stubborn or hard to control",
+"near": [
+499,
+621,
+785,
+805,
+633,
+67,
+777,
+165
+]
+},
+{
+"id": 627,
+"word": "obviate",
+"def": "Prevent, eliminate, or make unnecessary",
+"near": [
+741,
+369,
+717,
+84,
+52,
+440,
+32,
+37
+]
+},
+{
+"id": 628,
+"word": "occlude",
+"def": "Stop up, close, shut in or shut off",
+"near": [
+629,
+690,
+184,
+453,
+104,
+43,
+230,
+657
+]
+},
+{
+"id": 629,
+"word": "occult",
+"def": "The supernatural (noun); pertaining to magic, astrology, etc.; mysterious, secret or hidden (adj); to hide, to shut off from view (verb)",
+"near": [
+628,
+419,
+376,
+729,
+781,
+307,
+116,
+189
+]
+},
+{
+"id": 630,
+"word": "offhand",
+"def": "Casual, informal; done without preparation or forethought; rude in a short way, brusque",
+"near": [
+337,
+683,
+83,
+310,
+931,
+901,
+980,
+113
+]
+},
+{
+"id": 631,
+"word": "officious",
+"def": "Excessively eager in giving unwanted advice or intruding where one is not wanted; meddlesome, pushy",
+"near": [
+154,
+985,
+603,
+857,
+742,
+743,
+170,
+740
+]
+},
+{
+"id": 632,
+"word": "offset",
+"def": "Counteract, compensate for (verb); a counterbalance (noun)",
+"near": [
+793,
+529,
+403,
+797,
+185,
+276,
+825,
+888
+]
+},
+{
+"id": 633,
+"word": "onerous",
+"def": "Burdensome, oppressive, hard to endure",
+"near": [
+67,
+37,
+626,
+785,
+777,
+40,
+499,
+642
+]
+},
+{
+"id": 634,
+"word": "opaque",
+"def": "Not translucent; not allowing light, heat, etc. to pass through; dark, dull, unclear or stupid",
+"near": [
+447,
+223,
+752,
+674,
+314,
+672,
+492,
+966
+]
+},
+{
+"id": 635,
+"word": "opine",
+"def": "Express an opinion",
+"near": [
+797,
+955,
+528,
+208,
+902,
+889,
+642
+]
+},
+{
+"id": 636,
+"word": "opprobrium",
+"def": "Disgrace and disapproval that result from outrageously shameful actions",
+"near": [
+135,
+783,
+797,
+879,
+291,
+463,
+776,
+380
+]
+},
+{
+"id": 637,
+"word": "optimal",
+"def": "Best, most desirable or favorable",
+"near": [
+283,
+101,
+638,
+750,
+545
+]
+},
+{
+"id": 638,
+"word": "optimum",
+"def": "most favorable condition or greatest degree or amount possible under given circumstances",
+"near": [
+830,
+804,
+876,
+170,
+545,
+703,
+637,
+767
+]
+},
+{
+"id": 639,
+"word": "orotund",
+"def": "Full, rich, and clear (of the voice or speaking); pompous, bombastic",
+"near": [
+398,
+878,
+230,
+111,
+495,
+202,
+329,
+939
+]
+},
+{
+"id": 640,
+"word": "orthodox",
+"def": "Adhering to a traditional, established faith, or to anything customary or commonly accepted",
+"near": [
+14,
+271,
+494,
+848,
+48,
+92,
+127
+]
+},
+{
+"id": 641,
+"word": "oscillate",
+"def": "Swing back and forth; waver, change one's mind",
+"near": [
+955,
+968,
+132,
+295,
+581,
+445,
+480,
+119
+]
+},
+{
+"id": 642,
+"word": "ossify",
+"def": "Become bone or become hard like bone; become inflexible in attitudes, opinions, etc.",
+"near": [
+500,
+36,
+471,
+145,
+792,
+892,
+943,
+635
+]
+},
+{
+"id": 643,
+"word": "ostensible",
+"def": "Professed, evident, or pretended; outwardly appearing in a certain way",
+"near": [
+478,
+92,
+308,
+74,
+31,
+554,
+177,
+274
+],
+"alt": "ostensive"
+},
+{
+"id": 644,
+"word": "ostentatious",
+"def": "Pretentious, boastful showiness",
+"near": [
+111,
+811,
+728
+]
+},
+{
+"id": 645,
+"word": "outstrip",
+"def": "Surpass, exceed; be larger or better than; leave behind",
+"near": [
+84,
+42,
+301,
+342,
+11,
+247
+]
+},
+{
+"id": 646,
+"word": "overshadow",
+"def": "Cast a shadow over, darken; dominate, make to seem less important",
+"near": [
+284,
+649,
+799,
+590,
+852,
+129,
+677,
+768
+]
+},
+{
+"id": 647,
+"word": "overwrought",
+"def": "Overly nervous, agitated, or excited; too ornate, elaborate, or fussy; overdone",
+"near": [
+816,
+448,
+583,
+375,
+693,
+153,
+938,
+280
+]
+},
+{
+"id": 648,
+"word": "palatial",
+"def": "Suitable for or resembling a palace, magnificent",
+"near": [
+59,
+351,
+920,
+596,
+333,
+8
+]
+},
+{
+"id": 649,
+"word": "palliate",
+"def": "Make less serious or severe; relieve symptoms of an illness",
+"near": [
+590,
+80,
+87,
+852,
+646,
+327,
+17,
+340
+]
+},
+{
+"id": 650,
+"word": "pallid",
+"def": "Abnormally pale (as skin); lacking color or vitality",
+"near": [
+875,
+979,
+526,
+297,
+866,
+957,
+969,
+134
+]
+},
+{
+"id": 651,
+"word": "panache",
+"def": "Flair, style, swagger; a flamboyant or grand way of acting",
+"near": [
+128,
+903,
+816,
+446,
+277,
+177,
+274,
+548
+]
+},
+{
+"id": 652,
+"word": "panegyric",
+"def": "Formal or lofty expression of praise",
+"near": [
+302,
+61,
+324,
+536,
+524,
+398,
+620,
+564
+]
+},
+{
+"id": 653,
+"word": "panoply",
+"def": "Splendid, wide-ranging, impressive display or array",
+"near": [
+737
+]
+},
+{
+"id": 654,
+"word": "paradigm",
+"def": "Model or pattern; worldview, set of shared assumptions, values, etc.",
+"near": [
+656,
+899,
+726,
+62,
+306,
+925,
+323,
+200
+]
+},
+{
+"id": 655,
+"word": "paradox",
+"def": "Contradiction, or seeming contradiction that is actually true",
+"near": [
+865,
+811
+]
+},
+{
+"id": 656,
+"word": "paragon",
+"def": "Model of excellence, perfect example",
+"near": [
+279,
+654
+]
+},
+{
+"id": 657,
+"word": "pare",
+"def": "Peel or cut off the outer layer (such as peeling fruit with a knife), reduce or trim as if cutting off the outer parts",
+"near": [
+11,
+677,
+685,
+2,
+10,
+43,
+886,
+230
+]
+},
+{
+"id": 658,
+"word": "pariah",
+"def": "Social outcast, untouchable",
+"near": [
+385,
+289
+]
+},
+{
+"id": 659,
+"word": "parley",
+"def": "Discussion, negotiation, esp. between enemies (noun); to have such a discussion (verb)",
+"near": [
+910,
+906,
+783,
+585,
+611,
+498,
+632,
+793
+]
+},
+{
+"id": 660,
+"word": "parry",
+"def": "Deflect or avoid (esp. a blow or attack); skillfully evade (a question)",
+"near": [
+209,
+320,
+849,
+768,
+457,
+215,
+78,
+314
+]
+},
+{
+"id": 661,
+"word": "partial",
+"def": "Biased, prejudiced, favoring one over others; having a special liking for something or someone (usually partial to)",
+"near": [
+675,
+916,
+136,
+571,
+732,
+701,
+962,
+443
+]
+},
+{
+"id": 662,
+"word": "partisan",
+"def": "Devoted to a particular group, cause, etc. (adj.); fervent supporter of a group, party, idea, etc.; guerilla fighter (noun)",
+"near": [
+599,
+57,
+342,
+376,
+104,
+417,
+66,
+904
+]
+},
+{
+"id": 663,
+"word": "pastiche",
+"def": "Mix of incongruous parts; artistic work imitating the work of other artists, often satirically",
+"near": [
+127,
+808,
+466,
+162,
+568,
+239,
+847,
+324
+]
+},
+{
+"id": 664,
+"word": "patent",
+"def": "Obvious, apparent, plain to see (adj); a letter from a government guaranteeing an inventor the rights to his or her invention (noun)",
+"near": [
+570,
+670,
+589,
+784,
+823,
+873,
+308,
+68
+]
+},
+{
+"id": 665,
+"word": "pathogenic",
+"def": "Capable of producing disease",
+"near": [
+352,
+380,
+666,
+967,
+107,
+134,
+412
+]
+},
+{
+"id": 666,
+"word": "pathological",
+"def": "Relating to or caused by disease; relating to compulsive bad behavior",
+"near": [
+665,
+138,
+842,
+918,
+874,
+963,
+751,
+748
+]
+},
+{
+"id": 667,
+"word": "patronizing",
+"def": "Condescending, having a superior manner, treating as an inferior",
+"near": [
+571,
+317,
+24,
+533,
+854,
+599,
+789,
+349
+]
+},
+{
+"id": 668,
+"word": "paucity",
+"def": "Scarcity, the state of being small in number",
+"near": [
+678,
+731,
+853,
+618,
+669,
+876,
+935,
+615
+]
+},
+{
+"id": 669,
+"word": "peccadillo",
+"def": "Small sin or fault",
+"near": [
+486,
+953,
+930,
+768,
+668,
+935,
+615,
+165
+]
+},
+{
+"id": 670,
+"word": "pedant",
+"def": "Person who pays excessive attention to book learning and rules, or who uses his or her learning to show off",
+"near": [
+664,
+925,
+347,
+847,
+744,
+710,
+415,
+214
+]
+},
+{
+"id": 671,
+"word": "peddle",
+"def": "Travel around while selling; sell illegally; give out or disseminate",
+"near": [
+256,
+680,
+984,
+954,
+512,
+266,
+847,
+849
+]
+},
+{
+"id": 672,
+"word": "pedestrian",
+"def": "Ordinary, dull, commonplace",
+"near": [
+752,
+406,
+602,
+771,
+492,
+711,
+526,
+634
+]
+},
+{
+"id": 673,
+"word": "pejorative",
+"def": "Disparaging, derogatory, belittling (adj); a name or word that is disparaging (noun)",
+"near": [
+216,
+615,
+609,
+527,
+842,
+49,
+971,
+856
+]
+},
+{
+"id": 674,
+"word": "pellucid",
+"def": "Transparent, translucent; clear, easy to understand",
+"near": [
+556,
+549,
+40,
+223,
+391,
+495,
+329,
+634
+]
+},
+{
+"id": 675,
+"word": "penchant",
+"def": "Liking or inclination (usually penchant for)",
+"near": [
+102,
+735,
+747,
+661,
+724
+]
+},
+{
+"id": 676,
+"word": "penitent",
+"def": "Regretful, feeling remorse for one's sins or misdeeds (adj); a person who feels this way (noun)",
+"near": [
+818,
+172,
+987,
+45,
+784,
+903,
+443,
+558
+]
+},
+{
+"id": 677,
+"word": "penumbra",
+"def": "Outer part of a shadow from an eclipse; any surrounding region, fringe, periphery; any area where something \"sort of\" exists",
+"near": [
+685,
+376,
+657,
+305,
+646,
+397,
+586,
+284
+]
+},
+{
+"id": 678,
+"word": "penury",
+"def": "Extreme poverty or scarcity",
+"near": [
+474,
+668,
+376,
+583,
+500,
+258,
+358
+]
+},
+{
+"id": 679,
+"word": "per se",
+"def": "Intrinsically; by itself; in itself",
+"near": []
+},
+{
+"id": 680,
+"word": "peregrinate",
+"def": "Travel from place to place, esp. on foot",
+"near": [
+684,
+511,
+466,
+512,
+367,
+170,
+496,
+671
+]
+},
+{
+"id": 681,
+"word": "perennial",
+"def": "Lasting through the years or indefinitely, enduring; recurring",
+"near": [
+310,
+931,
+872,
+501,
+966,
+910,
+970,
+883
+]
+},
+{
+"id": 682,
+"word": "perfidious",
+"def": "Disloyal, treacherous, violating one's trust",
+"near": [
+933
+]
+},
+{
+"id": 683,
+"word": "perfunctory",
+"def": "Done superficially, without much care, or merely as routine",
+"near": [
+337,
+630,
+807,
+980,
+583,
+460,
+912,
+857
+]
+},
+{
+"id": 684,
+"word": "peripatetic",
+"def": "Journeying from place to place; traveling on foot",
+"near": [
+680,
+511,
+466,
+367,
+170,
+496,
+897,
+414
+]
+},
+{
+"id": 685,
+"word": "peripheral",
+"def": "Relating to or making up an outer boundary or region; not of primary importance, fringe",
+"near": [
+677,
+657,
+376,
+328,
+666,
+728,
+46,
+510
+]
+},
+{
+"id": 686,
+"word": "permeate",
+"def": "Spread or penetrate throughout",
+"near": [
+689,
+437,
+426,
+746,
+229,
+742,
+256,
+348
+]
+},
+{
+"id": 687,
+"word": "pernicious",
+"def": "Very harmful or destructive, deadly",
+"near": [
+26,
+210,
+485,
+614
+]
+},
+{
+"id": 688,
+"word": "perspicacious",
+"def": "Having penetrating insight or good discernment",
+"near": [
+243,
+237,
+21,
+837,
+100,
+267,
+739,
+822
+]
+},
+{
+"id": 689,
+"word": "pervasive",
+"def": "Tending to spread throughout",
+"near": [
+686,
+741,
+426,
+746,
+229,
+742,
+256,
+739
+]
+},
+{
+"id": 690,
+"word": "phalanx",
+"def": "Formation of soldiers carrying shields close together for defense; any very close group of people",
+"near": [
+104,
+184,
+773,
+628,
+453,
+268,
+117,
+886
+]
+},
+{
+"id": 691,
+"word": "philanthropy",
+"def": "Efforts to improve the well-being of humankind, generally through giving money",
+"near": [
+588,
+42,
+618,
+483,
+533,
+444,
+285,
+966
+]
+},
+{
+"id": 692,
+"word": "philistine",
+"def": "Person deficient in or hostile to culture",
+"near": [
+52,
+790,
+485,
+36,
+901,
+972,
+482,
+27
+]
+},
+{
+"id": 693,
+"word": "phlegmatic",
+"def": "Apathetic, sluggish, not easily excited or made emotional",
+"near": [
+542,
+531,
+312,
+929,
+375,
+978,
+509,
+280
+]
+},
+{
+"id": 694,
+"word": "phony",
+"def": "Fake, counterfeit; insincere, not genuine",
+"near": [
+244,
+109,
+97,
+480,
+31,
+71
+]
+},
+{
+"id": 695,
+"word": "pious",
+"def": "Devout; religiously reverent and dutiful",
+"near": [
+810
+]
+},
+{
+"id": 696,
+"word": "pith",
+"def": "Core, essence; significance or weight",
+"near": [
+389,
+454,
+479,
+481,
+971
+]
+},
+{
+"id": 697,
+"word": "placate",
+"def": "Satisfy or calm down (an angry or dissatisfied person), esp. by conciliatory gestures",
+"near": [
+594,
+749,
+158,
+270,
+553,
+392,
+698,
+852
+]
+},
+{
+"id": 698,
+"word": "placid",
+"def": "Peaceful, calm, tranquil",
+"near": [
+407,
+116,
+549,
+448,
+594,
+434,
+80,
+697
+]
+},
+{
+"id": 699,
+"word": "plastic",
+"def": "Able to be shaped or formed; easily influenced",
+"near": [
+929,
+569,
+326,
+622,
+495,
+978,
+509,
+448
+]
+},
+{
+"id": 700,
+"word": "platitude",
+"def": "A shallow, overused statement; cliche",
+"near": [
+718,
+935,
+367
+]
+},
+{
+"id": 701,
+"word": "plausible",
+"def": "Believable; having the appearance of truth",
+"near": [
+962,
+255,
+206,
+457,
+730,
+959,
+87,
+576
+]
+},
+{
+"id": 702,
+"word": "plebian",
+"def": "Of the common people",
+"near": [
+602,
+51,
+9,
+773,
+282,
+376,
+906,
+213
+]
+},
+{
+"id": 703,
+"word": "plethora",
+"def": "Excess; excessive amount",
+"near": [
+900,
+537,
+196,
+638,
+488,
+829,
+33,
+881
+]
+},
+{
+"id": 704,
+"word": "plucky",
+"def": "Brave, spirited",
+"near": [
+501,
+83,
+412
+]
+},
+{
+"id": 705,
+"word": "plummet",
+"def": "Plunge, fall straight down",
+"near": [
+209,
+720,
+558
+]
+},
+{
+"id": 706,
+"word": "plutocracy",
+"def": "Rule by the wealthy",
+"near": [
+547,
+930,
+950,
+363,
+573,
+909,
+48,
+127
+]
+},
+{
+"id": 707,
+"word": "polarized",
+"def": "Divided into sharply opposed groups",
+"near": [
+104,
+54,
+662,
+225,
+184,
+599,
+773,
+376
+]
+},
+{
+"id": 708,
+"word": "polemic",
+"def": "Controversial argument, esp. one attacking a specific idea",
+"near": [
+169,
+137,
+323,
+303,
+513,
+768,
+389,
+881
+]
+},
+{
+"id": 709,
+"word": "politic",
+"def": "Shrewd, pragmatic; tactful or diplomatic",
+"near": [
+715
+]
+},
+{
+"id": 710,
+"word": "polyglot",
+"def": "Speaking or composed of many languages (of a person, book, etc.); a person who knows several languages",
+"near": [
+925,
+811,
+314,
+513,
+69,
+744,
+230,
+40
+]
+},
+{
+"id": 711,
+"word": "ponderous",
+"def": "Heavy; bulky and unwieldy; dull, labored",
+"near": [
+752,
+559,
+672,
+492,
+526,
+634
+]
+},
+{
+"id": 712,
+"word": "posit",
+"def": "Presume, suggest, put forward (an idea)",
+"near": [
+727,
+491,
+722,
+368,
+255,
+391,
+164,
+248
+]
+},
+{
+"id": 713,
+"word": "posthumous",
+"def": "Happening or continuing after death",
+"near": [
+894,
+907,
+372,
+920,
+868,
+814,
+523,
+489
+]
+},
+{
+"id": 714,
+"word": "potentate",
+"def": "Ruler, person of great power",
+"near": [
+196,
+761,
+994,
+476,
+3,
+585,
+498,
+15
+]
+},
+{
+"id": 715,
+"word": "pragmatic",
+"def": "Practical; dealing with actual facts and reality",
+"near": [
+709,
+781,
+757,
+967,
+622,
+277,
+346
+]
+},
+{
+"id": 716,
+"word": "prattle",
+"def": "Talk in an idle, simple-minded, meaningless, or foolish way; chatter, babble",
+"near": [
+123,
+574,
+349,
+133,
+118,
+112,
+434,
+606
+]
+},
+{
+"id": 717,
+"word": "pre-empt",
+"def": "Prevent; take the place of, supplant; take before someone else can",
+"near": [
+897,
+530,
+68,
+981,
+233,
+218,
+896,
+627
+]
+},
+{
+"id": 718,
+"word": "preamble",
+"def": "Introductory statement, preface",
+"near": [
+744,
+700
+]
+},
+{
+"id": 719,
+"word": "precarious",
+"def": "Unstable, insecure, dangerous",
+"near": [
+933
+]
+},
+{
+"id": 720,
+"word": "precipitate",
+"def": "Cause to happen suddenly or prematurely; fling, plunge, or hurl down",
+"near": [
+705,
+12,
+584,
+850,
+107,
+994,
+36,
+57
+]
+},
+{
+"id": 721,
+"word": "pr\u00e9cis",
+"def": "Concise summary, abstract",
+"near": [
+152,
+908,
+527,
+779,
+919,
+582
+]
+},
+{
+"id": 722,
+"word": "precursor",
+"def": "Something that comes before, esp. something that also announces or suggests something on its way",
+"near": [
+147,
+391,
+146,
+456,
+491,
+368,
+712,
+164
+]
+},
+{
+"id": 723,
+"word": "predilection",
+"def": "Preference, tendency or favorability towards",
+"near": [
+175,
+102,
+735,
+747,
+253,
+724
+]
+},
+{
+"id": 724,
+"word": "predisposed",
+"def": "Having an inclination or tendency beforehand; susceptible",
+"near": [
+102,
+735,
+747,
+368,
+369,
+253,
+675,
+723
+]
+},
+{
+"id": 725,
+"word": "prescient",
+"def": "Having foreknowledge or foresight, seeing the future",
+"near": [
+822,
+754,
+85,
+757,
+750,
+571,
+732,
+701
+]
+},
+{
+"id": 726,
+"word": "presumptive",
+"def": "Based on inference or assumption; providing reasonable grounds for belief",
+"near": [
+300,
+899,
+757,
+790,
+654,
+22,
+431,
+404
+]
+},
+{
+"id": 727,
+"word": "presumptuous",
+"def": "Too bold or forward; going beyond that which is proper",
+"near": [
+712,
+488,
+83,
+913,
+333,
+412,
+220,
+829
+]
+},
+{
+"id": 728,
+"word": "pretentious",
+"def": "Claiming or demanding a position of importance or dignity, esp. when unjustified; showing off, creating a deceptive, false show of worth",
+"near": [
+230,
+331,
+644,
+787,
+685,
+443,
+214,
+670
+]
+},
+{
+"id": 729,
+"word": "preternatural",
+"def": "Supernatural, exceptional",
+"near": [
+85,
+267,
+629
+]
+},
+{
+"id": 730,
+"word": "prevaricate",
+"def": "Stray from the truth, mislead, lie",
+"near": [
+255,
+457,
+849,
+124,
+701,
+962,
+959,
+576
+]
+},
+{
+"id": 731,
+"word": "primacy",
+"def": "The state of being first or most important",
+"near": [
+668,
+618,
+129,
+876,
+565,
+733,
+854,
+616
+]
+},
+{
+"id": 732,
+"word": "principled",
+"def": "Having high moral standards",
+"near": [
+127,
+292,
+995,
+599,
+214,
+299,
+930,
+323
+]
+},
+{
+"id": 733,
+"word": "pristine",
+"def": "In an original, pure state; uncorrupted",
+"near": [
+619,
+218,
+406,
+83,
+876,
+731,
+774,
+668
+]
+},
+{
+"id": 734,
+"word": "probity",
+"def": "Honesty, integrity",
+"near": [
+457
+]
+},
+{
+"id": 735,
+"word": "proclivity",
+"def": "Inclination, natural tendency",
+"near": [
+747,
+102,
+253,
+724,
+675,
+723,
+303,
+71
+]
+},
+{
+"id": 736,
+"word": "prodigal",
+"def": "Wasteful, extravagant; giving abundantly, lavish",
+"near": [
+740,
+537,
+738,
+377,
+352,
+951,
+603,
+170
+]
+},
+{
+"id": 737,
+"word": "prodigious",
+"def": "Extraordinarily large, impressive, etc.",
+"near": [
+290,
+853,
+653,
+104,
+925
+]
+},
+{
+"id": 738,
+"word": "profligate",
+"def": "Completely and shamelessly immoral, or extremely wasteful",
+"near": [
+549,
+547,
+736,
+377,
+83,
+870,
+573,
+972
+]
+},
+{
+"id": 739,
+"word": "profound",
+"def": "Very insightful, penetrating deeply into a subject; pervasive, intense, \"down to the very bottom\"; at the very bottom",
+"near": [
+689,
+688,
+428,
+14,
+411,
+837,
+520,
+330
+]
+},
+{
+"id": 740,
+"word": "profuse",
+"def": "Abundant, extravagant, giving or given freely",
+"near": [
+736,
+537,
+804,
+814,
+346,
+767,
+603,
+324
+]
+},
+{
+"id": 741,
+"word": "prohibitive",
+"def": "Tending to forbid something, or serving to prevent something",
+"near": [
+689,
+923,
+627,
+369,
+977,
+717,
+330
+]
+},
+{
+"id": 742,
+"word": "proliferate",
+"def": "Increase or spread rapidly or excessively",
+"near": [
+746,
+94,
+689,
+686,
+229,
+256,
+16,
+252
+]
+},
+{
+"id": 743,
+"word": "prolix",
+"def": "Excessively long and wordy (of a person, piece of writing, etc.)",
+"near": [
+960,
+555,
+384,
+234,
+230,
+917,
+742,
+411
+]
+},
+{
+"id": 744,
+"word": "prologue",
+"def": "Introductory part to a book, play, etc.",
+"near": [
+718,
+925,
+174,
+710,
+989,
+670,
+225,
+511
+]
+},
+{
+"id": 745,
+"word": "pronounced",
+"def": "Distinct, strong, clearly indicated",
+"near": [
+249,
+916,
+242,
+334,
+135
+]
+},
+{
+"id": 746,
+"word": "propagate",
+"def": "Reproduce, spread, increase",
+"near": [
+742,
+689,
+686,
+94,
+229,
+256,
+16,
+252
+]
+},
+{
+"id": 747,
+"word": "propensity",
+"def": "Natural inclination or tendency",
+"near": [
+735,
+102,
+253,
+724,
+675,
+723,
+303,
+71
+]
+},
+{
+"id": 748,
+"word": "prophetic",
+"def": "Relating to prophesy, predicting, ominous",
+"near": [
+666,
+138,
+842,
+918,
+963,
+908,
+812,
+817
+]
+},
+{
+"id": 749,
+"word": "propitiate",
+"def": "Attempt to reconcile with, satisfy, or reduce the animosity of (a person who is angry, offended, etc.)",
+"near": [
+697,
+2,
+594,
+301,
+553,
+392,
+399,
+943
+]
+},
+{
+"id": 750,
+"word": "propitious",
+"def": "Favorable, giving good signs for the future, likely to work out; kind or forgiving",
+"near": [
+351,
+754,
+426,
+964,
+424,
+564,
+637,
+85
+]
+},
+{
+"id": 751,
+"word": "propriety",
+"def": "Conforming to good manners or appropriate behavior; justness",
+"near": [
+204,
+387,
+350,
+59,
+666,
+100,
+571,
+31
+]
+},
+{
+"id": 752,
+"word": "prosaic",
+"def": "Dull, ordinary",
+"near": [
+672,
+602,
+771,
+492,
+711,
+526,
+634
+]
+},
+{
+"id": 753,
+"word": "proscribe",
+"def": "Prohibit, outlaw; denounce; exile or banish",
+"near": [
+789
+]
+},
+{
+"id": 754,
+"word": "prospective",
+"def": "Potential, in the future",
+"near": [
+535,
+85,
+725,
+757,
+750
+]
+},
+{
+"id": 755,
+"word": "providential",
+"def": "Lucky, fortunate, or relating to divine care (the idea that a deity has helped or cared for a person)",
+"near": [
+372,
+267,
+857,
+353,
+583,
+683,
+470,
+799
+]
+},
+{
+"id": 756,
+"word": "proxy",
+"def": "Agent, substitute, person authorized to act on behalf of another",
+"near": [
+27,
+903,
+317,
+127,
+566,
+54,
+284,
+981
+]
+},
+{
+"id": 757,
+"word": "prudent",
+"def": "Wise in practical matters, carefully providing for the future",
+"near": [
+754,
+616,
+822,
+517,
+140,
+715,
+85,
+967
+]
+},
+{
+"id": 758,
+"word": "puerile",
+"def": "Juvenile, immature",
+"near": []
+},
+{
+"id": 759,
+"word": "pugilism",
+"def": "boxing, fighting with the fists",
+"near": []
+},
+{
+"id": 760,
+"word": "pugnacious",
+"def": "Inclined to fight, combative",
+"near": [
+373,
+848
+]
+},
+{
+"id": 761,
+"word": "puissance",
+"def": "Power, might",
+"near": [
+714,
+476,
+3,
+15,
+213,
+397
+]
+},
+{
+"id": 762,
+"word": "pulchritude",
+"def": "Physical beauty",
+"near": [
+29,
+443,
+622,
+469
+]
+},
+{
+"id": 763,
+"word": "pungent",
+"def": "Having a sharp taste or smell; biting, stimulating, sharp",
+"near": [
+520,
+832,
+355,
+18,
+934,
+845,
+492,
+29
+]
+},
+{
+"id": 764,
+"word": "pusillanimous",
+"def": "Cowardly, timid",
+"near": [
+921,
+191
+]
+},
+{
+"id": 765,
+"word": "qualified",
+"def": "Modified, limited, conditional on something else",
+"near": [
+592,
+218,
+881,
+591,
+717,
+789,
+825
+]
+},
+{
+"id": 766,
+"word": "quandary",
+"def": "Uncertainty or confusion about what to do, dilemma",
+"near": [
+983,
+409,
+176,
+256,
+339,
+51,
+186,
+598
+]
+},
+{
+"id": 767,
+"word": "querulous",
+"def": "Given to complaining, grumbling",
+"near": [
+804,
+740,
+324,
+516,
+638
+]
+},
+{
+"id": 768,
+"word": "quibble",
+"def": "Make trivial arguments or criticisms, find faults in a petty way, esp. to evade something more important",
+"near": [
+953,
+169,
+935,
+669,
+72,
+849,
+615,
+854
+]
+},
+{
+"id": 769,
+"word": "quiescent",
+"def": "Quiet, still",
+"near": [
+607,
+558,
+596
+]
+},
+{
+"id": 770,
+"word": "quixotic",
+"def": "Extremely impractical but very romantic, chivalrous, or idealistic; impulsive",
+"near": [
+268,
+450,
+738,
+83,
+870,
+573,
+535,
+972
+]
+},
+{
+"id": 771,
+"word": "quotidian",
+"def": "Daily; everyday, ordinary",
+"near": [
+602,
+752,
+672
+]
+},
+{
+"id": 772,
+"word": "raconteur",
+"def": "Witty storyteller",
+"near": [
+788
+]
+},
+{
+"id": 773,
+"word": "ranks",
+"def": "Personnel; a group of people considered all together",
+"near": [
+104,
+690,
+282,
+289,
+146,
+376,
+906,
+422
+]
+},
+{
+"id": 774,
+"word": "rarefied",
+"def": "Lofty, very high up or elevated (in a metaphorical way); exclusive, select; thin, pure, or less dense (as air at the top of a mountain)",
+"near": [
+890,
+184,
+81,
+733,
+564,
+519,
+28,
+652
+]
+},
+{
+"id": 775,
+"word": "reactant",
+"def": "Something that reacts; a substance that undergoes a change in a chemical reaction",
+"near": [
+968,
+132,
+581,
+830,
+974,
+641,
+917,
+479
+]
+},
+{
+"id": 776,
+"word": "reap",
+"def": "Harvest, such as by cutting; gather; get as a result of one's effort",
+"near": [
+783,
+383,
+483,
+841,
+33,
+463,
+568,
+380
+]
+},
+{
+"id": 777,
+"word": "recalcitrant",
+"def": "Not obedient, resisting authority, hard to manage",
+"near": [
+785,
+499,
+805,
+626,
+429,
+633,
+799,
+67
+]
+},
+{
+"id": 778,
+"word": "recant",
+"def": "Withdraw, retract, or disavow something one has previously said, esp. formally",
+"near": [
+7,
+911,
+949,
+507,
+3,
+799,
+792,
+899
+]
+},
+{
+"id": 779,
+"word": "recapitulate",
+"def": "Summarize, repeat in a concise way",
+"near": [
+721,
+527,
+919,
+152,
+177,
+274,
+548,
+392
+]
+},
+{
+"id": 780,
+"word": "recluse",
+"def": "Person who lives in seclusion",
+"near": [
+578,
+596,
+397,
+482,
+27,
+417,
+287,
+710
+]
+},
+{
+"id": 781,
+"word": "recondite",
+"def": "Not easily understood, hidden, dealing with an obscure topic",
+"near": [
+64,
+495,
+715,
+387,
+929,
+321,
+277,
+230
+]
+},
+{
+"id": 782,
+"word": "recrudescent",
+"def": "Revival, breaking out into renewed activity",
+"near": [
+258,
+806,
+233,
+139
+]
+},
+{
+"id": 783,
+"word": "redound",
+"def": "To have a good or bad effect, esp. as a result of a person's efforts or actions (usually used with to, on, or upon)",
+"near": [
+463,
+776,
+585,
+636,
+430,
+197,
+286,
+483
+]
+},
+{
+"id": 784,
+"word": "redress",
+"def": "Setting something right after a misdeed, compensation or relief for injury or wrongdoing (noun); correct, set right, remedy (verb)",
+"near": [
+308,
+68,
+507,
+621,
+987,
+45,
+676,
+790
+]
+},
+{
+"id": 785,
+"word": "refractory",
+"def": "Stubbornly disobedient, hard to manage",
+"near": [
+173,
+777,
+499,
+626,
+429,
+633,
+67,
+40
+]
+},
+{
+"id": 786,
+"word": "refulgent",
+"def": "Shining, radiant",
+"near": [
+560
+]
+},
+{
+"id": 787,
+"word": "refute",
+"def": "Prove to be false",
+"near": [
+608,
+570,
+56,
+381,
+125,
+137,
+255,
+201
+]
+},
+{
+"id": 788,
+"word": "rejoinder",
+"def": "Response or reply, esp. a witty comeback",
+"near": [
+772,
+394
+]
+},
+{
+"id": 789,
+"word": "relegate",
+"def": "Send or commit to an inferior place, rank, condition, etc.; exile, banish; assign (a task) to someone else",
+"near": [
+753,
+876,
+74,
+717,
+251,
+218,
+317,
+680
+]
+},
+{
+"id": 790,
+"word": "remedial",
+"def": "Providing a remedy, curative; correcting a deficient skill",
+"near": [
+692,
+757,
+726,
+71,
+784,
+358
+]
+},
+{
+"id": 791,
+"word": "rend",
+"def": "Tear violently, esp. to tear one's clothing or hair out of grief; pull apart, split, or tear away",
+"near": [
+78,
+528,
+297,
+394,
+938,
+266,
+590,
+402
+]
+},
+{
+"id": 792,
+"word": "render",
+"def": "Give, submit, surrender; translate; declare formally; cause to become",
+"near": [
+168,
+3,
+36,
+90,
+145,
+7,
+381,
+642
+]
+},
+{
+"id": 793,
+"word": "repast",
+"def": "A meal (noun); to eat or feast (verb)",
+"near": [
+632,
+529,
+403,
+797,
+185,
+276,
+825,
+888
+]
+},
+{
+"id": 794,
+"word": "repertorial",
+"def": "Pertaining to a repertory or repertoire, a stock of available things or a number of theatrical performances presented regularly or in sequence",
+"near": [
+839,
+853,
+171,
+668,
+595,
+522,
+502,
+974
+]
+},
+{
+"id": 795,
+"word": "replete",
+"def": "Supplied in abundance, filled, gorged (used with with)",
+"near": [
+537,
+276,
+783,
+386,
+530,
+287,
+987,
+924
+]
+},
+{
+"id": 796,
+"word": "repose",
+"def": "The act or state of resting; peacefulness, tranquility; lying dead in a grave",
+"near": [
+577,
+496,
+263,
+402,
+876,
+731,
+668,
+733
+]
+},
+{
+"id": 797,
+"word": "reproach",
+"def": "Blame, disgrace (noun); criticize, express disappointment in (verb)",
+"near": [
+635,
+329,
+528,
+332,
+636,
+879,
+953,
+131
+]
+},
+{
+"id": 798,
+"word": "reprobate",
+"def": "Disreputable, unprincipled, or damned person (noun); shameless, depraved (adj)",
+"near": [
+288,
+940,
+903,
+676,
+820,
+872,
+122,
+360
+]
+},
+{
+"id": 799,
+"word": "repudiate",
+"def": "Reject, cast off, deny that something has authority",
+"near": [
+381,
+595,
+608,
+7,
+514,
+247,
+646,
+899
+]
+},
+{
+"id": 800,
+"word": "requite",
+"def": "Reciprocate, repay, or revenge",
+"near": []
+},
+{
+"id": 801,
+"word": "rescind",
+"def": "Annul, repeal, make void",
+"near": [
+48,
+608,
+896,
+84,
+52,
+440,
+32,
+37
+]
+},
+{
+"id": 802,
+"word": "resolution",
+"def": "The quality of being firmly determined; resolving to do something; a formal judgment, esp. decided by a vote",
+"near": [
+803,
+286,
+472,
+200,
+13,
+652,
+822,
+517
+]
+},
+{
+"id": 803,
+"word": "resolve",
+"def": "Find a solution to; firmly decide to do something; decide by formal vote (verb); firmness of purpose (noun)",
+"near": [
+802,
+63,
+41,
+72,
+953,
+13,
+652,
+768
+]
+},
+{
+"id": 804,
+"word": "respectively",
+"def": "In the order given",
+"near": [
+767,
+138,
+740,
+131,
+930,
+324,
+516,
+638
+]
+},
+{
+"id": 805,
+"word": "restive",
+"def": "Impatient or uneasy under the control of another; resisting being controlled",
+"near": [
+777,
+626,
+952,
+929,
+499,
+165,
+731,
+915
+]
+},
+{
+"id": 806,
+"word": "resurgent",
+"def": "Having a revival, renewing, rising or surging again",
+"near": [
+782,
+571,
+732,
+701,
+962,
+443,
+473,
+355
+]
+},
+{
+"id": 807,
+"word": "reticent",
+"def": "Not talking much; private (of a person), restrained, reserved",
+"near": [
+912,
+38,
+683,
+460,
+482,
+27,
+417,
+287
+]
+},
+{
+"id": 808,
+"word": "retrospective",
+"def": "Looking to the past or backward; applying to the past, retroactive (adj); an art exhibit of an artist's work over a long period of time (noun)",
+"near": [
+122,
+234,
+318,
+663,
+881,
+851,
+187,
+339
+]
+},
+{
+"id": 809,
+"word": "revamp",
+"def": "Renovate, redo, revise (verb); a restructuring, upgrade, etc. (noun)",
+"near": [
+632,
+793,
+529,
+403,
+797,
+185,
+276,
+825
+]
+},
+{
+"id": 810,
+"word": "reverent",
+"def": "Feeling or expressing very deep respect and awe",
+"near": [
+958,
+695,
+425,
+857,
+443,
+890,
+98,
+319
+]
+},
+{
+"id": 811,
+"word": "rhetoric",
+"def": "The art or study of persuasion through speaking or writing; language that is elaborate or pretentious but actually empty, meaning little",
+"near": [
+710,
+230,
+816,
+865,
+111,
+644,
+909,
+655
+]
+},
+{
+"id": 812,
+"word": "ribald",
+"def": "Using or relating to obscene or vulgar humor",
+"near": [
+580,
+527,
+517,
+666,
+69,
+138,
+842,
+918
+]
+},
+{
+"id": 813,
+"word": "ridden",
+"def": "Dominated or burdened by",
+"near": []
+},
+{
+"id": 814,
+"word": "rife",
+"def": "Happening frequently, abundant, currently being reported",
+"near": [
+740,
+537,
+907,
+372,
+713,
+920,
+868,
+731
+]
+},
+{
+"id": 815,
+"word": "rift",
+"def": "A gap or fissure (such as in rock), a break in friendly relations",
+"near": [
+30,
+272,
+886,
+257,
+413,
+498
+]
+},
+{
+"id": 816,
+"word": "rococo",
+"def": "Very elaborate and ornate (in decorating or metaphorically, as in speech and writing); relating to a highly ornate style of art and architecture in 18th-century France",
+"near": [
+647,
+811,
+939,
+840,
+59,
+111,
+398,
+357
+]
+},
+{
+"id": 817,
+"word": "rudimentary",
+"def": "Elementary, relating to the basics; undeveloped, primitive",
+"near": [
+464,
+820,
+65,
+666,
+138,
+842,
+918,
+963
+]
+},
+{
+"id": 818,
+"word": "rue",
+"def": "Regret, remorse (noun); to feel regret or remorse (verb)",
+"near": [
+676,
+528,
+558,
+45,
+632,
+793,
+529,
+403
+]
+},
+{
+"id": 819,
+"word": "ruminate",
+"def": "Turn over in the mind, reflect on; chew cud (as a cow)",
+"near": [
+209,
+265,
+955,
+641,
+543,
+312,
+491,
+889
+]
+},
+{
+"id": 820,
+"word": "rustic",
+"def": "Relating to country life, unsophisticated; primitive; made of rough wood (adj); a rural or uncultured person (noun)",
+"near": [
+116,
+817,
+434,
+606,
+65,
+987,
+73,
+113
+]
+},
+{
+"id": 821,
+"word": "sacrosanct",
+"def": "Sacred, inviolable, not to be trespassed on or violated; above any criticism",
+"near": [
+922,
+50,
+224,
+768,
+974,
+951
+]
+},
+{
+"id": 822,
+"word": "sagacious",
+"def": "Wise; showing good judgment and foresight",
+"near": [
+517,
+243,
+237,
+725,
+757,
+443,
+100,
+884
+]
+},
+{
+"id": 823,
+"word": "salient",
+"def": "Obvious, standing out; projecting, protruding, jutting out",
+"near": [
+339,
+872,
+570,
+121,
+493,
+394,
+664
+]
+},
+{
+"id": 824,
+"word": "salubrious",
+"def": "Healthful, promoting health",
+"near": [
+826
+]
+},
+{
+"id": 825,
+"word": "sanction",
+"def": "Permission or approval, something that gives support or authority to something else (noun); to allow, confirm, ratify (verb); OR a legal action by one or more countries against another country to get it to comply (noun); to place sanctions or penalties on (verb)",
+"near": [
+61,
+121,
+418,
+494,
+881,
+27,
+208,
+893
+]
+},
+{
+"id": 826,
+"word": "sanguine",
+"def": "Cheerfully optimistic, hopeful; reddish, ruddy (as in rosy-red cheeks indicting health or vitality)",
+"near": [
+362,
+824,
+154,
+461,
+875,
+969,
+650,
+526
+]
+},
+{
+"id": 827,
+"word": "sap",
+"def": "The inner fluid of a plant or any essential body fluid; energy, vitality; a person taken advantage of (noun); undermine, weaken, tire out (verb)",
+"near": [
+304,
+296,
+945,
+552,
+81,
+440,
+859,
+502
+]
+},
+{
+"id": 828,
+"word": "sardonic",
+"def": "Scornfully or ironically mocking, cynically derisive",
+"near": []
+},
+{
+"id": 829,
+"word": "satiate",
+"def": "To fully satisfy; to go beyond satisfying to the point of excess (possibly inducing disgust, tiredness, etc.)",
+"near": [
+6,
+703,
+534,
+727,
+900,
+832,
+919,
+697
+],
+"alt": "sate"
+},
+{
+"id": 830,
+"word": "saturate",
+"def": "Soak or imbue thoroughly; cause a substance to unite with the greatest possible amount of another substance",
+"near": [
+638,
+437,
+219,
+175,
+917,
+775,
+479,
+838
+]
+},
+{
+"id": 831,
+"word": "savant",
+"def": "Learned person, scholar, someone admitted to membership in a scholarly field; a person with amazing mental abilities despite having a cognitive difference or disability",
+"near": [
+241,
+613,
+620,
+312,
+319,
+925,
+482,
+27
+]
+},
+{
+"id": 832,
+"word": "savor",
+"def": "Appreciate fully, taste or smell with pleasure",
+"near": [
+763,
+355,
+417,
+904,
+883,
+334,
+492,
+29
+]
+},
+{
+"id": 833,
+"word": "scant",
+"def": "Not enough or barely enough",
+"near": [
+616,
+193,
+367
+]
+},
+{
+"id": 834,
+"word": "scathing",
+"def": "Severe, injurious; bitterly harsh or critical (as a remark)",
+"near": [
+17,
+508,
+77,
+873,
+198,
+972,
+606,
+134
+]
+},
+{
+"id": 835,
+"word": "scintilla",
+"def": "A tiny bit or trace",
+"near": [
+964,
+592,
+533
+]
+},
+{
+"id": 836,
+"word": "scurvy",
+"def": "Contemptible, mean",
+"near": [
+85,
+981,
+267,
+966,
+435,
+97,
+971,
+9
+]
+},
+{
+"id": 837,
+"word": "searchingly",
+"def": "In a searching or penetrating manner; while examining closely or probing for answers",
+"near": [
+688,
+573,
+174,
+984,
+847,
+571,
+739,
+671
+]
+},
+{
+"id": 838,
+"word": "secrete",
+"def": "Produce and release a substance from a cell or gland of the body for a functional purpose",
+"near": [
+859,
+286,
+305,
+830,
+188,
+150,
+917,
+62
+]
+},
+{
+"id": 839,
+"word": "secular",
+"def": "Not religious or holy; pertaining to worldly things",
+"near": [
+918,
+171,
+451,
+606,
+578,
+522,
+794,
+502
+]
+},
+{
+"id": 840,
+"word": "sedition",
+"def": "Inciting rebellion against a government, esp. speech or writing that does this",
+"near": [
+494,
+111,
+357,
+498,
+324,
+816,
+230,
+462
+]
+},
+{
+"id": 841,
+"word": "sedulous",
+"def": "Persevering, persistent, diligent in one's efforts",
+"near": [
+79,
+483,
+463,
+776,
+691,
+783
+]
+},
+{
+"id": 842,
+"word": "semantic",
+"def": "Relating to the different meanings of words or other symbols",
+"near": [
+216,
+609,
+249,
+420,
+909,
+424,
+527,
+666
+]
+},
+{
+"id": 843,
+"word": "sentient",
+"def": "Conscious; experiencing sensation or perceiving with the senses",
+"near": [
+462,
+29
+]
+},
+{
+"id": 844,
+"word": "seraphic",
+"def": "Like an angel; serene, spiritually carried off or transported",
+"near": [
+550,
+98,
+43,
+460,
+446,
+586,
+230,
+657
+]
+},
+{
+"id": 845,
+"word": "shard",
+"def": "Fragment of some brittle substance, esp. a sharp fragment of pottery, glass, etc.",
+"near": [
+763,
+520,
+830,
+18,
+934,
+3,
+917,
+775
+]
+},
+{
+"id": 846,
+"word": "simultaneous",
+"def": "At the same time",
+"near": [
+942,
+907,
+548,
+426,
+151,
+44,
+138,
+518
+]
+},
+{
+"id": 847,
+"word": "sinecure",
+"def": "A job or position that pays while requiring little or no work",
+"near": [
+511,
+984,
+881,
+851,
+328,
+442,
+663,
+670
+]
+},
+{
+"id": 848,
+"word": "skeptic",
+"def": "Person inclined to doubting or questioning generally accepted beliefs",
+"near": [
+92,
+760,
+878,
+22,
+691,
+431,
+460,
+127
+]
+},
+{
+"id": 849,
+"word": "skirt",
+"def": "Border, lie along the edge of, go around; evade",
+"near": [
+730,
+768,
+660,
+124,
+671,
+956,
+869,
+139
+]
+},
+{
+"id": 850,
+"word": "skittish",
+"def": "Shy, fickle, uncertain, or prone to act suddenly due to nervousness; lively in a restless or excessive way",
+"near": [
+228,
+12,
+559,
+969,
+579,
+41,
+280,
+169
+]
+},
+{
+"id": 851,
+"word": "slack",
+"def": "Loose, negligent, lazy, weak (adj); neglect to do one's duties; loosen up, relax (verb); period of little work (noun)",
+"near": [
+538,
+881,
+568,
+207,
+808,
+847,
+475,
+542
+]
+},
+{
+"id": 852,
+"word": "slake",
+"def": "Satisfy (esp. thirst), cool, or refresh; make less active",
+"near": [
+892,
+535,
+649,
+590,
+646,
+697,
+749,
+284
+]
+},
+{
+"id": 853,
+"word": "slew",
+"def": "A large number or quantity",
+"near": [
+592,
+737,
+668,
+104,
+925,
+974,
+794
+]
+},
+{
+"id": 854,
+"word": "slight",
+"def": "Small, not very important, slender or delicate (adj); treat as though not very important; snub, ignore (verb); an act of treating in this way, a discourtesy (noun)",
+"near": [
+108,
+935,
+129,
+731,
+565,
+35,
+616,
+768
+]
+},
+{
+"id": 855,
+"word": "sobriquet",
+"def": "A nickname",
+"near": []
+},
+{
+"id": 856,
+"word": "solecism",
+"def": "Nonstandard use of grammar or words; mistake, esp. in etiquette",
+"near": [
+326,
+909,
+236,
+609,
+625,
+527,
+842,
+343
+]
+},
+{
+"id": 857,
+"word": "solicitous",
+"def": "Concerned or anxious (about another person), expressing care; eager or desirous; very careful",
+"near": [
+91,
+810,
+582,
+140,
+154,
+985,
+340,
+755
+]
+},
+{
+"id": 858,
+"word": "solidarity",
+"def": "Fellowship in interests, feelings, responsibilities, etc., such as among a group of people or among classes, nations, etc.",
+"near": [
+55,
+773,
+886,
+954,
+376,
+906,
+473,
+552
+]
+},
+{
+"id": 859,
+"word": "somatic",
+"def": "Of the body",
+"near": [
+496,
+838,
+127,
+422,
+257,
+365,
+367,
+827
+]
+},
+{
+"id": 860,
+"word": "soporific",
+"def": "Causing sleep; sleepy, drowsy (adj); something that causes sleep (noun)",
+"near": [
+542,
+254,
+662,
+402,
+169,
+107,
+8,
+872
+]
+},
+{
+"id": 861,
+"word": "sound",
+"def": "Measure the depth of (usually of water) as with a sounding line; penetrate and discover the meaning of, understand (usually as sound the depths)",
+"near": [
+348,
+523,
+40,
+686,
+123,
+239,
+259,
+326
+]
+},
+{
+"id": 862,
+"word": "spartan",
+"def": "Very disciplined and stern; frugal, living simply, austere; suggestive of the ancient Spartans",
+"near": [
+87,
+65,
+73,
+377,
+967,
+881,
+397
+]
+},
+{
+"id": 863,
+"word": "spate",
+"def": "Sudden outpouring or rush; flood",
+"near": [
+503,
+450,
+11
+]
+},
+{
+"id": 864,
+"word": "spearhead",
+"def": "Be the leader of",
+"near": [
+213,
+956
+]
+},
+{
+"id": 865,
+"word": "specious",
+"def": "Seemingly true but actually false; deceptively attractive",
+"near": [
+655,
+811,
+580,
+787,
+118,
+56,
+381,
+125
+]
+},
+{
+"id": 866,
+"word": "spectrum",
+"def": "A broad range of nevertheless related qualities or ideas, esp. those that overlap to create a continuous series (as in a color spectrum, where each color blends into the next in a continuous way)",
+"near": [
+142,
+650,
+957,
+39,
+133,
+613,
+269,
+422
+]
+},
+{
+"id": 867,
+"word": "speculate",
+"def": "Contemplate; make a guess or educated guess about; engage in a risky business transaction, gamble",
+"near": [
+902,
+565,
+163,
+176,
+256,
+339,
+766,
+857
+]
+},
+{
+"id": 868,
+"word": "sporadic",
+"def": "Occasional, happening irregularly or in scattered locations",
+"near": [
+220,
+907,
+372,
+713,
+920,
+814,
+264,
+617
+]
+},
+{
+"id": 869,
+"word": "sportive",
+"def": "Playful, merry, joking around, done \"in sport\" (rather than intended seriously)",
+"near": [
+516,
+108,
+337,
+340,
+321,
+286,
+188,
+849
+]
+},
+{
+"id": 870,
+"word": "squalid",
+"def": "Disgusting, filthy, foul, extremely neglected",
+"near": [
+614,
+738,
+83,
+573,
+972,
+770,
+873
+]
+},
+{
+"id": 871,
+"word": "squelch",
+"def": "Crush, squash; suppress or silence; walk through ooze or in wet shoes, making a smacking or sucking sound",
+"near": [
+523,
+559,
+966,
+328,
+861,
+46,
+123,
+239
+]
+},
+{
+"id": 872,
+"word": "standing",
+"def": "Status, rank, reputation (noun); existing indefinitely, not movable (adj)",
+"near": [
+876,
+1,
+215,
+681,
+294,
+823,
+240,
+910
+]
+},
+{
+"id": 873,
+"word": "stark",
+"def": "Complete, total, utter; harsh or grim; extremely simple, severe, blunt, or plain",
+"near": [
+17,
+890,
+834,
+152,
+915,
+112,
+664,
+738
+]
+},
+{
+"id": 874,
+"word": "stasis",
+"def": "Equilibrium, a state of balance or inactivity, esp. caused by equal but opposing forces",
+"near": [
+26,
+5,
+313,
+666,
+926,
+301,
+171,
+876
+]
+},
+{
+"id": 875,
+"word": "static",
+"def": "Fixed, not moving or changing, lacking vitality",
+"near": [
+650,
+526,
+315,
+472,
+296,
+468,
+579,
+969
+]
+},
+{
+"id": 876,
+"word": "status quo",
+"def": "Existing state or condition",
+"near": [
+872,
+1,
+882,
+971,
+942,
+638,
+731,
+668
+]
+},
+{
+"id": 877,
+"word": "steeped",
+"def": "Immersed (in), saturated (with)",
+"near": []
+},
+{
+"id": 878,
+"word": "stentorian",
+"def": "Very loud and powerful (generally of a human voice)",
+"near": [
+639,
+234,
+70,
+142,
+515,
+848,
+691,
+460
+]
+},
+{
+"id": 879,
+"word": "stigma",
+"def": "Mark of disgrace, a figurative stain or mark on someone's reputation",
+"near": [
+211,
+212,
+408,
+895,
+215,
+797,
+636,
+240
+]
+},
+{
+"id": 880,
+"word": "stingy",
+"def": "Not generous with money, reluctant to spend or give",
+"near": [
+603,
+444,
+564,
+377,
+691,
+62,
+951,
+60
+]
+},
+{
+"id": 881,
+"word": "stint",
+"def": "Period of time spent doing something, or a specific, limited amount of work (noun); to be frugal, to get by on little (verb)",
+"near": [
+592,
+323,
+100,
+851,
+568,
+808,
+847,
+234
+]
+},
+{
+"id": 882,
+"word": "stipulate",
+"def": "Specify; make an open demand, esp. as a condition of agreement",
+"near": [
+309,
+328,
+876,
+126,
+112,
+638,
+40,
+789
+]
+},
+{
+"id": 883,
+"word": "stoic",
+"def": "Indifferent to pleasure or pain, enduring without complaint; person indifferent to pleasure or pain (noun)",
+"near": [
+45,
+417,
+473,
+904,
+38,
+49,
+403,
+73
+],
+"alt": "stoical"
+},
+{
+"id": 884,
+"word": "stolid",
+"def": "Unemotional, showing little emotion, not easily moved",
+"near": [
+443,
+574,
+477,
+929,
+822,
+978,
+509,
+592
+]
+},
+{
+"id": 885,
+"word": "stratagem",
+"def": "Military maneuver to deceive or surprise; crafty scheme",
+"near": [
+190,
+562,
+427,
+314,
+988,
+544,
+136
+]
+},
+{
+"id": 886,
+"word": "stratum",
+"def": "One of many layers (such as in a rock formation or in the classes of a society)",
+"near": [
+815,
+690,
+858,
+657,
+283,
+710,
+118,
+139
+]
+},
+{
+"id": 887,
+"word": "strut",
+"def": "A structural support or brace",
+"near": [
+110,
+121,
+181,
+893,
+269,
+825
+]
+},
+{
+"id": 888,
+"word": "stymie",
+"def": "Block, hinder, or thwart (verb); an obstacle (noun)",
+"near": [
+369,
+632,
+793,
+529,
+403,
+797,
+185,
+276
+],
+"alt": "stymy"
+},
+{
+"id": 889,
+"word": "subjective",
+"def": "Existing in the mind or relating to one's own thoughts, opinions, emotions, etc.; personal, individual, based on feelings",
+"near": [
+443,
+955,
+250,
+242,
+102,
+971,
+635,
+300
+]
+},
+{
+"id": 890,
+"word": "sublime",
+"def": "Lofty or elevated, inspiring reverence or awe; excellent, majestic; complete, utter",
+"near": [
+86,
+873,
+451,
+774,
+810,
+958,
+652,
+152
+]
+},
+{
+"id": 891,
+"word": "subpoena",
+"def": "A court order requiring a person to appear in court and give testimony",
+"near": [
+804,
+138,
+328,
+905,
+847,
+331,
+131,
+930
+]
+},
+{
+"id": 892,
+"word": "subside",
+"def": "Sink, settle down, become less active; return to a normal level",
+"near": [
+282,
+852,
+642,
+143,
+535,
+36,
+471,
+145
+]
+},
+{
+"id": 893,
+"word": "substantiate",
+"def": "Support with evidence or proof; give a material existence to",
+"near": [
+181,
+269,
+607,
+110,
+121,
+92,
+887,
+73
+]
+},
+{
+"id": 894,
+"word": "succeeding",
+"def": "Coming after or following",
+"near": [
+156,
+607,
+338,
+713,
+300,
+247,
+157,
+784
+]
+},
+{
+"id": 895,
+"word": "sully",
+"def": "Make dirty, stain, tarnish, defile",
+"near": [
+879,
+84,
+52,
+440,
+32,
+37,
+483,
+341
+]
+},
+{
+"id": 896,
+"word": "supersede",
+"def": "Replace, take the position of, cause to be disregarded as void or obsolete",
+"near": [
+625,
+608,
+801,
+717,
+847,
+442,
+48,
+314
+]
+},
+{
+"id": 897,
+"word": "supplant",
+"def": "Take the place of, displace, especially through sneaky tactics",
+"near": [
+717,
+680,
+511,
+966,
+684,
+68,
+466,
+85
+]
+},
+{
+"id": 898,
+"word": "supplicate",
+"def": "Pray humbly; ask, beg, or seek in a humble way",
+"near": [
+1,
+591,
+177,
+274,
+548,
+392,
+428,
+779
+]
+},
+{
+"id": 899,
+"word": "supposition",
+"def": "Assumption, hypothesis, something that has been supposed",
+"near": [
+726,
+654,
+799,
+778,
+611,
+258,
+147,
+755
+]
+},
+{
+"id": 900,
+"word": "surfeit",
+"def": "Excess, excessive amount, overindulgence",
+"near": [
+703,
+537,
+196,
+638,
+488,
+829,
+33,
+881
+]
+},
+{
+"id": 901,
+"word": "surly",
+"def": "Bad-tempered, hostile, unfriendly, or rude",
+"near": [
+52,
+197,
+36,
+485,
+692,
+83,
+290,
+113
+]
+},
+{
+"id": 902,
+"word": "surmise",
+"def": "Guess, infer, think, or make an opinion with incomplete information",
+"near": [
+867,
+635,
+955,
+339,
+208,
+889,
+642,
+84
+]
+},
+{
+"id": 903,
+"word": "surrogate",
+"def": "Substitute, person who acts for another (noun); acting as a replacement (adj)",
+"near": [
+756,
+566,
+128,
+27,
+317,
+923,
+446,
+940
+]
+},
+{
+"id": 904,
+"word": "sybarite",
+"def": "Person devoted to pleasure and luxury",
+"near": [
+417,
+883,
+66,
+87,
+345,
+832,
+73,
+662
+]
+},
+{
+"id": 905,
+"word": "sycophant",
+"def": "Servile flatterer, parasitic person who fawns in order to get ahead",
+"near": [
+624,
+804,
+923,
+138,
+891,
+350,
+568,
+776
+]
+},
+{
+"id": 906,
+"word": "symbiosis",
+"def": "Mutually dependent relationship between two organisms, people, groups, etc.",
+"near": [
+82,
+773,
+497,
+376,
+702,
+659,
+690,
+104
+]
+},
+{
+"id": 907,
+"word": "synchronous",
+"def": "Happening at the same time; occurring at the same rate and thus happening together repeatedly",
+"near": [
+846,
+942,
+264,
+920,
+548,
+426,
+372,
+713
+]
+},
+{
+"id": 908,
+"word": "synoptic",
+"def": "Relating to a synopsis or summary; giving a general view",
+"near": [
+721,
+253,
+152,
+576,
+257,
+916,
+666,
+603
+]
+},
+{
+"id": 909,
+"word": "syntax",
+"def": "The rules governing grammar and how words join to make sentences (or how words and symbols join in writing computer code), the study of these rules, or any system or orderly arrangement",
+"near": [
+842,
+856,
+273,
+510,
+706,
+609,
+88,
+527
+]
+},
+{
+"id": 910,
+"word": "table",
+"def": "Lay aside to discuss later, often as a way to postpone discussion indefinitely",
+"near": [
+659,
+458,
+872,
+681,
+165,
+209,
+62,
+265
+]
+},
+{
+"id": 911,
+"word": "tacit",
+"def": "Understood without being said; implied, not stated directly; silent",
+"near": [
+454,
+495,
+912,
+778,
+598,
+453,
+321,
+64
+]
+},
+{
+"id": 912,
+"word": "taciturn",
+"def": "Not talking much, reserved; silent, holding back in conversation",
+"near": [
+807,
+480,
+38,
+911,
+445,
+683,
+460,
+641
+]
+},
+{
+"id": 913,
+"word": "tangential",
+"def": "Only slightly relevant, going off-topic",
+"near": [
+387,
+220,
+229,
+230,
+59,
+18,
+727,
+781
+]
+},
+{
+"id": 914,
+"word": "tawdry",
+"def": "Gaudy, cheap or cheap-looking; indecent",
+"near": [
+580,
+808
+]
+},
+{
+"id": 915,
+"word": "temperance",
+"def": "Moderation, self-control, esp. regarding alcohol or other desires or pleasures; total abstinence from alcohol",
+"near": [
+196,
+417,
+626,
+546,
+904,
+883,
+88,
+873
+]
+},
+{
+"id": 916,
+"word": "tendentious",
+"def": "Marked by a strong point of view, biased",
+"near": [
+745,
+919,
+257,
+605,
+661,
+995,
+136,
+135
+]
+},
+{
+"id": 917,
+"word": "tenuous",
+"def": "Long and thin, slender; flimsy, having little substance",
+"near": [
+81,
+476,
+830,
+297,
+743,
+234,
+854,
+592
+]
+},
+{
+"id": 918,
+"word": "terrestrial",
+"def": "Relating to the Earth or to land; worldly",
+"near": [
+344,
+839,
+606,
+666,
+157,
+138,
+842,
+963
+]
+},
+{
+"id": 919,
+"word": "terse",
+"def": "Concise, brief and to the point (sometimes to the point of rudeness)",
+"near": [
+605,
+995,
+916,
+19,
+721,
+195,
+527,
+398
+]
+},
+{
+"id": 920,
+"word": "timely",
+"def": "Well-timed, happening at a suitable time",
+"near": [
+907,
+59,
+351,
+372,
+648,
+713,
+846,
+333
+]
+},
+{
+"id": 921,
+"word": "timorous",
+"def": "Fearful, timid",
+"near": [
+764
+]
+},
+{
+"id": 922,
+"word": "tirade",
+"def": "Bitter, abusive criticism or verbal attack",
+"near": [
+224,
+411,
+505,
+457,
+215,
+78,
+103,
+821
+]
+},
+{
+"id": 923,
+"word": "toady",
+"def": "Someone who flatters or acts in a servile manner for self-serving reasons",
+"near": [
+741,
+624,
+87,
+903,
+88,
+940,
+905,
+571
+]
+},
+{
+"id": 924,
+"word": "token",
+"def": "Sign, symbol, mark, badge; souvenir, memento; coin-like disk used as currency for subways, arcade games, etc.; sample, or person, thing, idea taken to represent an entire group (noun); of very little or merely symbolic value (adj)",
+"near": [
+662,
+268,
+323,
+216,
+879,
+97,
+617,
+171
+]
+},
+{
+"id": 925,
+"word": "tome",
+"def": "Large or scholarly book; one of the volumes in a set of several books",
+"near": [
+710,
+744,
+853,
+737,
+670,
+40,
+319,
+104
+]
+},
+{
+"id": 926,
+"word": "torpor",
+"def": "Sluggishness, lethargy, or apathy; a period of inactivity",
+"near": [
+5,
+55,
+874,
+65,
+234,
+498,
+323,
+881
+]
+},
+{
+"id": 927,
+"word": "torrid",
+"def": "Very hot, parching, burning; passionate",
+"near": [
+66,
+354,
+91,
+134,
+521
+]
+},
+{
+"id": 928,
+"word": "tortuous",
+"def": "Twisting, winding, complex; devious, not straightforward",
+"near": []
+},
+{
+"id": 929,
+"word": "tractable",
+"def": "Easily controlled or managed, docile; easily shaped or molded",
+"near": [
+699,
+978,
+509,
+781,
+884,
+569,
+693,
+276
+]
+},
+{
+"id": 930,
+"word": "transgression",
+"def": "Violation of a law, moral rule, order, etc.; sin",
+"near": [
+669,
+486,
+804,
+47,
+706,
+732,
+138,
+599
+]
+},
+{
+"id": 931,
+"word": "transitory",
+"def": "Temporary, short-lived, not lasting",
+"near": [
+310,
+566,
+361,
+5,
+681,
+604,
+630
+]
+},
+{
+"id": 932,
+"word": "travesty",
+"def": "Exaggerated, debased, or grotesque imitation",
+"near": [
+557,
+201
+]
+},
+{
+"id": 933,
+"word": "treacherous",
+"def": "Betraying trust, not faithful or trustworthy; not dependable; dangerous or deceptive",
+"near": [
+682,
+719,
+580,
+343,
+728,
+358
+]
+},
+{
+"id": 934,
+"word": "trenchant",
+"def": "forceful or vigorous, effective, keen; caustic, sharp",
+"near": [
+520,
+18,
+763,
+333,
+985,
+21,
+20,
+450
+]
+},
+{
+"id": 935,
+"word": "trifling",
+"def": "Trivial, not very important; so small as to be unimportant; frivolous, shallow",
+"near": [
+615,
+380,
+768,
+854,
+467,
+700,
+340,
+669
+]
+},
+{
+"id": 936,
+"word": "trite",
+"def": "Lacking freshness and originality, lacking effectiveness due to overuse, clich\u00e9",
+"near": [
+95,
+228,
+191,
+552,
+492,
+451,
+559,
+875
+]
+},
+{
+"id": 937,
+"word": "truculent",
+"def": "Fierce, cruel, savage; belligerent",
+"near": []
+},
+{
+"id": 938,
+"word": "tumultuous",
+"def": "Riotous, violently agitated, marked by disturbance or uproar; noisy, chaotic",
+"near": [
+373,
+142,
+78,
+448,
+563,
+916,
+647,
+537
+]
+},
+{
+"id": 939,
+"word": "turgid",
+"def": "Swollen, inflated; or, metaphorically \"inflated,\" such as in overblown, pompous speech",
+"near": [
+398,
+202,
+816,
+324,
+639,
+388,
+978,
+357
+]
+},
+{
+"id": 940,
+"word": "turpitude",
+"def": "Depravity, baseness of character, corrupt or depraved acts",
+"near": [
+323,
+798,
+903,
+923
+]
+},
+{
+"id": 941,
+"word": "tyro",
+"def": "Beginner",
+"near": [
+610
+]
+},
+{
+"id": 942,
+"word": "ubiquitous",
+"def": "Existing everywhere at the same time",
+"near": [
+846,
+907,
+548,
+426,
+971,
+876,
+151,
+484
+]
+},
+{
+"id": 943,
+"word": "umbrage",
+"def": "Offense or annoyance (usually as take umbrage, meaning become offended or annoyed)",
+"near": [
+172,
+642,
+749,
+717,
+8,
+36,
+471,
+842
+]
+},
+{
+"id": 944,
+"word": "unconscionable",
+"def": "Not guided by conscience; morally wrong, unjust, unreasonable",
+"near": [
+316,
+546,
+44,
+987,
+97
+]
+},
+{
+"id": 945,
+"word": "undermine",
+"def": "Weaken, cause to collapse by digging away at the foundation (of a building or an argument); injure or attack in a secretive or underhanded way",
+"near": [
+297,
+827,
+81,
+190,
+304,
+240,
+440,
+768
+]
+},
+{
+"id": 946,
+"word": "underscore",
+"def": "Emphasize (or, literally, to underline text)",
+"near": [
+974
+]
+},
+{
+"id": 947,
+"word": "unearth",
+"def": "Dig up, uncover, expose",
+"near": [
+201
+]
+},
+{
+"id": 948,
+"word": "unequivocal",
+"def": "Unambiguous, clear, absolute; having only one possible meaning",
+"near": [
+40,
+351,
+495,
+329,
+842,
+310,
+321,
+549
+]
+},
+{
+"id": 949,
+"word": "unprecedented",
+"def": "Never before known or seen, without having happened previously",
+"near": [
+778,
+64,
+722,
+618,
+717,
+444,
+147,
+339
+]
+},
+{
+"id": 950,
+"word": "unseemly",
+"def": "Improper, inappropriate, against the rules of taste or politeness",
+"near": [
+466,
+316,
+706,
+24,
+492,
+543,
+29,
+832
+]
+},
+{
+"id": 951,
+"word": "unsparing",
+"def": "Generous, lavish (as in not sparing any help or gifts to others); unmerciful, harsh (as in not sparing any criticism)",
+"near": [
+341,
+603,
+736,
+537,
+17,
+880,
+533,
+922
+]
+},
+{
+"id": 952,
+"word": "untempered",
+"def": "Not toned down; not moderated, controlled, or counterbalanced",
+"near": [
+805,
+929
+]
+},
+{
+"id": 953,
+"word": "upbraid",
+"def": "Find fault with, criticize or scold severely",
+"near": [
+131,
+768,
+669,
+72,
+23,
+797,
+975,
+803
+]
+},
+{
+"id": 954,
+"word": "usury",
+"def": "Charging interest on a loan, esp. charging illegally high or excessive interest",
+"near": [
+473,
+552,
+492,
+55,
+671,
+858,
+703,
+292
+]
+},
+{
+"id": 955,
+"word": "vacillate",
+"def": "Waver in one's mind or opinions, be indecisive",
+"near": [
+641,
+889,
+635,
+208,
+902,
+819,
+642,
+543
+]
+},
+{
+"id": 956,
+"word": "vanguard",
+"def": "Leading units at the front of an army; leaders in a trend or movement, people on the \"cutting edge\"; the forefront of a trend or movement",
+"near": [
+864,
+58,
+213,
+849,
+702,
+776,
+11,
+773
+]
+},
+{
+"id": 957,
+"word": "variegated",
+"def": "Varied in color, having multicolored patches or spots; diverse",
+"near": [
+601,
+650,
+283,
+866,
+571,
+732,
+701,
+962
+]
+},
+{
+"id": 958,
+"word": "venerate",
+"def": "Revere, regard with deep respect and awe",
+"near": [
+810,
+425,
+978,
+6,
+160,
+890,
+98,
+583
+]
+},
+{
+"id": 959,
+"word": "veracity",
+"def": "Truthfulness, accuracy; habitual adherence to the truth",
+"near": [
+457,
+356,
+701,
+962,
+730,
+255,
+576,
+92
+]
+},
+{
+"id": 960,
+"word": "verbose",
+"def": "Wordy",
+"near": [
+555,
+384,
+743,
+229
+]
+},
+{
+"id": 961,
+"word": "verdant",
+"def": "Green, such as with vegetation, plants, grass, etc.; young and inexperienced",
+"near": [
+360,
+352,
+119,
+11,
+107,
+397,
+827
+]
+},
+{
+"id": 962,
+"word": "verisimilar",
+"def": "Having the appearance of truth, probable",
+"near": [
+701,
+255,
+206,
+457,
+730,
+959,
+87,
+576
+]
+},
+{
+"id": 963,
+"word": "vernal",
+"def": "Relating to the spring; fresh, youthful",
+"near": [
+619,
+406,
+666,
+138,
+842,
+918,
+748,
+908
+]
+},
+{
+"id": 964,
+"word": "vestige",
+"def": "Trace or sign of something that once existed",
+"near": [
+835,
+41,
+750,
+924
+]
+},
+{
+"id": 965,
+"word": "vex",
+"def": "annoy or bother; puzzle or distress",
+"near": [
+612,
+307,
+413
+]
+},
+{
+"id": 966,
+"word": "via",
+"def": "Through, by means of, by way of (by a route that goes through or touches)",
+"near": [
+85,
+267,
+447,
+897,
+681,
+836,
+691,
+20
+]
+},
+{
+"id": 967,
+"word": "viable",
+"def": "Capable of living (or growing, developing, etc.); practical, workable",
+"near": [
+607,
+665,
+715,
+757,
+134,
+412,
+862,
+352
+]
+},
+{
+"id": 968,
+"word": "vicissitude",
+"def": "Changes or variations over time, esp. regular changes from one thing to another",
+"near": [
+132,
+581,
+641,
+775,
+171,
+518,
+597,
+284
+]
+},
+{
+"id": 969,
+"word": "vim",
+"def": "Pep, enthusiasm, vitality, lively spirit",
+"near": [
+292,
+354,
+280,
+875,
+531,
+650,
+526,
+850
+]
+},
+{
+"id": 970,
+"word": "vintage",
+"def": "Related to items of high quality from a previous era, old-fashioned, antique (adj); the wine of a particular year (noun)",
+"near": [
+423,
+318,
+311,
+681,
+662,
+200,
+571,
+292
+]
+},
+{
+"id": 971,
+"word": "virtual",
+"def": "Existing only in the mind or by means of a computer network; existing in results or in essence but not officially or in name",
+"near": [
+535,
+615,
+889,
+876,
+942,
+216,
+484,
+242
+]
+},
+{
+"id": 972,
+"word": "virulent",
+"def": "Extremely infectious, poisonous, etc.; hateful, bitterly hostile",
+"near": [
+508,
+52,
+834,
+485,
+198,
+692,
+36,
+901
+]
+},
+{
+"id": 973,
+"word": "viscid",
+"def": "Thick, adhesive, or covered in something sticky",
+"near": [],
+"alt": "viscous"
+},
+{
+"id": 974,
+"word": "vitriol",
+"def": "Something highly caustic, such as criticism (literally, one of a number of chemicals including sulfuric acid)",
+"near": [
+18,
+59,
+946,
+853,
+775,
+668,
+934,
+20
+]
+},
+{
+"id": 975,
+"word": "vituperate",
+"def": "Verbally abuse, rebuke or criticize harshly",
+"near": [
+505,
+378,
+953,
+131,
+797
+]
+},
+{
+"id": 976,
+"word": "vociferous",
+"def": "Noisily crying out, as in protest",
+"near": [
+142,
+20
+]
+},
+{
+"id": 977,
+"word": "volatile",
+"def": "Varying, inconstant, fleeting; tending to violence, explosive",
+"near": [
+689,
+361,
+310,
+741,
+330
+]
+},
+{
+"id": 978,
+"word": "voluble",
+"def": "Easily fluent in regards to speech",
+"near": [
+391,
+929,
+6,
+324,
+160,
+69,
+509,
+958
+]
+},
+{
+"id": 979,
+"word": "wan",
+"def": "Unnaturally pale, or showing some other indication of sickness, unhappiness, etc.; weak, lacking forcefulness",
+"near": [
+650,
+574,
+443,
+822,
+851,
+884,
+3,
+936
+]
+},
+{
+"id": 980,
+"word": "wanton",
+"def": "Reckless, vicious, without regard for what is right; unjustifiable, deliberately done for no reason at all; sexually unrestrained or excessively luxurious",
+"near": [
+547,
+546,
+68,
+337,
+561,
+308,
+683,
+468
+]
+},
+{
+"id": 981,
+"word": "warranted",
+"def": "Justified, authorized (warrant can mean to justify or a justification, but can also mean to vouch for or guarantee)",
+"near": [
+836,
+717,
+530,
+971,
+85,
+267,
+966,
+756
+]
+},
+{
+"id": 982,
+"word": "wary",
+"def": "Watchful, motivated by caution, on guard against danger",
+"near": [
+540,
+23,
+986,
+950,
+186,
+840,
+494,
+585
+]
+},
+{
+"id": 983,
+"word": "welter",
+"def": "Confused mass or pile, jumble; confusion or turmoil (noun); roll around, wallow, toss about, writhe (verb)",
+"near": [
+766,
+424,
+234,
+176,
+256,
+339,
+849,
+671
+]
+},
+{
+"id": 984,
+"word": "whereas",
+"def": "While on the contrary, considering that",
+"near": [
+460,
+847,
+671,
+837,
+10
+]
+},
+{
+"id": 985,
+"word": "whet",
+"def": "Stimulate, make keen or eager (esp. of an appetite)",
+"near": [
+154,
+21,
+934,
+393,
+520,
+857,
+631,
+84
+]
+},
+{
+"id": 986,
+"word": "whimsical",
+"def": "Marked or motivated by whims (odd, fanciful ideas); erratic, unpredictable",
+"near": [
+281,
+346,
+274,
+128,
+315,
+982,
+916,
+298
+]
+},
+{
+"id": 987,
+"word": "whitewash",
+"def": "A substance used to whiten walls, wood, etc. (noun); deception, covering up of wrongs, errors, misdeeds, etc. (verb)",
+"near": [
+121,
+478,
+276,
+676,
+820,
+784,
+830,
+591
+]
+},
+{
+"id": 988,
+"word": "wily",
+"def": "Crafty, cunning, characterized by tricks or artifice",
+"near": [
+190,
+427,
+405,
+459,
+562,
+885,
+118
+]
+},
+{
+"id": 989,
+"word": "winnow",
+"def": "Sift, analyze critically, separate the useful part from the worthless part",
+"near": [
+242,
+380,
+225,
+744,
+511,
+16,
+336,
+481
+]
+},
+{
+"id": 990,
+"word": "winsome",
+"def": "Charming, engaging, esp. in a sweet and innocent way",
+"near": [
+144,
+326,
+177,
+274,
+548,
+392,
+428,
+779
+]
+},
+{
+"id": 991,
+"word": "wizened",
+"def": "Withered, shriveled",
+"near": []
+},
+{
+"id": 992,
+"word": "xenophobia",
+"def": "Fear or hatred of foreigners or that which is foreign",
+"near": [
+338,
+263,
+515,
+394
+]
+},
+{
+"id": 993,
+"word": "yoke",
+"def": "A burden or something that oppresses; a frame for attaching animals (such as oxen) to each other and to a plow or other equipment to be pulled, or a bar across a person's shoulders to help carry buckets of water, etc. (noun); to unite together or to burden (verb)",
+"near": [
+146,
+367,
+104,
+341,
+503,
+39,
+27,
+166
+]
+},
+{
+"id": 994,
+"word": "zeal",
+"def": "Great fervor or enthusiasm for a cause, person, etc.; tireless diligence in furthering that cause; passion, ardor",
+"near": [
+354,
+714,
+136,
+196,
+57,
+27,
+969,
+213
+]
+},
+{
+"id": 995,
+"word": "zenith",
+"def": "High point, culmination",
+"near": [
+919,
+605,
+292,
+732,
+299,
+916,
+19,
+195
+]
+}
+]

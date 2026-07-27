@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1">
+<title>Lexicon Defense — GRE Vocabulary Arcade</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- LOADING -->
+  <section id="screen-loading" class="screen active">
+    <div class="loading-box">
+      <h1 class="logo">LEXICON<span class="accent">DEFENSE</span></h1>
+      <p id="loading-text">Loading word bank…</p>
+      <div class="spinner" aria-hidden="true"></div>
+      <p id="loading-error" class="error-text" hidden></p>
+    </div>
+  </section>
+
+  <!-- TITLE -->
+  <section id="screen-title" class="screen">
+    <div class="title-box">
+      <h1 class="logo">LEXICON<span class="accent">DEFENSE</span></h1>
+      <p class="pitch">Shoot the word that matches the definition. Retrieval practice with real teeth.</p>
+
+      <div class="progress-wrap">
+        <div class="progress-label">
+          <span>Words mastered</span>
+          <span id="mastered-count">0 / 995</span>
+        </div>
+        <div class="progress-bar"><div id="mastered-bar" class="progress-fill"></div></div>
+      </div>
+
+      <div class="stat-row">
+        <div class="stat"><span id="stat-highscore">0</span><label>High score</label></div>
+        <div class="stat"><span id="stat-level">1</span><label>Best level</label></div>
+        <div class="stat"><span id="stat-streak">0</span><label>Day streak</label></div>
+      </div>
+
+      <button id="btn-play" class="btn btn-primary">Play</button>
+      <button id="btn-howto" class="btn btn-secondary">How to Play</button>
+      <button id="btn-reset" class="btn btn-danger">Reset Progress</button>
+    </div>
+  </section>
+
+  <!-- HOW TO PLAY -->
+  <section id="screen-howto" class="screen">
+    <div class="howto-box">
+      <h2>How to Play</h2>
+      <ul>
+        <li>A definition appears above your cannon. Descending tiles carry candidate words.</li>
+        <li>Move with <kbd>←</kbd>/<kbd>→</kbd> or <kbd>A</kbd>/<kbd>D</kbd> (or drag on touch), fire with <kbd>Space</kbd> (or tap).</li>
+        <li>Shoot the tile matching the definition. Wrong hits drop the formation and damage your shields.</li>
+        <li>From level 4, prompts sometimes reverse: the word is shown and you must shoot the matching definition tile.</li>
+        <li>Miss a word and it resurfaces later in the round — and again in the mandatory <b>Repair Bay</b> at round end, where you must type it from memory.</li>
+        <li><kbd>Esc</kbd> or the pause button pauses the game.</li>
+      </ul>
+      <button id="btn-howto-back" class="btn btn-secondary">Back</button>
+    </div>
+  </section>
+
+  <!-- GAME -->
+  <section id="screen-game" class="screen">
+    <div id="hud">
+      <div class="hud-left">
+        <span id="hud-score">Score 0</span>
+        <span id="hud-combo">Combo x1</span>
+      </div>
+      <div class="hud-center">
+        <span id="hud-prompt-count">Prompt 1/12</span>
+      </div>
+      <div class="hud-right">
+        <span id="hud-level">Lvl 1</span>
+        <span id="hud-shield" aria-label="Shield"></span>
+        <span id="hud-lives">♥♥♥</span>
+        <button id="btn-pause" aria-label="Pause">⏸</button>
+      </div>
+    </div>
+    <div id="prompt-panel">
+      <span id="prompt-tag" class="prompt-tag">DEFINITION</span>
+      <p id="prompt-text">Loading…</p>
+    </div>
+    <div id="canvas-wrap">
+      <canvas id="game-canvas"></canvas>
+      <div id="feedback-flash"></div>
+    </div>
+    <div id="touch-controls" aria-hidden="true">
+      <div id="touch-move-band"></div>
+      <button id="touch-fire" aria-label="Fire">FIRE</button>
+    </div>
+  </section>
+
+  <!-- PAUSE OVERLAY -->
+  <section id="screen-pause" class="screen overlay">
+    <div class="pause-box">
+      <h2>Paused</h2>
+      <button id="btn-resume" class="btn btn-primary">Resume</button>
+      <button id="btn-quit" class="btn btn-secondary">Quit to Title</button>
+    </div>
+  </section>
+
+  <!-- REPAIR BAY -->
+  <section id="screen-repair" class="screen">
+    <div class="repair-box">
+      <h2>Repair Bay</h2>
+      <p class="repair-sub">Type the word that matches the definition. No skipping — this is how it sticks.</p>
+      <div class="repair-progress"><span id="repair-index">1</span> / <span id="repair-total">1</span></div>
+      <p id="repair-def" class="repair-def"></p>
+      <p id="repair-hint" class="repair-hint" hidden></p>
+      <form id="repair-form" autocomplete="off">
+        <input id="repair-input" type="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Type the word…">
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+      <p id="repair-feedback" class="repair-feedback" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- ROUND SUMMARY -->
+  <section id="screen-summary" class="screen">
+    <div class="summary-box">
+      <h2 id="summary-title">Round Complete</h2>
+      <div class="summary-stats">
+        <div class="stat"><span id="summary-accuracy">0%</span><label>Accuracy</label></div>
+        <div class="stat"><span id="summary-score">0</span><label>Round score</label></div>
+        <div class="stat"><span id="summary-mastered">0</span><label>Newly mastered</label></div>
+      </div>
+      <p class="summary-hardest">Hardest word: <b id="summary-hardest-word">—</b></p>
+      <div id="summary-word-list" class="summary-word-list"></div>
+      <button id="btn-next-round" class="btn btn-primary">Next Round</button>
+      <button id="btn-summary-title" class="btn btn-secondary">Title Screen</button>
+    </div>
+  </section>
+
+  <!-- GAME OVER -->
+  <section id="screen-gameover" class="screen">
+    <div class="summary-box">
+      <h2>Game Over</h2>
+      <p>Your cannon was overrun.</p>
+      <div class="summary-stats">
+        <div class="stat"><span id="gameover-score">0</span><label>Final score</label></div>
+        <div class="stat"><span id="gameover-level">1</span><label>Level reached</label></div>
+      </div>
+      <button id="btn-gameover-retry" class="btn btn-primary">Play Again</button>
+      <button id="btn-gameover-title" class="btn btn-secondary">Title Screen</button>
+    </div>
+  </section>
+
+</div>
+
+<script src="./game.js"></script>
+</body>
+</html>
